@@ -61,3 +61,82 @@ Ce document constitue le registre de référence exhaustif de toutes les simulat
 | **`OL_rsf2_hourly_2018`** | OL (déterministe) | 1 | 2018-01-01 au 2019-01-01 | **1 heure** (inst + tavg) | `src/lisf/lis/make/LIS` (Production) | Sensibilité physique : résistance de surface alternative de Sellers 1992 (`OPT_RSF=2`, sans dépendance à SMCWLT). |
 | **`DA_nocdf_nowilt_2018`** | DA EnKF | 20 | 2018-01-01 au 2019-01-01 | 1 jour (DAOBS, incréments, spread) | `src/lisf_nowilt/lis/LIS` (Patché sans filtre flétrissement) | Sensibilité DA : assimilation SMAP sans censure du point de flétrissement (`smobs - smcwlt < 0.02` désactivé). |
 | **`HyMAP2_nowilt_2018`** | Routage hydrodynamique | 1 | 2018-01-01 au 2019-01-01 | 1 jour (débits stations) | `src/lisf/lis/make/LIS` (Production) | Routage HyMAP2 du ruissellement issu de DA_nocdf_nowilt_2018 après remapping 180×120. |
+
+---
+
+## 5. Programme Hydrologique de Référence HyMAP-3 (`H0`–`H7`, Branche `hydro-ref-hymap3`)
+
+### 5.1 Simulations HyMAP-3 Standard (`linres=0`, `kinematic`, `floodplain=1`, 2017–2018)
+
+Toutes les simulations utilisent le binaire `src/lisf/lis/LIS`, la grille LDT `experiments/NorthMor/routing/ldt_hymap/lis_input_corrigee.d01.nc`, 16 MPI, $\Delta t = 15\text{ mn}$, `coldstart` au `2017-01-01` (2017 mise en régime, 2018 évaluation exploratoire).
+
+| Code H3/H4 | Schéma Noah-MP (`opt_run`) | Job SLURM | Statut & Durée | Fichiers HIST / RST | Fermeture vol. 2018 | Config & Script SLURM | Répertoire de sortie |
+| :--- | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| **`H3-R1`** *(réut. H3-STD)* | `OL_R1_SIMGM` (`1`) — identique bit à bit à `OPL_noirr_2016_2020` | `8460503` | **Terminé** (11m45s) | 730 / 25 (0 NaN) | `0,00117 %` | `routing/configs/lis_hymap3_opl_benchmark_h2_standard.config` *(contrôle : `lis_hymap3_noahmp_r1_simgm.config`)* | `experiments/NorthMor/routing/output/benchmark_h2_hymap3_standard` |
+| **`H3-R2`** | `OL_R2_SIMTOP` (`2`) | `8473133` | **Terminé** (12m00s) | 730 / 25 (0 NaN) | `0,00021 %` | `routing/configs/lis_hymap3_noahmp_r2_simtop.config`<br>`routing/jobs/run_hymap3_noahmp_r2_simtop.sh` | `experiments/NorthMor/routing/output/hymap3_noahmp_r2_simtop` |
+| **`H3-R3`** | `OL_R3_SCHAAKE96` (`3`) | `8473134` | **Terminé** (11m50s) | 730 / 25 (0 NaN) | `0,00187 %` | `routing/configs/lis_hymap3_noahmp_r3_schaake96.config`<br>`routing/jobs/run_hymap3_noahmp_r3_schaake96.sh` | `experiments/NorthMor/routing/output/hymap3_noahmp_r3_schaake96` |
+| **`H3-R4`** | `OL_R4_BATS` (`4`) | `8473135` | **Terminé** (12m37s) | 730 / 25 (0 NaN) | `0,00117 %` | `routing/configs/lis_hymap3_noahmp_r4_bats.config`<br>`routing/jobs/run_hymap3_noahmp_r4_bats.sh` | `experiments/NorthMor/routing/output/hymap3_noahmp_r4_bats` |
+
+### 5.2 Jobs d'Analyse HPC H4–H7 (`experiments/NorthMor/h4_h7_evaluation/`)
+
+| Phase | Script Python | Script SLURM | Job ID (final) | Statut & Durée | Sorties principales |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| **H4.2** (Forçages) | `h4_2_forcing_evaluation.py` | `run_h4_2_forcing.sh` | `8473169` | **Terminé** (32s) | 5 tables CSV (`H4_*.csv`), 5 figures PNG+PDF (`figures/H4/`) |
+| **H5–H6** (Multivar. & Processus) | `h5_h6_multivariable_and_processes.py` | `run_h5_h6_multivar.sh` | `8473334` | **Terminé** (9m06s) | 8 tables CSV (`H5_*.csv`, `H6_*.csv`), 9 figures PNG+PDF (`figures/H5/`, `figures/H6/`) |
+| **H4.1 & H7** (Débits, Pareto, H2/H3) | `h7_streamflow_and_multicriteria.py` | `run_h7_eval.sh` | `8473335` | **Terminé** (1m46s) | 10 tables CSV (`H4_1_*.csv`, `H7_*.csv`), 9 figures PNG+PDF (`figures/H7/`, `figures/multicriteria/`) |
+
+### 5.3 Documentation et Archive de Référence H3–H7 (pour reprise de session)
+
+- Protocole validé : `docs/H3_EVALUATION_PROTOCOL.md`
+- Rapport scientifique complet H4–H7 : `docs/H4_H7_NOAHMP_HYDROLOGICAL_EVALUATION_2018.md`
+- Synthèse exécutive H4–H7 : `docs/H4_H7_SCIENTIFIC_SYNTHESIS.md`
+- Archive autonome vérifiée : `NoahMP_HyMAP3_H4_H7_Evaluation_2018.zip`
+- **État pour reprise H8 :** Candidats prioritaires **`SIMTOP (R2)`** et **`BATS (R4)`** (`Schaake96` en référence étiage, `SIMGM` baseline). **Verrou P0 en entrée de H8 :** diagnostiquer l'atténuation excessive des crues et le retard de 2–11 j sous HyMAP-3 (`floodplain=1`) dans le Bouregreg par rapport à HyMAP-2 (`linres=0`), avant les spin-ups dédiés et les runs pluriannuels 2016–2020.
+
+---
+
+## 6. Phase H8.1 — Sensibilité HyMAP-3 `floodplain=0` vs `1` (`experiments/NorthMor/h8_1_floodplain/`)
+
+### 6.1 Simulations HyMAP-3 `FP0` (`HYMAP3 floodplain dynamics: 0`, `linres=0`, `kinematic`, `coldstart` 2017–2018)
+
+Toutes les simulations utilisent le même binaire `./src/lisf/lis/LIS`, le même LDT (`lis_input_corrigee.d01.nc`), les mêmes flux remappés `OL_R1..R4`, 16 MPI, $\Delta t = 15\text{ mn}$, `coldstart` au `2017-01-01` (aucun restart FP1 réutilisé), et sont comparées aux 4 runs `FP1` de la section 5.1 ainsi qu'au repère HyMAP-2 (`linres=0`, `FP1`).
+
+| Expérience | Schéma Noah-MP | Job SLURM | Statut & Durée | Fichiers HIST / RST (NaN) | $\max|Q_{\text{fld}}|$ | Fermeture vol. 2018 | Config & Script SLURM | Répertoire de sortie |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **`SIMGM_FP0`** | `OL_R1_SIMGM` (`1`) | `8475923` | **Terminé** (12m59s) | 730 / 25 (0) | `0,000 m³/s` | `+0,00272 %` | `routing/configs/lis_hymap3_noahmp_r1_simgm_fp0.config`<br>`routing/jobs/run_hymap3_noahmp_r1_simgm_fp0.sh` | `experiments/NorthMor/routing/output/hymap3_noahmp_r1_simgm_fp0` |
+| **`SIMTOP_FP0`** | `OL_R2_SIMTOP` (`2`) | `8475924` | **Terminé** (12m30s) | 730 / 25 (0) | `0,000 m³/s` | `−0,00056 %` | `routing/configs/lis_hymap3_noahmp_r2_simtop_fp0.config`<br>`routing/jobs/run_hymap3_noahmp_r2_simtop_fp0.sh` | `experiments/NorthMor/routing/output/hymap3_noahmp_r2_simtop_fp0` |
+| **`SCHAAKE96_FP0`** | `OL_R3_SCHAAKE96` (`3`) | `8475925` | **Terminé** (12m12s) | 730 / 25 (0) | `0,000 m³/s` | `+0,00497 %` | `routing/configs/lis_hymap3_noahmp_r3_schaake96_fp0.config`<br>`routing/jobs/run_hymap3_noahmp_r3_schaake96_fp0.sh` | `experiments/NorthMor/routing/output/hymap3_noahmp_r3_schaake96_fp0` |
+| **`BATS_FP0`** | `OL_R4_BATS` (`4`) | `8475926` | **Terminé** (12m22s) | 730 / 25 (0) | `0,000 m³/s` | `+0,00239 %` | `routing/configs/lis_hymap3_noahmp_r4_bats_fp0.config`<br>`routing/jobs/run_hymap3_noahmp_r4_bats_fp0.sh` | `experiments/NorthMor/routing/output/hymap3_noahmp_r4_bats_fp0` |
+
+### 6.2 Analyse et Livrables H8.1
+
+- **Job d'analyse HPC :** `run_h8_1_analysis.sh` (`h8_1_analysis.py`), Job **`8476332`** (**Terminé**, 1m07s, `ExitCode 0:0`) → 12 tables CSV (`experiments/NorthMor/h8_1_floodplain/tables/H8_1_4A..4E_*.csv`) + 7 figures prioritaires `H8_1_F1`–`H8_1_F7` PNG 300 DPI & PDF (`experiments/NorthMor/h8_1_floodplain/figures/`).
+- **Rapport complet H8.1 :** `docs/H8_1_FLOODPLAIN_SENSITIVITY.md`
+- **Archive autonome vérifiée :** `NoahMP_HyMAP3_H8_1_Floodplain_Sensitivity.zip`
+- **Conclusion H8.1 & état pour reprise H8.2 :** `floodplain=0` est **rejeté** (réservoir latéral stagnant : `HYMAP3_calc_fldstg_lev` reste actif tandis que `fldout=0`, ce qui multiplie `FloodStor` par 5–8× et aggrave l'écrêtage, les retards et les biais d'étiage). L'écart HyMAP-3 vs HyMAP-2 est expliqué dans le code (`fldwth=(fldare-rivare)/rivlen`, `flddph1=flddph` couplé à `rivhgt=0,50 m`, `rivman=0,1042 > fldman`). **H8.2 proposé (`local inertia` + `floodplain=2` + sensibilité contrôlée `rivman`/`rivhgt`), non encore lancé.**
+
+---
+
+## 7. Phases H8.2–H12 — Finalisation hydrologique Noah-MP–HyMAP (`hydro-ref-hymap3`, Décembre 2026)
+
+### 7.1 Simulations hydrauliques H8.2-C (Vague 1 : 6 runs ; Vague 2 : 4 runs ; 16 MPI, 2017–2018)
+
+| Expérience | Variante | Schéma | Job SLURM | Statut & Durée | `|ε_masse|` | `FloodStor` moy (Mm³) | `n_neg` | Verdict H8.2 |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| `h82_kine_fp1_rivhgt_r2_simtop` | `KINE FP1 + RivHgt` | `SIMTOP` | `8476876` | **Terminé** (11m59s) | 0,010 % | 449,95 (−62 %) | 0 | **Valide (gain fort)** |
+| `h82_kine_fp1_rivhgt_r4_bats` | `KINE FP1 + RivHgt` | `BATS` | `8476877` | **Terminé** (11m49s) | 0,032 % | 514,43 (−60 %) | 0 | **Valide (gain fort)** |
+| `h82_iner_fp1_r2_simtop` | `Local Inertia FP1` | `SIMTOP` | `8476890` | **Terminé** (39m41s) | 0,001 % | 1775,31 (+49 %) | 1 368 | **Rejeté (`fslpmax=1e-5`)** |
+| `h82_iner_fp1_r4_bats` | `Local Inertia FP1` | `BATS` | `8476891` | **Terminé** (40m41s) | 0,007 % | 2013,31 (+57 %) | 1 827 | **Rejeté (`fslpmax=1e-5`)** |
+| `h82_iner_fp2_r2_simtop` | `Local Inertia FP2` | `SIMTOP` | `8476892` | **Terminé** (1h25m) | **2,619 %** | **20 795,7** | **29 408** | **Échec hydraulique (`Q=0`)** |
+| `h82_iner_fp2_r4_bats` | `Local Inertia FP2` | `BATS` | `8476893` | **Terminé** (1h52m) | **6,944 %** | **25 122,0** | **23 588** | **Échec hydraulique (`Q=0`)** |
+| `h82_kine_fp1_rivhgt_r1_simgm` | `KINE FP1 + RivHgt` | `SIMGM` | `8478846` | **Terminé** (12m14s) | 0,029 % | 176,48 (−73 %) | 0 | **Valide (4/4 schémas)** |
+| `h82_kine_fp1_rivhgt_r3_schaake96` | `KINE FP1 + RivHgt` | `Schaake96` | `8478847` | **Terminé** (12m26s) | 0,064 % | 197,01 (−70 %) | 0 | **Valide (4/4 schémas)** |
+| `h82_kine_fp1_rivman_r2_simtop` | `KINE FP1 + RivMan=0,035` | `SIMTOP` | `8478848` | **Terminé** (12m38s) | 0,004 % | 617,35 (−48 %) | 0 | **Valide (`KGE LC=+0,437`)** |
+| `h82_kine_fp1_rivman_r4_bats` | `KINE FP1 + RivMan=0,035` | `BATS` | `8478849` | **Terminé** (12m38s) | 0,019 % | 688,48 (−46 %) | 0 | **Valide (`r LC=0,732`)** |
+
+### 7.2 Jobs d'analyse H8.2–H10 et infrastructure H8.3
+
+- **Évaluation H9 multi-annuelle 2016–2020 :** Job **`8476984`** (`h9_multiyear_analysis.py`, **Terminé**, 24m58s, `ExitCode 0:0`).
+- **Évaluation finale H8.2 (17 runs 2D) + H10 Pareto (3 routeurs × 4 schémas) :** Job **`8478869`** (`h8_2_cde_evaluate.py && h10_multicriteria_pareto.py`, **Terminé**, 3m00s, `ExitCode 0:0`).
+- **Infrastructure H8.3 (`2005–2020`) :** `experiments/NorthMor/h8_3_multiyear_ref/scripts/chain_h83_scheme.py` vérifié en dry-run pour `R2_SIMTOP`, `R3_SCHAAKE96`, `R4_BATS` (non lancé en session : ~39 h mur en parallèle).
+- **Archive consolidée finale vérifiée :** `NoahMP_HyMAP_H8_H12_Final_Evaluation.zip`.
