@@ -1,0 +1,5 @@
+scheme,n_months_common,n_months_GRACE_available,n_months_period,r_TWSA,RMSE_mm,std_ratio_sim_over_GRACE,TWS_definition,GRACE_footprint_cells_0p5deg
+SIMGM,43,43,60,0.687,20.301,0.976,soil(0-2m)+SWE+canopy+WA(active),159
+SIMTOP,43,43,60,0.67,20.477,0.935,soil(0-2m)+SWE+canopy (WA fantome exclu),159
+SCHAAKE96,43,43,60,0.64,21.287,0.925,soil(0-2m)+SWE+canopy (WA fantome exclu),159
+BATS,43,43,60,0.601,21.707,0.844,soil(0-2m)+SWE+canopy (WA fantome exclu),159

@@ -1,0 +1,5 @@
+router,scheme,period_tag,pareto_common,dom_by_common,dominates_common,pareto_with_rec,dom_by_with_rec
+HYMAP3FP1,SIMGM,smoke2018,False,SIMTOP;BATS,NONE,False,SIMTOP;BATS
+HYMAP3FP1,SIMTOP,smoke2018,True,NONE,SIMGM,True,NONE
+HYMAP3FP1,SCHAAKE96,smoke2018,True,NONE,NONE,True,NONE
+HYMAP3FP1,BATS,smoke2018,True,NONE,SIMGM,True,NONE

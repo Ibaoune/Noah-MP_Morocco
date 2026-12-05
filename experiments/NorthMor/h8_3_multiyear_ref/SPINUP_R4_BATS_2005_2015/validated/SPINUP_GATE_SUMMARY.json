@@ -1,0 +1,14 @@
+{
+  "scheme": "R4_BATS",
+  "checked_at": "2026-12-04T02:08:41",
+  "status": "PASS",
+  "max_abs_dWA_mm": 0.0,
+  "ZWT_span_m": 0.0,
+  "WB_med_abs_residual_mm": 0.27,
+  "WB_max_abs_residual_mm": 0.94,
+  "SMC_L4_trend_2010_2015_per_yr": -0.0007,
+  "final_2016_SMC_L4": 0.22233,
+  "final_2016_LAI": 0.1805,
+  "issues": [],
+  "diagnostics_csv": "/home/mohammad.elaabaribao/lustre/empowermed-ahl6xm8o7mg/users/mohammad.elaabaribao/NoahMP_Morocco/experiments/NorthMor/h8_3_multiyear_ref/tables/H8_3_spinup_diagnostics_R4_BATS_2005_2015.csv"
+}

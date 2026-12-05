@@ -1,0 +1,5 @@
+scheme,max_abs_(TWS_tavg-GWS_tavg-(soil+SWE+canopy))_mm
+SIMGM,0.0146
+SIMTOP,0.0086
+SCHAAKE96,0.0093
+BATS,0.0088

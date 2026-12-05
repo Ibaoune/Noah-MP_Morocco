@@ -1,0 +1,17 @@
+router,scheme,station_id,n_obs_segs,n_valid_sim,n_non_monotone,repro_rate_pct,status,tau_obs_med_d,tau_sim_med_d,tau_ratio_med
+HYMAP2L0,SIMGM,b_l_chafia,60,24,5,40.0,non_reproduit,5.82,7.41,1.96
+HYMAP2L0,SIMGM,b_s_jabeur,51,34,1,66.7,reproduit,3.46,13.4,4.85
+HYMAP2L0,SIMTOP,b_l_chafia,60,34,3,56.7,reproduit,6.41,16.13,2.17
+HYMAP2L0,SIMTOP,b_s_jabeur,51,41,0,80.4,reproduit,4.11,17.33,4.83
+HYMAP2L0,SCHAAKE96,b_l_chafia,60,42,3,70.0,reproduit,6.35,6.54,1.08
+HYMAP2L0,SCHAAKE96,b_s_jabeur,51,37,4,72.5,reproduit,4.3,10.5,2.59
+HYMAP2L0,BATS,b_l_chafia,60,30,4,50.0,reproduit,6.03,4.22,0.98
+HYMAP2L0,BATS,b_s_jabeur,51,39,1,76.5,reproduit,3.72,7.28,2.2
+HYMAP3FP1,SIMGM,b_l_chafia,60,19,31,31.7,non_reproduit,15.41,48.68,3.49
+HYMAP3FP1,SIMGM,b_s_jabeur,51,12,28,23.5,non_reproduit,10.16,40.23,5.67
+HYMAP3FP1,SIMTOP,b_l_chafia,60,25,24,41.7,non_reproduit,12.18,34.58,2.24
+HYMAP3FP1,SIMTOP,b_s_jabeur,51,19,27,37.3,non_reproduit,6.38,106.97,20.74
+HYMAP3FP1,SCHAAKE96,b_l_chafia,60,28,12,46.7,non_reproduit,6.92,15.02,1.71
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,51,25,12,49.0,non_reproduit,3.72,27.43,5.09
+HYMAP3FP1,BATS,b_l_chafia,60,26,22,43.3,non_reproduit,13.18,17.95,1.36
+HYMAP3FP1,BATS,b_s_jabeur,51,23,16,45.1,non_reproduit,6.05,50.68,8.49

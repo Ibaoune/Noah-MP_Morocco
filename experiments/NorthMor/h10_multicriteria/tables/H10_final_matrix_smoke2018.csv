@@ -1,0 +1,5 @@
+router,scheme,period_tag,KGE_all_Bouregreg,KGE_wet_Bouregreg,KGE_dryYrs_Bouregreg,AbsPBIAS_all_Bouregreg_pct,AbsPBIAS_dryYrs_Bouregreg_pct,MAE_daily_JJAS_Bouregreg_m3s,Rec_repro_rate_pct,Rec_log10_tau_err,KGE_all_SebouCore,AbsET_bias_Bouregreg_pct,SMAP_r_basin_Bouregreg,WB_max_abs_res_mm,Qsb_share_ann_dom_pct
+HYMAP3FP1,SIMGM,smoke2018,-0.396,-0.49,,41.3,,5.2,33.4,,-0.258,24.8,0.895,4.39,57.7
+HYMAP3FP1,SIMTOP,smoke2018,0.005,-0.103,,22.1,,3.839,56.2,0.455,0.067,21.4,0.897,0.43,60.9
+HYMAP3FP1,SCHAAKE96,smoke2018,0.031,-0.05,,30.0,,2.229,70.8,0.686,-0.066,26.5,0.894,0.44,43.2
+HYMAP3FP1,BATS,smoke2018,0.09,0.07,,38.2,,4.364,66.7,0.486,0.342,16.2,0.9,0.41,35.1

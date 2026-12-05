@@ -1,0 +1,897 @@
+router,scheme,station_id,station_name,freq,tier,period,N,Qobs_mean,Qsim_mean,KGE,r,alpha,beta,NSE,RMSE,MAE,PBIAS
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,ALL,1826.0,3.494,3.646,0.155,0.505,0.317,1.043,0.22,10.204,3.686,4.336
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,Wet_OctMay,1216.0,4.976,4.035,0.132,0.521,0.301,0.811,0.218,12.253,4.19,-18.906
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,Dry_JJAS,610.0,0.54,2.869,-3.402,0.12,1.136,5.311,-2.589,3.52,2.683,431.083
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,Dry_JJA,460.0,0.419,2.878,-4.961,0.13,1.493,6.877,-4.965,3.4,2.662,587.693
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2018_Explo,364.0,9.736,7.99,0.079,0.456,0.278,0.821,0.169,18.811,8.754,-17.933
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,No2018,1462.0,1.94,2.564,-0.012,0.423,0.234,1.322,0.135,6.476,2.425,32.162
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,DryYrs_17_19_20,1096.0,1.677,2.537,-0.113,0.368,0.241,1.513,0.102,6.117,2.322,51.265
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2016,366.0,2.726,2.644,0.09,0.53,0.221,0.97,0.186,7.448,2.731,-3.032
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2017,365.0,2.703,2.243,-0.007,0.491,0.148,0.83,0.121,9.69,2.896,-17.033
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2018,364.0,9.736,7.99,0.079,0.456,0.278,0.821,0.169,18.811,8.754,-17.933
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2019,365.0,1.451,3.291,-0.438,0.477,0.568,2.268,-0.262,2.981,2.311,126.779
+HYMAP2L0,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2020,366.0,0.88,2.08,-0.604,0.372,0.434,2.363,-0.019,3.09,1.761,136.273
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,ALL,1827.0,4.155,2.376,-0.051,0.635,0.112,0.572,0.117,14.529,4.196,-42.805
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,Wet_OctMay,1217.0,5.817,2.647,-0.104,0.645,0.108,0.455,0.098,17.588,5.269,-54.489
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJAS,610.0,0.838,1.835,-0.629,0.222,0.206,2.19,-0.018,3.883,2.055,119.016
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJA,460.0,0.428,1.796,-2.419,-0.042,0.371,4.196,-0.721,2.415,1.785,319.567
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2018_Explo,365.0,10.871,3.931,-0.161,0.656,0.094,0.362,0.054,27.575,9.85,-63.838
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,No2018,1462.0,2.478,1.988,-0.005,0.555,0.122,0.802,0.117,8.6,2.784,-19.77
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,DryYrs_17_19_20,1096.0,2.527,1.96,-0.018,0.557,0.112,0.775,0.108,8.926,2.887,-22.469
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2016,366.0,2.33,2.074,0.047,0.575,0.155,0.89,0.153,7.539,2.477,-11.003
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2017,365.0,2.709,1.896,0.016,0.646,0.132,0.7,0.145,8.301,2.782,-30.032
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2018,365.0,10.871,3.931,-0.161,0.656,0.094,0.362,0.054,27.575,9.85,-63.838
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2019,365.0,2.251,2.376,-0.032,0.48,0.11,1.055,0.093,7.224,3.071,5.532
+HYMAP2L0,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2020,366.0,2.621,1.608,-0.062,0.625,0.085,0.613,0.091,10.856,2.808,-38.658
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,ALL,60.0,9.166,2.077,-0.332,0.361,0.123,0.227,-1.388,9.055,7.085,-77.341
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,Wet_OctMay,40.0,10.968,2.325,-0.432,0.194,0.116,0.213,-1.855,10.617,8.63,-78.805
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,Dry_JJAS,20.0,5.571,1.582,-0.386,0.159,0.163,0.284,-3.361,4.533,3.994,-71.593
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2018_Explo,12.0,12.423,2.493,-0.212,0.772,0.117,0.202,-2.008,11.655,9.911,-79.933
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,No2018,48.0,8.353,1.973,-0.451,0.13,0.124,0.237,-1.419,8.278,6.378,-76.379
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,DryYrs_17_19_20,36.0,8.757,1.827,-0.487,0.12,0.098,0.209,-1.459,8.958,6.934,-79.132
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2016,12.0,7.141,2.409,-0.146,0.509,0.203,0.338,-1.491,5.778,4.712,-66.267
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2017,12.0,5.921,2.198,-0.049,0.833,0.178,0.371,-1.024,4.697,3.748,-62.879
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2018,12.0,12.423,2.493,-0.212,0.772,0.117,0.202,-2.008,11.655,9.911,-79.933
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2019,12.0,8.914,1.795,-0.526,0.098,0.062,0.202,-1.236,9.545,7.121,-79.859
+HYMAP2L0,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2020,12.0,11.429,1.49,-0.352,0.534,0.076,0.13,-3.077,11.295,9.932,-86.965
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,ALL,44.0,0.27,0.466,-0.216,0.197,0.465,1.74,-0.267,0.462,0.348,72.826
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,Wet_OctMay,29.0,0.317,0.538,-0.291,0.11,0.394,1.712,-0.282,0.55,0.436,69.635
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,Dry_JJAS,15.0,0.177,0.326,-0.099,0.508,0.488,1.838,-0.641,0.201,0.18,83.809
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2018_Explo,12.0,0.592,0.514,-0.09,0.161,0.314,0.876,-0.011,0.64,0.437,-13.204
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,No2018,32.0,0.149,0.448,-1.198,0.178,1.131,3.034,-4.302,0.374,0.315,201.409
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,DryYrs_17_19_20,20.0,0.156,0.414,-0.989,-0.017,1.322,2.678,-5.637,0.342,0.284,166.335
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2016,12.0,0.137,0.503,-1.774,0.429,0.912,3.713,-3.372,0.422,0.368,267.595
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2017,12.0,0.097,0.471,-3.095,0.297,2.02,4.903,-18.122,0.422,0.377,385.678
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2018,12.0,0.592,0.514,-0.09,0.161,0.314,0.876,-0.011,0.64,0.437,-13.204
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2019,8.0,0.243,0.328,0.141,0.296,0.656,1.353,-0.469,0.159,0.144,34.916
+HYMAP2L0,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2020,,,,,,,,,,,
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,ALL,60.0,9.529,2.139,-0.264,0.588,0.09,0.225,-0.704,10.795,7.407,-77.549
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,Wet_OctMay,40.0,11.502,2.398,-0.305,0.52,0.081,0.209,-0.875,12.799,9.121,-79.155
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,Dry_JJAS,20.0,5.593,1.624,-0.222,0.507,0.137,0.29,-2.149,4.687,3.979,-70.957
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,2018_Explo,12.0,18.598,2.571,-0.306,0.703,0.065,0.138,-1.503,20.137,16.05,-86.174
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,No2018,48.0,7.265,2.032,-0.224,0.485,0.156,0.28,-1.305,6.655,5.246,-72.037
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,DryYrs_17_19_20,36.0,6.839,1.88,-0.275,0.401,0.141,0.274,-1.398,6.318,4.982,-72.509
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,2016,12.0,8.542,2.485,-0.18,0.578,0.156,0.292,-1.311,7.577,6.038,-70.903
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,2017,12.0,5.682,2.251,-0.057,0.791,0.16,0.394,-0.619,4.813,3.48,-60.381
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,2018,12.0,18.598,2.571,-0.306,0.703,0.065,0.138,-1.503,20.137,16.05,-86.174
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,2019,12.0,8.294,1.845,-0.302,0.498,0.084,0.222,-1.686,8.001,6.481,-77.749
+HYMAP2L0,SIMGM,azzaba,Azzaba,monthly,core,2020,12.0,6.542,1.545,-0.344,0.289,0.153,0.236,-2.935,5.708,4.984,-76.39
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,ALL,60.0,1.934,0.424,-0.265,0.655,0.066,0.219,-0.29,2.818,1.602,-78.065
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,Wet_OctMay,40.0,2.721,0.478,-0.315,0.589,0.062,0.176,-0.619,3.448,2.314,-82.417
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,Dry_JJAS,20.0,0.365,0.316,0.114,0.435,0.331,0.864,0.14,0.235,0.176,-13.348
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2018_Explo,12.0,3.611,0.562,-0.292,0.773,0.049,0.155,-0.643,4.625,3.202,-84.437
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,No2018,48.0,1.516,0.39,-0.281,0.517,0.075,0.257,-0.287,2.14,1.202,-74.276
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,DryYrs_17_19_20,36.0,1.362,0.353,-0.314,0.461,0.059,0.258,-0.248,2.077,1.106,-74.063
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2016,12.0,1.978,0.5,-0.231,0.644,0.087,0.254,-0.495,2.321,1.487,-74.715
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2017,12.0,0.685,0.395,-0.114,0.453,0.13,0.57,-0.076,0.736,0.422,-42.365
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2018,12.0,3.611,0.562,-0.292,0.773,0.049,0.155,-0.643,4.625,3.202,-84.437
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2019,12.0,2.562,0.396,-0.346,0.587,0.038,0.154,-0.655,3.359,2.268,-84.561
+HYMAP2L0,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2020,12.0,0.839,0.27,-0.286,0.397,0.089,0.322,-0.319,1.055,0.629,-67.891
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,ALL,44.0,3.97,1.666,-0.218,0.335,0.159,0.42,-0.428,3.856,2.614,-58.033
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,Wet_OctMay,29.0,4.155,1.872,-0.225,0.321,0.141,0.452,-0.352,4.078,2.692,-54.935
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,Dry_JJAS,15.0,3.613,1.269,-0.2,0.558,0.093,0.351,-0.748,3.385,2.462,-64.888
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2018_Explo,12.0,7.378,1.776,-0.288,0.391,0.155,0.242,-2.211,6.584,5.582,-75.932
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,No2018,32.0,2.692,1.625,-0.093,0.295,0.266,0.603,-0.262,2.046,1.501,-39.651
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,DryYrs_17_19_20,20.0,2.582,1.547,-0.204,0.149,0.25,0.596,-0.337,2.059,1.489,-40.064
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2016,12.0,2.876,1.753,0.026,0.476,0.277,0.612,-0.164,2.024,1.521,-39.036
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2017,12.0,2.456,1.684,-0.3,-0.009,0.244,0.683,-0.233,2.117,1.488,-31.431
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2018,12.0,7.378,1.776,-0.288,0.391,0.155,0.242,-2.211,6.584,5.582,-75.932
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2019,8.0,2.771,1.342,0.02,0.774,0.2,0.481,-0.605,1.968,1.49,-51.559
+HYMAP2L0,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2020,,,,,,,,,,,
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,ALL,60.0,0.377,0.098,-0.367,0.163,0.212,0.259,-1.117,0.381,0.282,-74.11
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,Wet_OctMay,40.0,0.407,0.112,-0.393,0.102,0.221,0.275,-1.143,0.405,0.298,-72.492
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,Dry_JJAS,20.0,0.319,0.069,-0.416,0.227,0.108,0.218,-1.27,0.328,0.249,-78.224
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018_Explo,12.0,0.6,0.118,-0.563,-0.055,0.172,0.198,-2.51,0.574,0.481,-80.411
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,No2018,48.0,0.322,0.093,-0.338,0.148,0.254,0.288,-1.112,0.315,0.232,-71.174
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,DryYrs_17_19_20,36.0,0.292,0.086,-0.191,0.215,0.45,0.293,-2.511,0.246,0.21,-70.526
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2016,12.0,0.41,0.113,-0.542,-0.018,0.097,0.275,-0.711,0.465,0.297,-72.559
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2017,12.0,0.275,0.132,0.107,0.341,0.704,0.476,-1.647,0.185,0.153,-52.177
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018,12.0,0.6,0.118,-0.563,-0.055,0.172,0.198,-2.51,0.574,0.481,-80.411
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2019,12.0,0.383,0.066,-0.232,0.765,0.118,0.172,-4.176,0.348,0.319,-82.687
+HYMAP2L0,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2020,12.0,0.218,0.06,0.088,0.513,0.734,0.276,-24.307,0.161,0.158,-72.325
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,ALL,20.0,1.696,0.752,-0.109,0.576,0.14,0.442,-0.386,1.541,1.061,-55.671
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,Wet_OctMay,13.0,2.144,0.838,-0.222,0.422,0.112,0.39,-0.81,1.873,1.434,-60.886
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,Dry_JJAS,7.0,0.869,0.592,-0.076,0.329,0.221,0.682,-0.262,0.516,0.369,-31.93
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,No2018,20.0,1.696,0.752,-0.109,0.576,0.14,0.442,-0.386,1.541,1.061,-55.671
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,DryYrs_17_19_20,8.0,2.195,0.84,-0.174,0.541,0.115,0.38,-0.742,1.97,1.395,-61.733
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,2016,12.0,1.364,0.693,-0.091,0.505,0.161,0.51,-0.278,1.169,0.839,-49.196
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,2017,8.0,2.195,0.84,-0.174,0.541,0.115,0.38,-0.742,1.97,1.395,-61.733
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP2L0,SIMGM,el_mers,El Mers,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,ALL,20.0,0.654,1.222,-0.037,0.549,0.673,1.875,-0.774,0.741,0.654,86.945
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,Wet_OctMay,13.0,0.88,1.398,0.047,0.353,0.632,1.594,-0.857,0.751,0.649,58.793
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,Dry_JJAS,7.0,0.236,0.898,-2.313,-0.6,0.42,3.843,-9.96,0.722,0.665,280.858
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,No2018,20.0,0.654,1.222,-0.037,0.549,0.673,1.875,-0.774,0.741,0.654,86.945
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,DryYrs_17_19_20,8.0,0.51,1.237,-0.717,0.099,0.725,2.435,-2.466,0.947,0.874,142.323
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,2016,12.0,0.749,1.213,0.28,0.847,0.668,1.62,0.01,0.564,0.508,61.897
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,2017,8.0,0.51,1.237,-0.717,0.099,0.725,2.435,-2.466,0.947,0.874,142.323
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP2L0,SIMGM,adamna,Adamna,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,ALL,1826.0,3.494,4.717,0.454,0.755,0.661,1.35,0.55,7.75,3.266,35.007
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,Wet_OctMay,1216.0,4.976,6.276,0.493,0.75,0.645,1.261,0.543,9.369,4.145,26.137
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,Dry_JJAS,610.0,0.54,1.609,-1.225,0.144,0.451,2.979,-0.404,2.202,1.515,197.875
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,Dry_JJA,460.0,0.419,1.665,-2.109,0.193,0.617,3.978,-0.943,1.941,1.487,297.766
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2018_Explo,364.0,9.736,11.024,0.589,0.779,0.679,1.132,0.593,13.173,6.506,13.223
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,No2018,1462.0,1.94,3.147,0.111,0.627,0.486,1.622,0.344,5.641,2.46,62.229
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,DryYrs_17_19_20,1096.0,1.677,3.083,-0.033,0.63,0.521,1.838,0.337,5.253,2.358,83.785
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2016,366.0,2.726,3.34,0.274,0.632,0.417,1.225,0.347,6.669,2.763,22.515
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2017,365.0,2.703,4.082,0.193,0.678,0.465,1.51,0.396,8.035,3.226,51.004
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2018,364.0,9.736,11.024,0.589,0.779,0.679,1.132,0.593,13.173,6.506,13.223
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2019,365.0,1.451,2.823,-0.087,0.476,0.886,1.946,-0.208,2.918,1.911,94.558
+HYMAP2L0,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2020,366.0,0.88,2.346,-0.786,0.464,0.635,2.665,-0.042,3.125,1.939,166.456
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,ALL,1827.0,4.155,4.011,0.235,0.658,0.316,0.965,0.316,12.784,4.434,-3.45
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,Wet_OctMay,1217.0,5.817,5.104,0.217,0.658,0.306,0.877,0.308,15.412,5.611,-12.256
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJAS,610.0,0.838,1.831,-0.693,0.124,0.167,2.185,-0.053,3.949,2.085,118.516
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJA,460.0,0.428,1.874,-2.565,0.056,0.361,4.378,-0.707,2.405,1.84,337.807
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2018_Explo,365.0,10.871,7.651,0.168,0.675,0.294,0.704,0.297,23.776,9.413,-29.621
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,No2018,1462.0,2.478,3.103,0.147,0.555,0.317,1.252,0.247,7.944,3.191,25.212
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,DryYrs_17_19_20,1096.0,2.527,3.009,0.145,0.541,0.304,1.19,0.234,8.272,3.263,19.036
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2016,366.0,2.33,3.385,0.127,0.613,0.362,1.453,0.297,6.87,2.976,45.27
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2017,365.0,2.709,3.898,0.227,0.648,0.47,1.439,0.37,7.125,3.545,43.895
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2018,365.0,10.871,7.651,0.168,0.675,0.294,0.704,0.297,23.776,9.413,-29.621
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2019,365.0,2.251,2.578,-0.026,0.356,0.214,1.145,0.105,7.178,3.113,14.51
+HYMAP2L0,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2020,366.0,2.621,2.55,0.116,0.741,0.156,0.973,0.206,10.145,3.131,-2.709
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,ALL,60.0,9.166,3.652,0.07,0.572,0.433,0.4,-0.573,7.348,5.499,-60.159
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,Wet_OctMay,40.0,10.968,4.622,0.002,0.437,0.411,0.423,-0.821,8.48,6.32,-57.857
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,Dry_JJAS,20.0,5.571,1.715,-0.056,0.739,0.246,0.308,-2.857,4.263,3.858,-69.206
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2018_Explo,12.0,12.423,5.184,0.157,0.841,0.411,0.419,-0.631,8.583,7.218,-58.271
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,No2018,48.0,8.353,3.269,-0.011,0.419,0.437,0.393,-0.732,7.005,5.07,-60.861
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,DryYrs_17_19_20,36.0,8.757,3.181,-0.087,0.35,0.403,0.366,-0.828,7.723,5.561,-63.675
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2016,12.0,7.141,3.533,0.366,0.839,0.652,0.495,-0.296,4.167,3.595,-50.525
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2017,12.0,5.921,3.863,0.652,0.947,0.979,0.657,0.513,2.305,2.043,-34.764
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2018,12.0,12.423,5.184,0.157,0.841,0.411,0.419,-0.631,8.583,7.218,-58.271
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2019,12.0,8.914,3.072,-0.282,0.181,0.26,0.346,-0.808,8.582,5.831,-65.539
+HYMAP2L0,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2020,12.0,11.429,2.61,-0.119,0.714,0.241,0.228,-2.195,9.999,8.811,-77.164
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,ALL,44.0,0.27,0.946,-1.704,0.337,1.642,3.542,-4.352,0.949,0.723,250.802
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,Wet_OctMay,29.0,0.317,1.233,-2.031,0.304,1.358,3.928,-4.629,1.153,0.969,288.447
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,Dry_JJAS,15.0,0.177,0.393,-0.366,0.399,0.851,2.217,-1.942,0.269,0.248,121.279
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2018_Explo,12.0,0.592,1.142,-0.053,0.543,0.889,1.942,-0.588,0.802,0.667,92.791
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,No2018,32.0,0.149,0.872,-4.983,0.2,4.285,5.937,-36.82,0.999,0.745,486.97
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,DryYrs_17_19_20,20.0,0.156,0.92,-6.031,-0.041,5.84,5.992,-68.615,1.107,0.798,491.234
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2016,12.0,0.137,0.793,-4.109,0.618,2.614,5.832,-14.144,0.786,0.656,478.923
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2017,12.0,0.097,1.029,-12.131,0.052,9.678,10.809,-188.917,1.33,0.947,960.301
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2018,12.0,0.592,1.142,-0.053,0.543,0.889,1.942,-0.588,0.802,0.667,92.791
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2019,8.0,0.243,0.755,-1.979,0.147,2.91,3.122,-23.053,0.643,0.575,210.195
+HYMAP2L0,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2020,,,,,,,,,,,
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,ALL,60.0,9.529,3.75,0.051,0.738,0.318,0.394,-0.121,8.755,5.809,-60.643
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,Wet_OctMay,40.0,11.502,4.753,0.029,0.7,0.286,0.414,-0.203,10.252,6.788,-58.674
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,Dry_JJAS,20.0,5.593,1.749,-0.066,0.81,0.208,0.313,-1.832,4.445,3.851,-68.721
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,2018_Explo,12.0,18.598,5.336,-0.055,0.923,0.226,0.287,-0.724,16.71,13.284,-71.311
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,No2018,48.0,7.265,3.355,0.228,0.677,0.549,0.463,-0.354,5.1,3.94,-53.825
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,DryYrs_17_19_20,36.0,6.839,3.258,0.226,0.611,0.581,0.478,-0.4,4.827,3.625,-52.368
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,2016,12.0,8.542,3.646,0.222,0.836,0.5,0.427,-0.374,5.843,4.885,-57.319
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,2017,12.0,5.682,3.961,0.67,0.938,0.88,0.699,0.668,2.178,1.847,-30.29
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,2018,12.0,18.598,5.336,-0.055,0.923,0.226,0.287,-0.724,16.71,13.284,-71.311
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,2019,12.0,8.294,3.144,-0.005,0.55,0.35,0.38,-0.858,6.655,5.169,-62.089
+HYMAP2L0,SIMTOP,azzaba,Azzaba,monthly,core,2020,12.0,6.542,2.669,0.082,0.528,0.48,0.409,-1.522,4.569,3.858,-59.198
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,ALL,60.0,1.934,0.665,-0.043,0.765,0.224,0.344,0.03,2.444,1.375,-65.64
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,Wet_OctMay,40.0,2.721,0.878,-0.083,0.7,0.21,0.323,-0.214,2.987,1.959,-67.749
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,Dry_JJAS,20.0,0.365,0.24,-0.065,0.191,0.398,0.657,-0.254,0.283,0.209,-34.274
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2018_Explo,12.0,3.611,1.079,-0.06,0.916,0.21,0.298,-0.155,3.877,2.666,-70.122
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,No2018,48.0,1.516,0.561,-0.078,0.581,0.231,0.371,-0.042,1.926,1.053,-62.974
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,DryYrs_17_19_20,36.0,1.362,0.548,-0.11,0.471,0.227,0.403,-0.031,1.888,0.947,-59.781
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2016,12.0,1.978,0.602,-0.031,0.867,0.25,0.305,-0.15,2.035,1.37,-69.555
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2017,12.0,0.685,0.605,0.694,0.853,0.758,0.883,0.706,0.385,0.294,-11.614
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2018,12.0,3.611,1.079,-0.06,0.916,0.21,0.298,-0.155,3.877,2.666,-70.122
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2019,12.0,2.562,0.608,-0.215,0.589,0.147,0.238,-0.415,3.106,2.02,-76.252
+HYMAP2L0,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2020,12.0,0.839,0.43,-0.055,0.378,0.301,0.513,-0.059,0.946,0.527,-48.827
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,ALL,44.0,3.97,3.093,0.301,0.458,0.616,0.782,0.113,3.039,2.108,-22.087
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,Wet_OctMay,29.0,4.155,3.961,0.368,0.56,0.547,0.957,0.311,2.911,1.978,-4.671
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,Dry_JJAS,15.0,3.613,1.423,-0.198,0.387,0.167,0.394,-0.633,3.272,2.359,-60.615
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2018_Explo,12.0,7.378,3.786,0.2,0.602,0.503,0.515,-0.592,4.636,3.593,-48.693
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,No2018,32.0,2.692,2.833,0.355,0.363,1.086,1.055,-0.398,2.154,1.551,5.236
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,DryYrs_17_19_20,20.0,2.582,2.912,0.18,0.213,1.19,1.129,-0.944,2.483,1.772,12.787
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2016,12.0,2.876,2.703,0.665,0.682,0.911,0.942,0.405,1.447,1.182,-6.024
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2017,12.0,2.456,3.052,-0.048,0.034,1.32,1.249,-1.757,3.166,2.631,24.254
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2018,12.0,7.378,3.786,0.2,0.602,0.503,0.515,-0.592,4.636,3.593,-48.693
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2019,8.0,2.771,2.702,0.805,0.925,0.823,0.971,0.843,0.616,0.485,-2.48
+HYMAP2L0,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2020,,,,,,,,,,,
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,ALL,60.0,0.377,0.214,0.164,0.391,0.623,0.569,-0.287,0.297,0.203,-43.297
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,Wet_OctMay,40.0,0.407,0.27,0.221,0.406,0.625,0.665,-0.126,0.294,0.196,-33.623
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,Dry_JJAS,20.0,0.319,0.102,-0.354,0.181,0.161,0.322,-0.95,0.304,0.216,-67.903
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018_Explo,12.0,0.6,0.296,0.172,0.651,0.443,0.497,-0.589,0.386,0.313,-50.651
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,No2018,48.0,0.322,0.193,0.106,0.239,0.752,0.603,-0.555,0.271,0.175,-39.871
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,DryYrs_17_19_20,36.0,0.292,0.201,0.346,0.564,1.376,0.69,-0.821,0.177,0.147,-31.105
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2016,12.0,0.41,0.17,-0.46,-0.107,0.25,0.414,-0.571,0.446,0.26,-58.571
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2017,12.0,0.275,0.295,-0.294,0.88,2.287,1.077,-1.241,0.17,0.132,7.163
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018,12.0,0.6,0.296,0.172,0.651,0.443,0.497,-0.589,0.386,0.313,-50.651
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2019,12.0,0.383,0.163,0.318,0.884,0.651,0.426,-1.361,0.235,0.221,-57.329
+HYMAP2L0,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2020,12.0,0.218,0.146,-0.557,0.555,2.453,0.665,-8.55,0.099,0.089,-33.355
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,ALL,20.0,1.696,1.178,0.464,0.914,0.567,0.695,0.558,0.87,0.651,-30.543
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,Wet_OctMay,13.0,2.144,1.535,0.418,0.939,0.496,0.716,0.492,0.992,0.766,-28.408
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,Dry_JJAS,7.0,0.869,0.519,-0.331,0.04,0.17,0.6,-0.585,0.579,0.438,-40.261
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,No2018,20.0,1.696,1.178,0.464,0.914,0.567,0.695,0.558,0.87,0.651,-30.543
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,DryYrs_17_19_20,8.0,2.195,1.43,0.466,0.956,0.597,0.652,0.517,1.038,0.774,-34.864
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2016,12.0,1.364,1.011,0.446,0.831,0.539,0.743,0.491,0.738,0.57,-25.928
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2017,8.0,2.195,1.43,0.466,0.956,0.597,0.652,0.517,1.038,0.774,-34.864
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP2L0,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,ALL,20.0,0.654,1.954,-1.314,0.4,1.988,3.005,-7.929,1.663,1.313,198.858
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,Wet_OctMay,13.0,0.88,2.446,-1.221,0.114,1.963,2.794,-11.643,1.96,1.582,177.83
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,Dry_JJAS,7.0,0.236,1.047,-2.879,-0.67,0.598,4.478,-15.05,0.874,0.813,343.706
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,No2018,20.0,0.654,1.954,-1.314,0.4,1.988,3.005,-7.929,1.663,1.313,198.858
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,DryYrs_17_19_20,8.0,0.51,2.152,-2.649,0.32,2.483,4.264,-15.362,2.058,1.67,321.709
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,2016,12.0,0.749,1.823,-0.652,0.564,1.698,2.432,-4.566,1.336,1.075,143.293
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,2017,8.0,0.51,2.152,-2.649,0.32,2.483,4.264,-15.362,2.058,1.67,321.709
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP2L0,SIMTOP,adamna,Adamna,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,ALL,1826.0,3.494,2.944,0.515,0.583,0.807,0.842,0.288,9.744,2.706,-15.756
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,Wet_OctMay,1216.0,4.976,4.08,0.499,0.573,0.811,0.82,0.267,11.866,3.691,-18.001
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,Dry_JJAS,610.0,0.54,0.678,-0.11,0.138,0.348,1.255,-0.031,1.886,0.744,25.47
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,Dry_JJA,460.0,0.419,0.66,-0.141,0.187,0.446,1.577,-0.062,1.435,0.614,57.734
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2018_Explo,364.0,9.736,8.899,0.574,0.592,0.914,0.914,0.244,17.942,7.066,-8.599
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,No2018,1462.0,1.94,1.461,0.175,0.462,0.425,0.753,0.207,6.2,1.621,-24.699
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,DryYrs_17_19_20,1096.0,1.677,1.379,0.181,0.411,0.46,0.822,0.164,5.901,1.487,-17.806
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2016,366.0,2.726,1.707,0.148,0.59,0.353,0.626,0.277,7.02,2.022,-37.401
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2017,365.0,2.703,2.183,0.129,0.378,0.422,0.808,0.138,9.597,2.601,-19.237
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2018,364.0,9.736,8.899,0.574,0.592,0.914,0.914,0.244,17.942,7.066,-8.599
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2019,365.0,1.451,1.069,0.317,0.469,0.66,0.737,0.163,2.428,1.042,-26.315
+HYMAP2L0,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2020,366.0,0.88,0.885,0.403,0.552,0.604,1.006,0.303,2.556,0.821,0.567
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,ALL,1827.0,4.155,1.949,0.055,0.406,0.492,0.469,0.137,14.363,3.527,-53.094
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,Wet_OctMay,1217.0,5.817,2.632,0.044,0.398,0.499,0.453,0.119,17.387,4.745,-54.749
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJAS,610.0,0.838,0.585,-0.292,0.107,0.116,0.698,0.007,3.835,1.097,-30.177
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJA,460.0,0.428,0.571,-0.297,0.007,0.236,1.335,-0.058,1.894,0.732,33.497
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2018_Explo,365.0,10.871,5.036,0.077,0.39,0.561,0.463,0.08,27.197,9.009,-53.67
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,No2018,1462.0,2.478,1.178,-0.077,0.408,0.27,0.475,0.127,8.552,2.159,-52.462
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,DryYrs_17_19_20,1096.0,2.527,1.119,-0.107,0.374,0.276,0.443,0.108,8.926,2.264,-55.718
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2016,366.0,2.33,1.354,0.032,0.568,0.241,0.581,0.202,7.318,1.844,-41.89
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2017,365.0,2.709,1.815,0.159,0.451,0.455,0.67,0.193,8.063,2.355,-33.024
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2018,365.0,10.871,5.036,0.077,0.39,0.561,0.463,0.08,27.197,9.009,-53.67
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2019,365.0,2.251,0.808,-0.241,0.398,0.125,0.359,0.048,7.404,2.202,-64.104
+HYMAP2L0,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2020,366.0,2.621,0.736,-0.24,0.491,0.128,0.281,0.082,10.912,2.234,-71.926
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,ALL,60.0,9.166,1.863,-0.148,0.535,0.316,0.204,-1.311,8.908,7.322,-79.67
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,Wet_OctMay,40.0,10.968,2.536,-0.2,0.395,0.304,0.232,-1.645,10.219,8.457,-76.875
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,Dry_JJAS,20.0,5.571,0.521,-0.256,0.624,0.216,0.094,-5.198,5.404,5.054,-90.649
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2018_Explo,12.0,12.423,3.116,-0.005,0.858,0.344,0.252,-1.435,10.486,9.28,-74.919
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,No2018,48.0,8.353,1.551,-0.276,0.317,0.294,0.186,-1.531,8.467,6.833,-81.434
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,DryYrs_17_19_20,36.0,8.757,1.311,-0.302,0.414,0.206,0.15,-1.571,9.16,7.446,-85.03
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2016,12.0,7.141,2.269,0.021,0.416,0.608,0.319,-1.617,5.922,4.992,-68.227
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2017,12.0,5.921,1.39,0.014,0.871,0.389,0.237,-1.368,5.08,4.544,-76.533
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2018,12.0,12.423,3.116,-0.005,0.858,0.344,0.252,-1.435,10.486,9.28,-74.919
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2019,12.0,8.914,1.142,-0.563,0.032,0.136,0.128,-1.493,10.078,7.774,-87.189
+HYMAP2L0,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2020,12.0,11.429,1.401,-0.225,0.624,0.233,0.122,-2.974,11.151,10.022,-87.742
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,ALL,44.0,0.27,0.558,-0.376,0.361,1.538,2.093,-1.766,0.682,0.435,107.167
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,Wet_OctMay,29.0,0.317,0.787,-0.694,0.323,1.37,2.508,-1.948,0.835,0.611,148.013
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,Dry_JJAS,15.0,0.177,0.118,0.429,0.612,0.742,0.67,0.217,0.139,0.095,-33.37
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2018_Explo,12.0,0.592,0.828,0.154,0.286,1.192,1.411,-0.884,0.873,0.58,39.688
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,No2018,32.0,0.149,0.458,-2.217,0.363,3.339,3.114,-12.427,0.595,0.381,208.021
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,DryYrs_17_19_20,20.0,0.156,0.331,-1.125,0.032,2.494,2.16,-7.897,0.396,0.262,112.694
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2016,12.0,0.137,0.668,-3.738,0.59,3.612,4.932,-15.766,0.827,0.579,387.903
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2017,12.0,0.097,0.375,-3.079,-0.082,3.6,3.95,-22.26,0.465,0.32,286.302
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2018,12.0,0.592,0.828,0.154,0.286,1.192,1.411,-0.884,0.873,0.58,39.688
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2019,8.0,0.243,0.264,-0.337,0.467,2.223,1.094,-2.896,0.259,0.174,8.678
+HYMAP2L0,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2020,,,,,,,,,,,
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,ALL,60.0,9.529,1.974,-0.15,0.659,0.24,0.208,-0.579,10.389,7.566,-79.285
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,Wet_OctMay,40.0,11.502,2.693,-0.166,0.594,0.22,0.235,-0.677,12.106,8.819,-76.589
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,Dry_JJAS,20.0,5.593,0.54,-0.23,0.804,0.188,0.097,-3.404,5.543,5.061,-90.344
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,2018_Explo,12.0,18.598,3.315,-0.176,0.75,0.196,0.179,-1.189,18.828,15.296,-82.175
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,No2018,48.0,7.265,1.639,-0.106,0.508,0.382,0.226,-1.41,6.804,5.634,-77.438
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,DryYrs_17_19_20,36.0,6.839,1.371,-0.157,0.539,0.302,0.201,-1.574,6.547,5.487,-79.96
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,2016,12.0,8.542,2.444,-0.035,0.455,0.483,0.288,-1.279,7.524,6.074,-71.393
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,2017,12.0,5.682,1.44,0.009,0.918,0.351,0.255,-0.757,5.014,4.278,-74.661
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,2018,12.0,18.598,3.315,-0.176,0.75,0.196,0.179,-1.189,18.828,15.296,-82.175
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,2019,12.0,8.294,1.193,-0.317,0.42,0.186,0.144,-2.014,8.475,7.133,-85.612
+HYMAP2L0,SCHAAKE96,azzaba,Azzaba,monthly,core,2020,12.0,6.542,1.478,-0.05,0.516,0.481,0.226,-2.817,5.621,5.051,-77.402
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,ALL,60.0,1.934,0.315,-0.223,0.778,0.136,0.163,-0.235,2.757,1.646,-83.698
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,Wet_OctMay,40.0,2.721,0.431,-0.24,0.722,0.132,0.159,-0.544,3.367,2.321,-84.163
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,Dry_JJAS,20.0,0.365,0.085,-0.187,0.44,0.289,0.232,-1.065,0.363,0.295,-76.787
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2018_Explo,12.0,3.611,0.582,-0.203,0.955,0.138,0.161,-0.463,4.363,3.058,-83.87
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,No2018,48.0,1.516,0.249,-0.293,0.54,0.127,0.164,-0.332,2.178,1.293,-83.596
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,DryYrs_17_19_20,36.0,1.362,0.224,-0.369,0.384,0.108,0.165,-0.308,2.126,1.174,-83.513
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2016,12.0,1.978,0.321,-0.191,0.83,0.17,0.163,-0.502,2.326,1.649,-83.767
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2017,12.0,0.685,0.222,-0.037,0.657,0.292,0.324,-0.139,0.757,0.476,-67.609
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2018,12.0,3.611,0.582,-0.203,0.955,0.138,0.161,-0.463,4.363,3.058,-83.87
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2019,12.0,2.562,0.243,-0.409,0.458,0.066,0.095,-0.744,3.448,2.405,-90.51
+HYMAP2L0,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2020,12.0,0.839,0.209,-0.192,0.475,0.238,0.249,-0.299,1.047,0.641,-75.151
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,ALL,44.0,3.97,1.513,-0.002,0.431,0.452,0.383,-0.392,3.806,2.685,-61.898
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,Wet_OctMay,29.0,4.155,2.078,0.072,0.469,0.424,0.503,-0.13,3.728,2.423,-49.988
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,Dry_JJAS,15.0,3.613,0.425,-0.273,0.657,0.148,0.118,-1.383,3.952,3.194,-88.245
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2018_Explo,12.0,7.378,2.209,-0.067,0.41,0.45,0.302,-1.792,6.139,5.142,-70.058
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,No2018,32.0,2.692,1.251,0.048,0.27,0.705,0.466,-0.744,2.405,1.764,-53.518
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,DryYrs_17_19_20,20.0,2.582,0.993,-0.1,0.229,0.512,0.386,-0.834,2.411,1.701,-61.527
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2016,12.0,2.876,1.68,0.185,0.307,0.879,0.588,-0.63,2.395,1.87,-41.575
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2017,12.0,2.456,1.078,-0.201,0.046,0.529,0.443,-0.755,2.526,1.55,-56.108
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2018,12.0,7.378,2.209,-0.067,0.41,0.45,0.302,-1.792,6.139,5.142,-70.058
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2019,8.0,2.771,0.866,0.093,0.747,0.467,0.311,-1.059,2.229,1.927,-68.742
+HYMAP2L0,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2020,,,,,,,,,,,
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,ALL,60.0,0.377,0.072,-0.252,0.385,0.266,0.193,-1.221,0.391,0.305,-80.798
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,Wet_OctMay,40.0,0.407,0.097,-0.213,0.407,0.264,0.24,-1.108,0.402,0.31,-76.076
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,Dry_JJAS,20.0,0.319,0.023,-0.613,0.066,0.068,0.072,-1.836,0.367,0.296,-92.807
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018_Explo,12.0,0.6,0.115,-0.375,0.146,0.286,0.193,-2.488,0.572,0.484,-80.82
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,No2018,48.0,0.322,0.062,-0.253,0.373,0.276,0.192,-1.313,0.33,0.261,-80.787
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,DryYrs_17_19_20,36.0,0.292,0.061,-0.142,0.389,0.45,0.208,-2.997,0.262,0.233,-79.201
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2016,12.0,0.41,0.065,-0.3,0.449,0.176,0.159,-0.812,0.479,0.345,-84.171
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2017,12.0,0.275,0.094,0.265,0.898,0.684,0.344,-1.791,0.19,0.182,-65.73
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018,12.0,0.6,0.115,-0.375,0.146,0.286,0.193,-2.488,0.572,0.484,-80.82
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2019,12.0,0.383,0.039,-0.306,0.485,0.204,0.102,-4.953,0.373,0.346,-89.725
+HYMAP2L0,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2020,12.0,0.218,0.049,-0.088,0.283,1.249,0.221,-29.197,0.176,0.17,-77.733
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,ALL,20.0,1.696,0.445,-0.053,0.787,0.279,0.263,-0.561,1.635,1.266,-73.765
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,Wet_OctMay,13.0,2.144,0.619,-0.069,0.738,0.245,0.289,-0.91,1.924,1.548,-71.131
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,Dry_JJAS,7.0,0.869,0.124,-0.553,0.109,0.061,0.143,-2.602,0.872,0.743,-85.756
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,No2018,20.0,1.696,0.445,-0.053,0.787,0.279,0.263,-0.561,1.635,1.266,-73.765
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,DryYrs_17_19_20,8.0,2.195,0.546,-0.03,0.963,0.296,0.25,-0.766,1.984,1.668,-75.115
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2016,12.0,1.364,0.378,-0.147,0.486,0.272,0.278,-0.71,1.352,0.998,-72.323
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2017,8.0,2.195,0.546,-0.03,0.963,0.296,0.25,-0.766,1.984,1.668,-75.115
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP2L0,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,ALL,20.0,0.654,0.874,0.225,0.46,1.431,1.351,-0.901,0.767,0.511,33.75
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,Wet_OctMay,13.0,0.88,1.192,0.03,0.249,1.492,1.367,-1.828,0.927,0.651,35.361
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,Dry_JJAS,7.0,0.236,0.289,-0.714,-0.606,0.448,1.237,-0.807,0.293,0.25,22.655
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,No2018,20.0,0.654,0.874,0.225,0.46,1.431,1.351,-0.901,0.767,0.511,33.75
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,DryYrs_17_19_20,8.0,0.51,0.952,-0.335,0.252,1.638,1.902,-2.683,0.976,0.681,86.534
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2016,12.0,0.749,0.823,0.497,0.653,1.35,1.1,-0.078,0.588,0.397,9.875
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2017,8.0,0.51,0.952,-0.335,0.252,1.638,1.902,-2.683,0.976,0.681,86.534
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP2L0,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,ALL,1826.0,3.494,5.806,0.201,0.703,1.335,1.662,0.055,11.226,3.876,66.161
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,Wet_OctMay,1216.0,4.976,7.926,0.254,0.696,1.336,1.593,0.028,13.661,5.081,59.288
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,Dry_JJAS,610.0,0.54,1.579,-1.114,0.188,0.671,2.924,-0.511,2.284,1.472,192.366
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,Dry_JJA,460.0,0.419,1.557,-1.833,0.224,0.844,3.72,-1.003,1.97,1.385,271.972
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,2018_Explo,364.0,9.736,15.824,0.176,0.707,1.451,1.625,-0.139,22.029,9.713,62.52
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,No2018,1462.0,1.94,3.312,0.195,0.621,0.939,1.707,0.246,6.048,2.422,70.711
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,DryYrs_17_19_20,1096.0,1.677,3.172,0.035,0.631,0.976,1.891,0.226,5.679,2.325,89.132
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,2016,366.0,2.726,3.729,0.443,0.601,0.873,1.368,0.273,7.039,2.712,36.772
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,2017,365.0,2.703,5.001,0.078,0.656,0.904,1.85,0.32,8.528,3.788,85.007
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,2018,364.0,9.736,15.824,0.176,0.707,1.451,1.625,-0.139,22.029,9.713,62.52
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,2019,365.0,1.451,2.441,0.097,0.492,1.303,1.682,-0.554,3.309,1.573,68.215
+HYMAP2L0,BATS,b_l_chafia,Lalla Chafia,daily,core,2020,366.0,0.88,2.079,-0.463,0.526,1.249,2.362,-0.4,3.621,1.616,136.152
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,ALL,1827.0,4.155,4.186,0.476,0.65,0.61,1.007,0.421,11.764,3.87,0.748
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,Wet_OctMay,1217.0,5.817,5.546,0.471,0.646,0.61,0.953,0.416,14.156,4.944,-4.656
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJAS,610.0,0.838,1.471,-0.327,0.195,0.265,1.756,0.006,3.837,1.728,75.591
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJA,460.0,0.428,1.44,-1.585,0.064,0.529,3.363,-0.514,2.266,1.431,236.284
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2018_Explo,365.0,10.871,9.589,0.466,0.652,0.613,0.882,0.422,21.56,8.95,-11.789
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,No2018,1462.0,2.478,2.837,0.37,0.568,0.565,1.145,0.321,7.543,2.602,14.478
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,DryYrs_17_19_20,1096.0,2.527,2.698,0.357,0.571,0.526,1.067,0.324,7.771,2.685,6.731
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2016,366.0,2.33,3.254,0.347,0.579,0.698,1.396,0.308,6.814,2.355,39.64
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2017,365.0,2.709,4.236,0.321,0.659,0.833,1.563,0.376,7.092,3.354,56.345
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2018,365.0,10.871,9.589,0.466,0.652,0.613,0.882,0.422,21.56,8.95,-11.789
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2019,365.0,2.251,1.934,0.11,0.511,0.27,0.859,0.201,6.78,2.431,-14.109
+HYMAP2L0,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2020,366.0,2.621,1.925,0.199,0.757,0.284,0.734,0.346,9.211,2.271,-26.557
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,ALL,60.0,9.166,4.994,0.295,0.55,0.7,0.547,-0.221,6.474,4.604,-45.517
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,Wet_OctMay,40.0,10.968,6.452,0.227,0.425,0.684,0.591,-0.395,7.421,5.162,-41.174
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,Dry_JJAS,20.0,5.571,2.085,0.01,0.548,0.38,0.374,-2.312,3.95,3.489,-62.578
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,2018_Explo,12.0,12.423,7.547,0.499,0.906,0.701,0.61,0.259,5.786,4.845,-39.25
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,No2018,48.0,8.353,4.356,0.134,0.347,0.689,0.524,-0.554,6.635,4.544,-47.845
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,DryYrs_17_19_20,36.0,8.757,4.14,0.033,0.288,0.61,0.476,-0.667,7.375,5.03,-52.727
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,2016,12.0,7.141,5.005,0.578,0.728,1.124,0.702,0.036,3.594,3.087,-29.917
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,2017,12.0,5.921,5.435,0.508,0.901,1.476,0.928,0.463,2.42,1.625,-8.22
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,2018,12.0,12.423,7.547,0.499,0.906,0.701,0.61,0.259,5.786,4.845,-39.25
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,2019,12.0,8.914,3.671,-0.252,0.11,0.343,0.414,-0.714,8.355,5.353,-58.817
+HYMAP2L0,BATS,ain_timedrine,Ain Timedrine,monthly,core,2020,12.0,11.429,3.316,-0.019,0.582,0.4,0.29,-1.797,9.354,8.111,-70.986
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,ALL,44.0,0.27,1.435,-3.807,0.303,2.857,5.379,-14.639,1.623,1.238,432.279
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,Wet_OctMay,29.0,0.317,1.904,-4.322,0.249,2.435,6.07,-15.539,1.977,1.682,499.743
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,Dry_JJAS,15.0,0.177,0.533,-1.146,0.6,1.65,3.006,-5.893,0.412,0.379,200.162
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,2018_Explo,12.0,0.592,1.776,-1.257,0.362,1.769,3.024,-5.372,1.606,1.396,199.86
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,No2018,32.0,0.149,1.307,-9.053,0.246,7.167,8.903,-99.55,1.629,1.179,779.658
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,DryYrs_17_19_20,20.0,0.156,1.299,-10.059,-0.094,9.069,8.482,-160.385,1.686,1.177,735.379
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,2016,12.0,0.137,1.319,-8.77,0.674,5.425,9.704,-56.325,1.529,1.181,863.214
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,2017,12.0,0.097,1.562,-19.623,0.008,14.632,16.443,-452.434,2.055,1.49,1508.734
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,2018,12.0,0.592,1.776,-1.257,0.362,1.769,3.024,-5.372,1.606,1.396,199.86
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,2019,8.0,0.243,0.905,-3.546,0.261,4.552,3.739,-44.083,0.881,0.708,272.027
+HYMAP2L0,BATS,ait_khabbach,Ait Khabbach,monthly,core,2020,,,,,,,,,,,
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,ALL,60.0,9.529,5.228,0.29,0.725,0.524,0.55,0.215,7.327,4.807,-45.139
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,Wet_OctMay,40.0,11.502,6.771,0.269,0.68,0.486,0.59,0.17,8.517,5.485,-41.131
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,Dry_JJAS,20.0,5.593,2.149,0.065,0.801,0.325,0.384,-1.292,3.999,3.451,-61.583
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,2018_Explo,12.0,18.598,7.925,0.162,0.906,0.396,0.427,-0.144,13.614,10.683,-57.389
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,No2018,48.0,7.265,4.555,0.448,0.61,0.88,0.629,-0.081,4.558,3.338,-37.31
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,DryYrs_17_19_20,36.0,6.839,4.302,0.403,0.544,0.888,0.632,-0.205,4.48,3.244,-37.089
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,2016,12.0,8.542,5.31,0.518,0.723,0.886,0.622,0.078,4.786,3.62,-37.839
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,2017,12.0,5.682,5.617,0.654,0.93,1.339,0.995,0.697,2.081,1.566,-1.142
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,2018,12.0,18.598,7.925,0.162,0.906,0.396,0.427,-0.144,13.614,10.683,-57.389
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,2019,12.0,8.294,3.818,0.089,0.492,0.47,0.461,-0.606,6.187,4.69,-53.96
+HYMAP2L0,BATS,azzaba,Azzaba,monthly,core,2020,12.0,6.542,3.474,0.227,0.413,0.819,0.531,-1.125,4.195,3.475,-46.894
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,ALL,60.0,1.934,0.899,0.132,0.772,0.354,0.466,0.247,2.153,1.252,-53.504
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,Wet_OctMay,40.0,2.721,1.192,0.094,0.717,0.348,0.439,0.059,2.629,1.774,-56.198
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,Dry_JJAS,20.0,0.365,0.316,0.068,0.154,0.633,0.864,-0.244,0.282,0.208,-13.434
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2018_Explo,12.0,3.611,1.621,0.147,0.942,0.353,0.448,0.234,3.157,2.217,-55.115
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,No2018,48.0,1.516,0.719,0.038,0.543,0.335,0.476,0.073,1.816,1.011,-52.546
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,DryYrs_17_19_20,36.0,1.362,0.694,-0.031,0.397,0.321,0.511,0.022,1.838,0.955,-49.038
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2016,12.0,1.978,0.796,0.134,0.891,0.383,0.403,0.151,1.748,1.176,-59.774
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2017,12.0,0.685,0.842,0.676,0.8,1.104,1.233,0.496,0.503,0.369,23.019
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2018,12.0,3.611,1.621,0.147,0.942,0.353,0.448,0.234,3.157,2.217,-55.115
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2019,12.0,2.562,0.744,-0.163,0.567,0.187,0.291,-0.314,2.993,1.917,-70.945
+HYMAP2L0,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2020,12.0,0.839,0.495,-0.026,0.26,0.418,0.591,-0.096,0.962,0.58,-40.971
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,ALL,44.0,3.97,4.169,0.448,0.452,0.975,1.055,-0.074,3.343,2.408,5.034
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,Wet_OctMay,29.0,4.155,5.439,0.411,0.513,0.902,1.316,-0.029,3.557,2.584,30.909
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,Dry_JJAS,15.0,3.613,1.727,0.034,0.65,0.266,0.478,-0.27,2.885,2.066,-52.209
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2018_Explo,12.0,7.378,5.255,0.477,0.592,0.839,0.716,-0.035,3.739,3.009,-28.78
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,No2018,32.0,2.692,3.763,-0.034,0.34,1.687,1.402,-2.054,3.183,2.182,39.759
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,DryYrs_17_19_20,20.0,2.582,3.799,-0.223,0.195,1.788,1.477,-2.986,3.555,2.405,47.143
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2016,12.0,2.876,3.703,0.277,0.605,1.532,1.29,-0.69,2.439,1.811,28.75
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2017,12.0,2.456,4.258,-0.545,0.072,1.983,1.748,-4.591,4.508,3.493,73.39
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2018,12.0,7.378,5.255,0.477,0.592,0.839,0.716,-0.035,3.739,3.009,-28.78
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2019,8.0,2.771,3.108,0.755,0.819,1.118,1.116,0.539,1.055,0.772,12.195
+HYMAP2L0,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2020,,,,,,,,,,,
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,ALL,60.0,0.377,0.234,0.18,0.288,0.85,0.622,-0.529,0.324,0.226,-38.084
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,Wet_OctMay,40.0,0.407,0.299,0.225,0.28,0.887,0.737,-0.441,0.332,0.232,-26.593
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,Dry_JJAS,20.0,0.319,0.104,-0.381,0.074,0.227,0.328,-0.984,0.307,0.214,-67.314
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018_Explo,12.0,0.6,0.311,0.137,0.46,0.526,0.523,-0.664,0.395,0.313,-48.13
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,No2018,48.0,0.322,0.214,0.129,0.198,1.067,0.668,-0.959,0.304,0.204,-33.403
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,DryYrs_17_19_20,36.0,0.292,0.233,-0.124,0.469,1.97,0.798,-2.237,0.236,0.18,-20.362
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2016,12.0,0.41,0.159,-0.405,-0.038,0.277,0.388,-0.596,0.449,0.279,-61.227
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2017,12.0,0.275,0.413,-1.239,0.896,3.179,1.507,-5.934,0.3,0.198,49.87
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018,12.0,0.6,0.311,0.137,0.46,0.526,0.523,-0.664,0.395,0.313,-48.13
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2019,12.0,0.383,0.154,0.274,0.79,0.65,0.4,-1.679,0.25,0.231,-59.897
+HYMAP2L0,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2020,12.0,0.218,0.132,-1.079,0.497,2.978,0.602,-13.31,0.121,0.11,-39.518
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,ALL,20.0,1.696,1.466,0.789,0.916,0.858,0.868,0.807,0.575,0.437,-13.521
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,Wet_OctMay,13.0,2.144,1.948,0.772,0.919,0.806,0.911,0.813,0.601,0.472,-9.126
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,Dry_JJAS,7.0,0.869,0.578,-0.068,0.317,0.249,0.667,-0.299,0.524,0.373,-33.526
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,No2018,20.0,1.696,1.466,0.789,0.916,0.858,0.868,0.807,0.575,0.437,-13.521
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,DryYrs_17_19_20,8.0,2.195,1.949,0.867,0.967,0.93,0.891,0.907,0.455,0.349,-11.201
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,2016,12.0,1.364,1.146,0.621,0.817,0.708,0.842,0.613,0.644,0.496,-16.0
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,2017,8.0,2.195,1.949,0.867,0.967,0.93,0.891,0.907,0.455,0.349,-11.201
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP2L0,BATS,el_mers,El Mers,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,ALL,20.0,0.654,1.879,-1.657,0.338,2.738,2.898,-10.629,1.898,1.279,187.343
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,Wet_OctMay,13.0,0.88,2.479,-1.777,0.075,2.862,2.841,-16.431,2.302,1.674,181.639
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,Dry_JJAS,7.0,0.236,0.77,-1.802,-0.606,1.061,3.295,-8.459,0.671,0.547,226.637
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,No2018,20.0,0.654,1.879,-1.657,0.338,2.738,2.898,-10.629,1.898,1.279,187.343
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,DryYrs_17_19_20,8.0,0.51,2.296,-3.354,0.293,3.39,4.57,-22.403,2.461,1.827,350.008
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,2016,12.0,0.749,1.601,-0.781,0.515,2.281,2.137,-5.123,1.402,0.915,113.77
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,2017,8.0,0.51,2.296,-3.354,0.293,3.39,4.57,-22.403,2.461,1.827,350.008
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP2L0,BATS,adamna,Adamna,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,ALL,1826.0,3.494,3.646,-0.048,0.273,0.246,1.044,0.073,11.119,4.087,4.361
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,Wet_OctMay,1216.0,4.976,3.992,-0.081,0.276,0.222,0.802,0.068,13.377,4.741,-19.764
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,Dry_JJAS,610.0,0.54,2.957,-3.57,0.076,1.161,5.473,-2.861,3.651,2.784,447.318
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,Dry_JJA,460.0,0.419,2.999,-5.256,0.115,1.593,7.164,-5.607,3.578,2.786,616.431
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2018_Explo,364.0,9.736,7.949,-0.243,0.084,0.18,0.816,-0.01,20.736,9.786,-18.357
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,No2018,1462.0,1.94,2.575,-0.232,0.184,0.137,1.327,0.023,6.881,2.668,32.748
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,DryYrs_17_19_20,1096.0,1.677,2.556,-0.311,0.152,0.149,1.524,0.005,6.439,2.516,52.378
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2016,366.0,2.726,2.633,-0.155,0.26,0.113,0.966,0.046,8.061,3.123,-3.419
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2017,365.0,2.703,2.221,-0.195,0.265,0.075,0.822,0.032,10.172,3.02,-17.847
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2018,364.0,9.736,7.949,-0.243,0.084,0.18,0.816,-0.01,20.736,9.786,-18.357
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2019,365.0,1.451,3.339,-0.643,0.255,0.328,2.301,-0.446,3.192,2.607,130.132
+HYMAP3FP1,SIMGM,b_l_chafia,Lalla Chafia,daily,core,2020,366.0,0.88,2.109,-0.815,0.132,0.231,2.396,-0.153,3.287,1.923,139.606
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,ALL,1827.0,4.155,2.377,-0.312,0.182,0.067,0.572,0.007,15.406,4.664,-42.797
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,Wet_OctMay,1217.0,5.817,2.592,-0.376,0.166,0.057,0.446,-0.015,18.657,5.895,-55.448
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJAS,610.0,0.838,1.948,-0.797,0.061,0.229,2.324,-0.108,4.05,2.208,132.419
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJA,460.0,0.428,1.986,-2.818,-0.042,0.501,4.639,-1.009,2.609,1.974,363.853
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2018_Explo,365.0,10.871,3.891,-0.549,-0.027,0.034,0.358,-0.064,29.245,10.932,-64.203
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,No2018,1462.0,2.478,1.998,-0.299,0.114,0.07,0.806,0.008,9.115,3.1,-19.354
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,DryYrs_17_19_20,1096.0,2.527,1.995,-0.305,0.108,0.07,0.789,0.007,9.419,3.215,-21.059
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2016,366.0,2.33,2.008,-0.275,0.14,0.068,0.862,0.013,8.137,2.753,-13.815
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2017,365.0,2.709,1.894,-0.292,0.165,0.061,0.699,0.008,8.94,3.166,-30.095
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2018,365.0,10.871,3.891,-0.549,-0.027,0.034,0.358,-0.064,29.245,10.932,-64.203
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2019,365.0,2.251,2.463,-0.358,0.009,0.076,1.094,-0.005,7.606,3.415,9.391
+HYMAP3FP1,SIMGM,b_s_jabeur,Sidi Jabeur,daily,core,2020,366.0,2.621,1.63,-0.292,0.209,0.05,0.622,0.011,11.325,3.065,-37.825
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,ALL,60.0,9.166,2.077,-0.323,0.379,0.124,0.227,-1.384,9.046,7.085,-77.341
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,Wet_OctMay,40.0,10.968,2.324,-0.417,0.22,0.117,0.213,-1.85,10.606,8.632,-78.809
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,Dry_JJAS,20.0,5.571,1.583,-0.382,0.166,0.163,0.284,-3.357,4.531,3.993,-71.576
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2018_Explo,12.0,12.423,2.493,-0.21,0.786,0.117,0.201,-2.006,11.651,9.913,-79.933
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,No2018,48.0,8.353,1.973,-0.435,0.156,0.126,0.237,-1.413,8.268,6.379,-76.379
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,DryYrs_17_19_20,36.0,8.757,1.828,-0.487,0.12,0.099,0.209,-1.459,8.958,6.933,-79.132
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2016,12.0,7.141,2.409,-0.096,0.628,0.21,0.338,-1.439,5.717,4.715,-66.269
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2017,12.0,5.921,2.198,-0.049,0.813,0.182,0.371,-1.026,4.698,3.748,-62.877
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2018,12.0,12.423,2.493,-0.21,0.786,0.117,0.201,-2.006,11.651,9.913,-79.933
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2019,12.0,8.914,1.795,-0.522,0.107,0.062,0.202,-1.235,9.542,7.12,-79.859
+HYMAP3FP1,SIMGM,ain_timedrine,Ain Timedrine,monthly,core,2020,12.0,11.429,1.49,-0.353,0.53,0.076,0.13,-3.078,11.296,9.932,-86.965
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,ALL,44.0,0.27,0.466,-0.216,0.199,0.464,1.741,-0.265,0.462,0.348,72.826
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,Wet_OctMay,29.0,0.317,0.538,-0.291,0.112,0.392,1.712,-0.28,0.55,0.435,69.635
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,Dry_JJAS,15.0,0.177,0.326,-0.099,0.508,0.488,1.838,-0.641,0.201,0.18,83.809
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2018_Explo,12.0,0.592,0.514,-0.086,0.167,0.314,0.876,-0.007,0.638,0.436,-13.204
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,No2018,32.0,0.149,0.448,-1.2,0.174,1.128,3.035,-4.309,0.374,0.315,201.409
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,DryYrs_17_19_20,20.0,0.156,0.414,-0.995,-0.03,1.315,2.68,-5.661,0.343,0.284,166.366
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2016,12.0,0.137,0.503,-1.772,0.431,0.912,3.712,-3.366,0.422,0.368,267.537
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2017,12.0,0.097,0.472,-3.099,0.271,2.006,4.906,-18.199,0.423,0.377,385.76
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2018,12.0,0.592,0.514,-0.086,0.167,0.314,0.876,-0.007,0.638,0.436,-13.204
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2019,8.0,0.243,0.328,0.142,0.298,0.656,1.353,-0.467,0.159,0.144,34.917
+HYMAP3FP1,SIMGM,ait_khabbach,Ait Khabbach,monthly,core,2020,,,,,,,,,,,
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,ALL,60.0,9.529,2.139,-0.246,0.647,0.091,0.224,-0.693,10.76,7.408,-77.549
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,Wet_OctMay,40.0,11.502,2.396,-0.278,0.596,0.082,0.208,-0.862,12.756,9.125,-79.17
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,Dry_JJAS,20.0,5.593,1.628,-0.218,0.521,0.134,0.291,-2.143,4.683,3.975,-70.897
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,2018_Explo,12.0,18.598,2.571,-0.284,0.838,0.062,0.138,-1.49,20.084,16.053,-86.174
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,No2018,48.0,7.265,2.032,-0.197,0.545,0.159,0.279,-1.284,6.625,5.247,-72.037
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,DryYrs_17_19_20,36.0,6.839,1.88,-0.272,0.408,0.139,0.274,-1.397,6.317,4.982,-72.509
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,2016,12.0,8.542,2.485,-0.123,0.735,0.17,0.291,-1.249,7.475,6.042,-70.904
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,2017,12.0,5.682,2.251,-0.061,0.787,0.156,0.394,-0.625,4.822,3.48,-60.379
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,2018,12.0,18.598,2.571,-0.284,0.838,0.062,0.138,-1.49,20.084,16.053,-86.174
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,2019,12.0,8.294,1.845,-0.289,0.533,0.084,0.222,-1.68,7.992,6.481,-77.749
+HYMAP3FP1,SIMGM,azzaba,Azzaba,monthly,core,2020,12.0,6.542,1.545,-0.345,0.289,0.151,0.236,-2.935,5.708,4.984,-76.39
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,ALL,60.0,1.934,0.424,-0.265,0.655,0.066,0.219,-0.29,2.818,1.602,-78.065
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,Wet_OctMay,40.0,2.721,0.478,-0.315,0.589,0.062,0.176,-0.619,3.448,2.314,-82.417
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,Dry_JJAS,20.0,0.365,0.316,0.114,0.435,0.331,0.864,0.14,0.235,0.176,-13.348
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2018_Explo,12.0,3.611,0.562,-0.292,0.773,0.049,0.155,-0.643,4.625,3.202,-84.437
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,No2018,48.0,1.516,0.39,-0.281,0.517,0.075,0.257,-0.287,2.14,1.202,-74.276
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,DryYrs_17_19_20,36.0,1.362,0.353,-0.314,0.461,0.059,0.258,-0.248,2.077,1.106,-74.063
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2016,12.0,1.978,0.5,-0.231,0.644,0.087,0.254,-0.495,2.321,1.487,-74.715
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2017,12.0,0.685,0.395,-0.114,0.453,0.13,0.57,-0.076,0.736,0.422,-42.365
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2018,12.0,3.611,0.562,-0.292,0.773,0.049,0.155,-0.643,4.625,3.202,-84.437
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2019,12.0,2.562,0.396,-0.346,0.587,0.038,0.154,-0.655,3.359,2.268,-84.561
+HYMAP3FP1,SIMGM,dar_el_hamra,Dar El Hamra,monthly,core,2020,12.0,0.839,0.27,-0.286,0.397,0.089,0.322,-0.319,1.055,0.629,-67.891
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,ALL,44.0,3.97,1.666,-0.196,0.375,0.16,0.42,-0.415,3.838,2.61,-58.033
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,Wet_OctMay,29.0,4.155,1.872,-0.193,0.377,0.143,0.452,-0.335,4.052,2.686,-54.935
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,Dry_JJAS,15.0,3.613,1.269,-0.2,0.558,0.093,0.351,-0.748,3.385,2.462,-64.888
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2018_Explo,12.0,7.378,1.776,-0.246,0.488,0.154,0.242,-2.182,6.554,5.583,-75.932
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,No2018,32.0,2.692,1.625,-0.075,0.318,0.27,0.603,-0.249,2.035,1.495,-39.651
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,DryYrs_17_19_20,20.0,2.582,1.547,-0.191,0.16,0.258,0.597,-0.333,2.055,1.488,-40.062
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2016,12.0,2.876,1.753,0.051,0.523,0.277,0.612,-0.138,2.001,1.507,-39.04
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2017,12.0,2.456,1.684,-0.269,0.019,0.259,0.684,-0.226,2.111,1.487,-31.427
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2018,12.0,7.378,1.776,-0.246,0.488,0.154,0.242,-2.182,6.554,5.583,-75.932
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2019,8.0,2.771,1.342,0.017,0.786,0.193,0.481,-0.608,1.97,1.49,-51.559
+HYMAP3FP1,SIMGM,pont_de_mdez,Pont de Mdez,monthly,core,2020,,,,,,,,,,,
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,ALL,60.0,0.377,0.098,-0.367,0.163,0.212,0.259,-1.117,0.381,0.282,-74.11
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,Wet_OctMay,40.0,0.407,0.112,-0.393,0.102,0.221,0.275,-1.143,0.405,0.298,-72.492
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,Dry_JJAS,20.0,0.319,0.069,-0.416,0.227,0.108,0.218,-1.27,0.328,0.249,-78.224
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018_Explo,12.0,0.6,0.118,-0.563,-0.055,0.172,0.198,-2.51,0.574,0.481,-80.411
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,No2018,48.0,0.322,0.093,-0.338,0.148,0.254,0.288,-1.112,0.315,0.232,-71.174
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,DryYrs_17_19_20,36.0,0.292,0.086,-0.191,0.215,0.45,0.293,-2.511,0.246,0.21,-70.526
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2016,12.0,0.41,0.113,-0.542,-0.018,0.097,0.275,-0.711,0.465,0.297,-72.559
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2017,12.0,0.275,0.132,0.107,0.341,0.704,0.476,-1.647,0.185,0.153,-52.177
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018,12.0,0.6,0.118,-0.563,-0.055,0.172,0.198,-2.51,0.574,0.481,-80.411
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2019,12.0,0.383,0.066,-0.232,0.765,0.118,0.172,-4.176,0.348,0.319,-82.687
+HYMAP3FP1,SIMGM,pont_ait_aissa,Pont Ait Aissa,monthly,core,2020,12.0,0.218,0.06,0.088,0.513,0.734,0.276,-24.307,0.161,0.158,-72.325
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,ALL,20.0,1.696,0.752,-0.109,0.576,0.14,0.442,-0.386,1.541,1.061,-55.671
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,Wet_OctMay,13.0,2.144,0.838,-0.222,0.422,0.112,0.39,-0.81,1.873,1.434,-60.886
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,Dry_JJAS,7.0,0.869,0.592,-0.076,0.329,0.221,0.682,-0.262,0.516,0.369,-31.93
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,No2018,20.0,1.696,0.752,-0.109,0.576,0.14,0.442,-0.386,1.541,1.061,-55.671
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,DryYrs_17_19_20,8.0,2.195,0.84,-0.174,0.541,0.115,0.38,-0.742,1.97,1.395,-61.733
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,2016,12.0,1.364,0.693,-0.091,0.505,0.161,0.51,-0.278,1.169,0.839,-49.196
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,2017,8.0,2.195,0.84,-0.174,0.541,0.115,0.38,-0.742,1.97,1.395,-61.733
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP3FP1,SIMGM,el_mers,El Mers,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,ALL,20.0,0.654,1.223,-0.061,0.512,0.651,1.875,-0.817,0.75,0.655,86.998
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,Wet_OctMay,13.0,0.88,1.398,-0.017,0.28,0.596,1.594,-0.922,0.764,0.65,58.817
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,Dry_JJAS,7.0,0.236,0.899,-2.317,-0.603,0.419,3.845,-9.978,0.723,0.665,281.108
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,No2018,20.0,0.654,1.223,-0.061,0.512,0.651,1.875,-0.817,0.75,0.655,86.998
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,DryYrs_17_19_20,8.0,0.51,1.238,-0.718,0.102,0.725,2.439,-2.474,0.948,0.875,142.683
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,2016,12.0,0.749,1.212,0.253,0.804,0.63,1.618,-0.055,0.582,0.509,61.811
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,2017,8.0,0.51,1.238,-0.718,0.102,0.725,2.439,-2.474,0.948,0.875,142.683
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP3FP1,SIMGM,adamna,Adamna,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,ALL,1826.0,3.494,4.717,0.202,0.46,0.528,1.35,0.196,10.358,4.263,34.996
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,Wet_OctMay,1216.0,4.976,6.15,0.213,0.436,0.505,1.236,0.178,12.564,5.511,23.603
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,Dry_JJAS,610.0,0.54,1.859,-1.625,0.082,0.703,3.442,-0.883,2.55,1.775,244.19
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,Dry_JJA,460.0,0.419,2.012,-2.902,0.149,1.036,4.808,-2.074,2.441,1.834,380.756
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2018_Explo,364.0,9.736,10.954,0.225,0.412,0.51,1.125,0.157,18.952,9.479,12.509
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,No2018,1462.0,1.94,3.164,-0.109,0.336,0.375,1.631,0.081,6.676,2.964,63.096
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,DryYrs_17_19_20,1096.0,1.677,3.164,-0.227,0.378,0.422,1.886,0.088,6.162,2.804,88.627
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2016,366.0,2.726,3.164,-0.063,0.243,0.271,1.161,0.056,8.021,3.444,16.057
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2017,365.0,2.703,4.168,-0.02,0.401,0.377,1.542,0.14,9.587,4.036,54.205
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2018,364.0,9.736,10.954,0.225,0.412,0.51,1.125,0.157,18.952,9.479,12.509
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2019,365.0,1.451,2.961,-0.281,0.298,0.741,2.04,-0.431,3.175,2.259,104.038
+HYMAP3FP1,SIMTOP,b_l_chafia,Lalla Chafia,daily,core,2020,366.0,0.88,2.365,-0.986,0.143,0.397,2.687,-0.28,3.462,2.118,168.702
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,ALL,1827.0,4.155,4.005,-0.11,0.208,0.224,0.964,0.043,15.124,5.507,-3.612
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,Wet_OctMay,1217.0,5.817,4.757,-0.152,0.182,0.209,0.818,0.029,18.25,6.874,-18.229
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJAS,610.0,0.838,2.504,-1.327,-0.051,0.403,2.988,-0.391,4.54,2.78,198.83
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJA,460.0,0.428,2.788,-4.608,-0.024,0.913,6.513,-2.519,3.454,2.753,551.292
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2018_Explo,365.0,10.871,7.475,-0.251,0.107,0.182,0.688,-0.009,28.481,12.146,-31.239
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,No2018,1462.0,2.478,3.138,-0.184,0.139,0.232,1.266,0.005,9.128,3.85,26.645
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,DryYrs_17_19_20,1096.0,2.527,3.211,-0.177,0.139,0.246,1.27,0.003,9.44,4.002,27.032
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2016,366.0,2.33,2.922,-0.221,0.148,0.163,1.254,0.016,8.123,3.393,25.386
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2017,365.0,2.709,4.206,-0.143,0.222,0.371,1.552,-0.001,8.98,4.598,55.237
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2018,365.0,10.871,7.475,-0.251,0.107,0.182,0.688,-0.009,28.481,12.146,-31.239
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2019,365.0,2.251,2.871,-0.281,0.031,0.208,1.275,-0.037,7.725,3.672,27.538
+HYMAP3FP1,SIMTOP,b_s_jabeur,Sidi Jabeur,daily,core,2020,366.0,2.621,2.557,-0.237,0.162,0.091,0.975,0.021,11.267,3.738,-2.472
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,ALL,60.0,9.166,3.652,0.058,0.558,0.424,0.399,-0.589,7.387,5.521,-60.159
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,Wet_OctMay,40.0,10.968,4.593,-0.018,0.414,0.402,0.42,-0.852,8.551,6.382,-58.128
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,Dry_JJAS,20.0,5.571,1.775,-0.007,0.741,0.305,0.319,-2.703,4.177,3.798,-68.14
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2018_Explo,12.0,12.423,5.15,0.127,0.75,0.402,0.415,-0.727,8.831,7.345,-58.546
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,No2018,48.0,8.353,3.278,-0.009,0.431,0.428,0.394,-0.719,6.979,5.065,-60.758
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,DryYrs_17_19_20,36.0,8.757,3.23,-0.088,0.347,0.398,0.371,-0.814,7.694,5.516,-63.12
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2016,12.0,7.141,3.422,0.353,0.905,0.627,0.479,-0.286,4.151,3.71,-52.086
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2017,12.0,5.921,3.975,0.667,0.955,0.954,0.673,0.564,2.179,1.945,-32.876
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2018,12.0,12.423,5.15,0.127,0.75,0.402,0.415,-0.727,8.831,7.345,-58.546
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2019,12.0,8.914,3.106,-0.277,0.184,0.263,0.35,-0.797,8.555,5.795,-65.155
+HYMAP3FP1,SIMTOP,ain_timedrine,Ain Timedrine,monthly,core,2020,12.0,11.429,2.61,-0.116,0.742,0.236,0.229,-2.185,9.983,8.809,-77.164
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,ALL,44.0,0.27,0.946,-1.707,0.329,1.64,3.543,-4.378,0.952,0.723,250.802
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,Wet_OctMay,29.0,0.317,1.231,-2.027,0.292,1.36,3.921,-4.649,1.155,0.966,287.683
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,Dry_JJAS,15.0,0.177,0.397,-0.393,0.383,0.891,2.244,-2.093,0.276,0.253,123.908
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2018_Explo,12.0,0.592,1.139,-0.048,0.545,0.874,1.936,-0.564,0.796,0.661,92.193
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,No2018,32.0,0.149,0.873,-5.004,0.182,4.299,5.949,-37.189,1.004,0.746,487.863
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,DryYrs_17_19_20,20.0,0.156,0.925,-6.101,-0.054,5.899,6.031,-69.988,1.118,0.804,494.74
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2016,12.0,0.137,0.787,-4.052,0.604,2.55,5.792,-13.792,0.777,0.65,474.886
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2017,12.0,0.097,1.035,-12.255,0.03,9.787,10.876,-192.782,1.343,0.953,966.011
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2018,12.0,0.592,1.139,-0.048,0.545,0.874,1.936,-0.564,0.796,0.661,92.193
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2019,8.0,0.243,0.76,-1.998,0.139,2.912,3.144,-23.43,0.648,0.581,212.381
+HYMAP3FP1,SIMTOP,ait_khabbach,Ait Khabbach,monthly,core,2020,,,,,,,,,,,
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,ALL,60.0,9.529,3.75,0.037,0.711,0.309,0.394,-0.146,8.853,5.856,-60.643
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,Wet_OctMay,40.0,11.502,4.707,0.009,0.664,0.279,0.409,-0.238,10.401,6.906,-59.076
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,Dry_JJAS,20.0,5.593,1.842,-0.02,0.726,0.282,0.33,-1.693,4.334,3.757,-67.074
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,2018_Explo,12.0,18.598,5.281,-0.073,0.833,0.219,0.283,-0.783,16.996,13.352,-71.604
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,No2018,48.0,7.265,3.368,0.226,0.689,0.536,0.464,-0.341,5.075,3.982,-53.638
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,DryYrs_17_19_20,36.0,6.839,3.326,0.226,0.608,0.574,0.487,-0.376,4.786,3.629,-51.368
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,2016,12.0,8.542,3.495,0.205,0.912,0.475,0.409,-0.381,5.858,5.04,-59.08
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,2017,12.0,5.682,4.112,0.672,0.904,0.854,0.722,0.636,2.281,1.92,-27.635
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,2018,12.0,18.598,5.281,-0.073,0.833,0.219,0.283,-0.783,16.996,13.352,-71.604
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,2019,12.0,8.294,3.199,0.008,0.559,0.357,0.386,-0.825,6.595,5.113,-61.432
+HYMAP3FP1,SIMTOP,azzaba,Azzaba,monthly,core,2020,12.0,6.542,2.669,0.127,0.634,0.472,0.409,-1.419,4.475,3.855,-59.198
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,ALL,60.0,1.934,0.665,-0.043,0.765,0.224,0.344,0.03,2.444,1.375,-65.64
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,Wet_OctMay,40.0,2.721,0.878,-0.083,0.7,0.21,0.323,-0.214,2.987,1.959,-67.749
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,Dry_JJAS,20.0,0.365,0.24,-0.065,0.191,0.398,0.657,-0.254,0.283,0.209,-34.274
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2018_Explo,12.0,3.611,1.079,-0.06,0.916,0.21,0.298,-0.155,3.877,2.666,-70.122
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,No2018,48.0,1.516,0.561,-0.078,0.581,0.231,0.371,-0.042,1.926,1.053,-62.974
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,DryYrs_17_19_20,36.0,1.362,0.548,-0.11,0.471,0.227,0.403,-0.031,1.888,0.947,-59.781
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2016,12.0,1.978,0.602,-0.031,0.867,0.25,0.305,-0.15,2.035,1.37,-69.555
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2017,12.0,0.685,0.605,0.694,0.853,0.758,0.883,0.706,0.385,0.294,-11.614
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2018,12.0,3.611,1.079,-0.06,0.916,0.21,0.298,-0.155,3.877,2.666,-70.122
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2019,12.0,2.562,0.608,-0.215,0.589,0.147,0.238,-0.415,3.106,2.02,-76.252
+HYMAP3FP1,SIMTOP,dar_el_hamra,Dar El Hamra,monthly,core,2020,12.0,0.839,0.43,-0.055,0.378,0.301,0.513,-0.059,0.946,0.527,-48.827
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,ALL,44.0,3.97,3.093,0.302,0.464,0.61,0.781,0.122,3.023,2.126,-22.087
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,Wet_OctMay,29.0,4.155,3.953,0.369,0.57,0.541,0.954,0.321,2.89,2.013,-4.856
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,Dry_JJAS,15.0,3.613,1.438,-0.202,0.361,0.179,0.398,-0.627,3.266,2.345,-60.206
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2018_Explo,12.0,7.378,3.773,0.211,0.623,0.507,0.513,-0.579,4.617,3.744,-48.868
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,No2018,32.0,2.692,2.838,0.354,0.361,1.07,1.056,-0.379,2.139,1.519,5.416
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,DryYrs_17_19_20,20.0,2.582,2.949,0.161,0.191,1.173,1.142,-0.97,2.499,1.785,14.229
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2016,12.0,2.876,2.654,0.697,0.728,0.89,0.924,0.49,1.339,1.076,-7.726
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2017,12.0,2.456,3.101,-0.075,0.002,1.298,1.266,-1.8,3.19,2.668,26.252
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2018,12.0,7.378,3.773,0.211,0.623,0.507,0.513,-0.579,4.617,3.744,-48.868
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2019,8.0,2.771,2.721,0.805,0.932,0.819,0.979,0.855,0.591,0.46,-1.779
+HYMAP3FP1,SIMTOP,pont_de_mdez,Pont de Mdez,monthly,core,2020,,,,,,,,,,,
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,ALL,60.0,0.377,0.214,0.164,0.391,0.623,0.569,-0.287,0.297,0.203,-43.297
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,Wet_OctMay,40.0,0.407,0.27,0.221,0.406,0.625,0.665,-0.126,0.294,0.196,-33.623
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,Dry_JJAS,20.0,0.319,0.102,-0.354,0.181,0.161,0.322,-0.95,0.304,0.216,-67.903
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018_Explo,12.0,0.6,0.296,0.172,0.651,0.443,0.497,-0.589,0.386,0.313,-50.651
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,No2018,48.0,0.322,0.193,0.106,0.239,0.752,0.603,-0.555,0.271,0.175,-39.871
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,DryYrs_17_19_20,36.0,0.292,0.201,0.346,0.564,1.376,0.69,-0.821,0.177,0.147,-31.105
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2016,12.0,0.41,0.17,-0.46,-0.107,0.25,0.414,-0.571,0.446,0.26,-58.571
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2017,12.0,0.275,0.295,-0.294,0.88,2.287,1.077,-1.241,0.17,0.132,7.163
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018,12.0,0.6,0.296,0.172,0.651,0.443,0.497,-0.589,0.386,0.313,-50.651
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2019,12.0,0.383,0.163,0.318,0.884,0.651,0.426,-1.361,0.235,0.221,-57.329
+HYMAP3FP1,SIMTOP,pont_ait_aissa,Pont Ait Aissa,monthly,core,2020,12.0,0.218,0.146,-0.557,0.555,2.453,0.665,-8.55,0.099,0.089,-33.355
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,ALL,20.0,1.696,1.178,0.464,0.914,0.567,0.695,0.558,0.87,0.651,-30.543
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,Wet_OctMay,13.0,2.144,1.535,0.418,0.939,0.496,0.716,0.492,0.992,0.766,-28.408
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,Dry_JJAS,7.0,0.869,0.519,-0.331,0.04,0.17,0.6,-0.585,0.579,0.438,-40.261
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,No2018,20.0,1.696,1.178,0.464,0.914,0.567,0.695,0.558,0.87,0.651,-30.543
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,DryYrs_17_19_20,8.0,2.195,1.43,0.466,0.956,0.597,0.652,0.517,1.038,0.774,-34.864
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2016,12.0,1.364,1.011,0.446,0.831,0.539,0.743,0.491,0.738,0.57,-25.928
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2017,8.0,2.195,1.43,0.466,0.956,0.597,0.652,0.517,1.038,0.774,-34.864
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP3FP1,SIMTOP,el_mers,El Mers,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,ALL,20.0,0.654,1.955,-1.32,0.325,1.961,3.001,-8.116,1.68,1.31,199.06
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,Wet_OctMay,13.0,0.88,2.444,-1.252,-0.007,1.931,2.786,-11.915,1.981,1.575,177.659
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,Dry_JJAS,7.0,0.236,1.053,-2.901,-0.666,0.609,4.506,-15.298,0.881,0.82,346.475
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,No2018,20.0,0.654,1.955,-1.32,0.325,1.961,3.001,-8.116,1.68,1.31,199.06
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,DryYrs_17_19_20,8.0,0.51,2.178,-2.614,0.341,2.304,4.305,-14.793,2.022,1.691,326.766
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,2016,12.0,0.749,1.808,-0.711,0.406,1.77,2.408,-5.173,1.407,1.057,141.299
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,2017,8.0,0.51,2.178,-2.614,0.341,2.304,4.305,-14.793,2.022,1.691,326.766
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP3FP1,SIMTOP,adamna,Adamna,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,ALL,1826.0,3.494,2.972,0.274,0.46,0.538,0.851,0.204,10.307,3.124,-14.936
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,Wet_OctMay,1216.0,4.976,4.089,0.246,0.438,0.53,0.822,0.179,12.555,4.282,-17.826
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,Dry_JJAS,610.0,0.54,0.746,-0.094,0.131,0.455,1.381,-0.1,1.949,0.816,38.117
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,Dry_JJA,460.0,0.419,0.75,-0.179,0.205,0.641,1.792,-0.205,1.528,0.701,79.221
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2018_Explo,364.0,9.736,9.085,0.276,0.425,0.564,0.933,0.161,18.908,8.499,-6.687
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,No2018,1462.0,1.94,1.45,-0.039,0.337,0.24,0.748,0.099,6.608,1.786,-25.245
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,DryYrs_17_19_20,1096.0,1.677,1.367,-0.029,0.317,0.253,0.815,0.094,6.142,1.606,-18.516
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2016,366.0,2.726,1.7,-0.074,0.372,0.214,0.624,0.098,7.839,2.322,-37.641
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2017,365.0,2.703,2.147,-0.064,0.314,0.214,0.794,0.086,9.886,2.791,-20.562
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2018,364.0,9.736,9.085,0.276,0.425,0.564,0.933,0.161,18.908,8.499,-6.687
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2019,365.0,1.451,1.069,0.085,0.379,0.383,0.737,0.123,2.486,1.021,-26.348
+HYMAP3FP1,SCHAAKE96,b_l_chafia,Lalla Chafia,daily,core,2020,366.0,0.88,0.886,-0.051,0.177,0.347,1.006,0.002,3.057,1.008,0.62
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,ALL,1827.0,4.155,1.949,-0.172,0.334,0.195,0.469,0.072,14.893,4.039,-53.094
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,Wet_OctMay,1217.0,5.817,2.56,-0.202,0.314,0.187,0.44,0.052,18.036,5.442,-56.0
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJAS,610.0,0.838,0.73,-0.216,0.05,0.252,0.872,-0.039,3.923,1.24,-12.84
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJA,460.0,0.428,0.764,-0.32,0.023,0.587,1.785,-0.35,2.139,0.925,78.506
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2018_Explo,365.0,10.871,5.243,-0.215,0.264,0.185,0.482,0.024,28.018,10.622,-51.772
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,No2018,1462.0,2.478,1.126,-0.261,0.284,0.116,0.455,0.031,9.012,2.396,-54.542
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,DryYrs_17_19_20,1096.0,2.527,1.073,-0.287,0.267,0.112,0.425,0.024,9.34,2.491,-57.529
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2016,366.0,2.33,1.285,-0.173,0.357,0.127,0.552,0.058,7.948,2.111,-44.841
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2017,365.0,2.709,1.677,-0.172,0.293,0.147,0.619,0.051,8.743,2.81,-38.1
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2018,365.0,10.871,5.243,-0.215,0.264,0.185,0.482,0.024,28.018,10.622,-51.772
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2019,365.0,2.251,0.808,-0.328,0.28,0.086,0.359,0.005,7.568,2.242,-64.099
+HYMAP3FP1,SCHAAKE96,b_s_jabeur,Sidi Jabeur,daily,core,2020,366.0,2.621,0.736,-0.355,0.324,0.072,0.281,0.014,11.308,2.422,-71.926
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,ALL,60.0,9.166,1.863,-0.123,0.58,0.329,0.203,-1.28,8.847,7.303,-79.675
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,Wet_OctMay,40.0,10.968,2.526,-0.157,0.462,0.325,0.23,-1.609,10.148,8.437,-76.973
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,Dry_JJAS,20.0,5.571,0.541,-0.229,0.698,0.222,0.098,-5.117,5.368,5.033,-90.29
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2018_Explo,12.0,12.423,3.112,0.007,0.915,0.355,0.25,-1.394,10.396,9.304,-74.95
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,No2018,48.0,8.353,1.551,-0.238,0.37,0.312,0.186,-1.5,8.415,6.802,-81.429
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,DryYrs_17_19_20,36.0,8.757,1.315,-0.308,0.419,0.193,0.151,-1.574,9.165,7.445,-84.987
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2016,12.0,7.141,2.259,0.184,0.666,0.707,0.316,-1.33,5.588,4.873,-68.364
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2017,12.0,5.921,1.399,0.004,0.888,0.369,0.238,-1.373,5.086,4.541,-76.367
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2018,12.0,12.423,3.112,0.007,0.915,0.355,0.25,-1.394,10.396,9.304,-74.95
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2019,12.0,8.914,1.146,-0.578,0.026,0.116,0.129,-1.49,10.072,7.771,-87.146
+HYMAP3FP1,SCHAAKE96,ain_timedrine,Ain Timedrine,monthly,core,2020,12.0,11.429,1.399,-0.233,0.616,0.224,0.122,-2.985,11.167,10.024,-87.763
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,ALL,44.0,0.27,0.558,-0.327,0.415,1.482,2.09,-1.474,0.645,0.419,107.166
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,Wet_OctMay,29.0,0.317,0.785,-0.644,0.389,1.308,2.495,-1.633,0.789,0.589,147.163
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,Dry_JJAS,15.0,0.177,0.123,0.435,0.601,0.738,0.699,0.226,0.138,0.092,-30.449
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2018_Explo,12.0,0.592,0.824,0.26,0.391,1.131,1.401,-0.532,0.788,0.536,39.09
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,No2018,32.0,0.149,0.459,-2.153,0.363,3.243,3.122,-11.89,0.583,0.376,208.915
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,DryYrs_17_19_20,20.0,0.156,0.339,-1.11,0.007,2.416,2.209,-7.798,0.394,0.261,117.735
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2016,12.0,0.137,0.659,-3.63,0.6,3.523,4.861,-14.911,0.805,0.567,380.972
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2017,12.0,0.097,0.384,-3.175,-0.06,3.65,4.047,-23.05,0.473,0.329,296.106
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2018,12.0,0.592,0.824,0.26,0.391,1.131,1.401,-0.532,0.788,0.536,39.09
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2019,8.0,0.243,0.27,-0.07,0.438,1.904,1.113,-2.001,0.227,0.159,10.865
+HYMAP3FP1,SCHAAKE96,ait_khabbach,Ait Khabbach,monthly,core,2020,,,,,,,,,,,
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,ALL,60.0,9.529,1.969,-0.121,0.741,0.252,0.206,-0.531,10.233,7.583,-79.338
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,Wet_OctMay,40.0,11.502,2.674,-0.125,0.697,0.237,0.232,-0.623,11.911,8.855,-76.754
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,Dry_JJAS,20.0,5.593,0.563,-0.22,0.826,0.193,0.101,-3.355,5.513,5.038,-89.941
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,2018_Explo,12.0,18.598,3.311,-0.149,0.915,0.202,0.177,-1.122,18.538,15.325,-82.196
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,No2018,48.0,7.265,1.634,-0.056,0.595,0.409,0.224,-1.34,6.706,5.647,-77.511
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,DryYrs_17_19_20,36.0,6.839,1.369,-0.167,0.553,0.277,0.2,-1.582,6.556,5.492,-79.981
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,2016,12.0,8.542,2.427,0.108,0.682,0.574,0.283,-1.049,7.135,6.111,-71.59
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,2017,12.0,5.682,1.457,-0.005,0.895,0.332,0.256,-0.79,5.061,4.271,-74.364
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,2018,12.0,18.598,3.311,-0.149,0.915,0.202,0.177,-1.122,18.538,15.325,-82.196
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,2019,12.0,8.294,1.197,-0.313,0.464,0.16,0.144,-2.01,8.47,7.13,-85.566
+HYMAP3FP1,SCHAAKE96,azzaba,Azzaba,monthly,core,2020,12.0,6.542,1.453,-0.057,0.555,0.44,0.222,-2.817,5.622,5.076,-77.786
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,ALL,60.0,1.934,0.315,-0.223,0.779,0.136,0.163,-0.235,2.757,1.646,-83.698
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,Wet_OctMay,40.0,2.721,0.431,-0.24,0.723,0.132,0.159,-0.543,3.367,2.321,-84.163
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,Dry_JJAS,20.0,0.365,0.085,-0.187,0.44,0.289,0.232,-1.065,0.363,0.295,-76.787
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2018_Explo,12.0,3.611,0.582,-0.203,0.955,0.138,0.161,-0.462,4.363,3.058,-83.87
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,No2018,48.0,1.516,0.249,-0.293,0.54,0.127,0.164,-0.332,2.178,1.293,-83.596
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,DryYrs_17_19_20,36.0,1.362,0.224,-0.369,0.384,0.108,0.165,-0.308,2.126,1.174,-83.513
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2016,12.0,1.978,0.321,-0.191,0.831,0.17,0.163,-0.502,2.326,1.649,-83.767
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2017,12.0,0.685,0.222,-0.037,0.657,0.292,0.324,-0.139,0.757,0.476,-67.609
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2018,12.0,3.611,0.582,-0.203,0.955,0.138,0.161,-0.462,4.363,3.058,-83.87
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2019,12.0,2.562,0.243,-0.409,0.458,0.066,0.095,-0.744,3.448,2.405,-90.51
+HYMAP3FP1,SCHAAKE96,dar_el_hamra,Dar El Hamra,monthly,core,2020,12.0,0.839,0.209,-0.192,0.475,0.238,0.249,-0.299,1.047,0.641,-75.152
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,ALL,44.0,3.97,1.512,0.065,0.547,0.465,0.381,-0.288,3.662,2.671,-61.898
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,Wet_OctMay,29.0,4.155,2.075,0.161,0.621,0.444,0.5,0.002,3.504,2.404,-50.058
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,Dry_JJAS,15.0,3.613,0.43,-0.273,0.653,0.148,0.12,-1.379,3.949,3.188,-88.09
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2018_Explo,12.0,7.378,2.205,0.069,0.704,0.463,0.3,-1.533,5.849,5.159,-70.109
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,No2018,32.0,2.692,1.253,0.095,0.322,0.729,0.465,-0.691,2.369,1.738,-53.465
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,DryYrs_17_19_20,20.0,2.582,1.001,-0.157,0.166,0.481,0.388,-0.872,2.436,1.718,-61.212
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2016,12.0,2.876,1.671,0.316,0.461,0.956,0.582,-0.441,2.252,1.772,-41.913
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2017,12.0,2.456,1.088,-0.221,0.025,0.517,0.446,-0.76,2.529,1.581,-55.711
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2018,12.0,7.378,2.205,0.069,0.704,0.463,0.3,-1.533,5.849,5.159,-70.109
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2019,8.0,2.771,0.872,0.014,0.668,0.377,0.312,-1.173,2.289,1.924,-68.537
+HYMAP3FP1,SCHAAKE96,pont_de_mdez,Pont de Mdez,monthly,core,2020,,,,,,,,,,,
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,ALL,60.0,0.377,0.072,-0.252,0.385,0.266,0.193,-1.221,0.391,0.305,-80.798
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,Wet_OctMay,40.0,0.407,0.097,-0.213,0.407,0.264,0.24,-1.108,0.402,0.31,-76.076
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,Dry_JJAS,20.0,0.319,0.023,-0.613,0.066,0.068,0.072,-1.836,0.367,0.296,-92.807
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018_Explo,12.0,0.6,0.115,-0.375,0.146,0.286,0.193,-2.488,0.572,0.484,-80.82
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,No2018,48.0,0.322,0.062,-0.253,0.373,0.276,0.192,-1.313,0.33,0.261,-80.787
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,DryYrs_17_19_20,36.0,0.292,0.061,-0.142,0.389,0.45,0.208,-2.997,0.262,0.233,-79.201
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2016,12.0,0.41,0.065,-0.3,0.449,0.176,0.159,-0.812,0.479,0.345,-84.171
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2017,12.0,0.275,0.094,0.265,0.898,0.684,0.344,-1.791,0.19,0.182,-65.73
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018,12.0,0.6,0.115,-0.375,0.146,0.286,0.193,-2.488,0.572,0.484,-80.82
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2019,12.0,0.383,0.039,-0.306,0.485,0.204,0.102,-4.953,0.373,0.346,-89.725
+HYMAP3FP1,SCHAAKE96,pont_ait_aissa,Pont Ait Aissa,monthly,core,2020,12.0,0.218,0.049,-0.088,0.283,1.249,0.221,-29.197,0.176,0.17,-77.733
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,ALL,20.0,1.696,0.445,-0.053,0.787,0.279,0.263,-0.561,1.635,1.266,-73.765
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,Wet_OctMay,13.0,2.144,0.619,-0.069,0.738,0.245,0.289,-0.91,1.924,1.548,-71.131
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,Dry_JJAS,7.0,0.869,0.124,-0.553,0.109,0.061,0.143,-2.602,0.872,0.743,-85.756
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,No2018,20.0,1.696,0.445,-0.053,0.787,0.279,0.263,-0.561,1.635,1.266,-73.765
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,DryYrs_17_19_20,8.0,2.195,0.546,-0.03,0.963,0.296,0.25,-0.766,1.984,1.668,-75.115
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2016,12.0,1.364,0.378,-0.147,0.486,0.272,0.278,-0.71,1.352,0.998,-72.323
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2017,8.0,2.195,0.546,-0.03,0.963,0.296,0.25,-0.766,1.984,1.668,-75.115
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP3FP1,SCHAAKE96,el_mers,El Mers,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,ALL,20.0,0.654,0.874,0.106,0.345,1.5,1.348,-1.381,0.859,0.535,33.75
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,Wet_OctMay,13.0,0.88,1.192,-0.142,0.096,1.596,1.364,-2.58,1.043,0.688,35.36
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,Dry_JJAS,7.0,0.236,0.289,-0.714,-0.606,0.448,1.237,-0.807,0.293,0.25,22.655
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,No2018,20.0,0.654,0.874,0.106,0.345,1.5,1.348,-1.381,0.859,0.535,33.75
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,DryYrs_17_19_20,8.0,0.51,0.952,-0.326,0.239,1.606,1.902,-2.635,0.97,0.686,86.623
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2016,12.0,0.749,0.823,0.263,0.452,1.484,1.097,-0.876,0.776,0.433,9.835
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2017,8.0,0.51,0.952,-0.326,0.239,1.606,1.902,-2.635,0.97,0.686,86.623
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP3FP1,SCHAAKE96,adamna,Adamna,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,ALL,1826.0,3.494,5.816,0.212,0.58,0.943,1.664,0.165,10.557,4.691,66.446
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,Wet_OctMay,1216.0,4.976,7.844,0.274,0.565,0.926,1.576,0.146,12.81,6.198,57.641
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,Dry_JJAS,610.0,0.54,1.773,-1.452,0.121,0.806,3.281,-0.894,2.557,1.686,228.104
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,Dry_JJA,460.0,0.419,1.838,-2.493,0.18,1.157,4.392,-1.962,2.396,1.673,339.163
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,2018_Explo,364.0,9.736,15.947,0.233,0.575,0.978,1.638,0.077,19.825,11.806,63.786
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,No2018,1462.0,1.94,3.293,0.001,0.443,0.552,1.698,0.147,6.431,2.92,69.769
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,DryYrs_17_19_20,1096.0,1.677,3.183,-0.115,0.483,0.588,1.898,0.168,5.885,2.709,89.792
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,2016,366.0,2.726,3.623,0.109,0.354,0.482,1.329,0.098,7.841,3.549,32.88
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,2017,365.0,2.703,5.022,-0.081,0.527,0.544,1.858,0.227,9.088,4.41,85.8
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,2018,364.0,9.736,15.947,0.233,0.575,0.978,1.638,0.077,19.825,11.806,63.786
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,2019,365.0,1.451,2.432,-0.039,0.297,0.642,1.676,-0.168,2.868,1.811,67.582
+HYMAP3FP1,BATS,b_l_chafia,Lalla Chafia,daily,core,2020,366.0,0.88,2.1,-0.689,0.112,0.619,2.385,-0.403,3.625,1.909,138.524
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,ALL,1827.0,4.155,4.186,0.042,0.321,0.324,1.007,0.103,14.64,5.3,0.747
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,Wet_OctMay,1217.0,5.817,5.247,0.013,0.302,0.309,0.902,0.09,17.664,6.774,-9.794
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJAS,610.0,0.838,2.068,-0.845,0.014,0.474,2.467,-0.314,4.412,2.36,146.742
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,Dry_JJA,460.0,0.428,2.266,-3.408,0.005,1.093,5.293,-2.181,3.284,2.263,429.321
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2018_Explo,365.0,10.871,9.632,-0.045,0.258,0.274,0.886,0.064,27.434,12.576,-11.39
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,No2018,1462.0,2.478,2.826,-0.058,0.227,0.292,1.14,0.046,8.942,3.484,14.04
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,DryYrs_17_19_20,1096.0,2.527,2.828,-0.066,0.21,0.295,1.119,0.036,9.281,3.625,11.886
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2016,366.0,2.33,2.82,-0.027,0.297,0.281,1.21,0.084,7.838,3.061,21.037
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2017,365.0,2.709,4.473,-0.105,0.304,0.441,1.651,0.035,8.818,4.709,65.117
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2018,365.0,10.871,9.632,-0.045,0.258,0.274,0.886,0.064,27.434,12.576,-11.39
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2019,365.0,2.251,2.067,-0.254,0.079,0.153,0.918,0.0,7.585,3.084,-8.2
+HYMAP3FP1,BATS,b_s_jabeur,Sidi Jabeur,daily,core,2020,366.0,2.621,1.946,-0.161,0.274,0.132,0.742,0.051,11.091,3.084,-25.776
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,ALL,60.0,9.166,4.993,0.281,0.544,0.679,0.546,-0.226,6.489,4.542,-45.523
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,Wet_OctMay,40.0,10.968,6.364,0.206,0.413,0.668,0.582,-0.427,7.505,5.153,-41.973
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,Dry_JJAS,20.0,5.571,2.258,0.143,0.695,0.462,0.406,-1.901,3.697,3.32,-59.467
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,2018_Explo,12.0,12.423,7.523,0.455,0.819,0.669,0.606,0.119,6.307,5.121,-39.445
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,No2018,48.0,8.353,4.362,0.148,0.374,0.672,0.524,-0.507,6.533,4.397,-47.779
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,DryYrs_17_19_20,36.0,8.757,4.209,0.027,0.287,0.585,0.484,-0.634,7.301,4.965,-51.939
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,2016,12.0,7.141,4.82,0.607,0.831,1.139,0.674,0.194,3.287,2.696,-32.505
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,2017,12.0,5.921,5.62,0.601,0.923,1.389,0.954,0.629,2.011,1.589,-5.094
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,2018,12.0,12.423,7.523,0.455,0.819,0.669,0.606,0.119,6.307,5.121,-39.445
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,2019,12.0,8.914,3.696,-0.23,0.138,0.344,0.417,-0.687,8.291,5.2,-58.543
+HYMAP3FP1,BATS,ain_timedrine,Ain Timedrine,monthly,core,2020,12.0,11.429,3.314,-0.024,0.606,0.376,0.29,-1.785,9.335,8.104,-71.006
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,ALL,44.0,0.27,1.435,-3.808,0.328,2.863,5.381,-14.53,1.617,1.234,432.279
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,Wet_OctMay,29.0,0.317,1.892,-4.296,0.282,2.471,6.037,-15.391,1.968,1.665,496.224
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,Dry_JJAS,15.0,0.177,0.554,-1.244,0.577,1.578,3.127,-6.459,0.429,0.4,212.268
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,2018_Explo,12.0,0.592,1.769,-1.217,0.45,1.755,3.011,-4.977,1.556,1.371,198.676
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,No2018,32.0,0.149,1.309,-9.103,0.223,7.214,8.928,-100.867,1.64,1.182,781.427
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,DryYrs_17_19_20,20.0,0.156,1.311,-10.283,-0.12,9.29,8.572,-166.807,1.719,1.191,743.215
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,2016,12.0,0.137,1.306,-8.609,0.678,5.26,9.607,-53.974,1.497,1.168,853.534
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,2017,12.0,0.097,1.575,-20.123,-0.043,15.196,16.607,-475.905,2.107,1.506,1522.304
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,2018,12.0,0.592,1.769,-1.217,0.45,1.755,3.011,-4.977,1.556,1.371,198.676
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,2019,8.0,0.243,0.916,-3.264,0.28,4.149,3.784,-41.472,0.855,0.718,276.428
+HYMAP3FP1,BATS,ait_khabbach,Ait Khabbach,monthly,core,2020,,,,,,,,,,,
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,ALL,60.0,9.529,5.226,0.285,0.747,0.507,0.549,0.229,7.261,4.702,-45.155
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,Wet_OctMay,40.0,11.502,6.662,0.265,0.707,0.473,0.579,0.176,8.486,5.436,-42.081
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,Dry_JJAS,20.0,5.593,2.362,0.15,0.779,0.416,0.423,-1.024,3.758,3.234,-57.763
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,2018_Explo,12.0,18.598,7.885,0.146,0.921,0.375,0.423,-0.163,13.724,10.831,-57.604
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,No2018,48.0,7.265,4.563,0.478,0.662,0.856,0.629,0.021,4.337,3.17,-37.198
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,DryYrs_17_19_20,36.0,6.839,4.391,0.421,0.569,0.848,0.644,-0.113,4.304,3.041,-35.795
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,2016,12.0,8.542,5.077,0.549,0.835,0.899,0.593,0.208,4.435,3.558,-40.562
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,2017,12.0,5.682,5.85,0.744,0.918,1.241,1.03,0.735,1.946,1.48,2.959
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,2018,12.0,18.598,7.885,0.146,0.921,0.375,0.423,-0.163,13.724,10.831,-57.604
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,2019,12.0,8.294,3.859,0.141,0.573,0.48,0.466,-0.51,6.0,4.447,-53.476
+HYMAP3FP1,BATS,azzaba,Azzaba,monthly,core,2020,12.0,6.542,3.467,0.299,0.529,0.775,0.532,-0.909,3.975,3.195,-47.008
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,ALL,60.0,1.934,0.899,0.132,0.772,0.355,0.466,0.247,2.153,1.252,-53.504
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,Wet_OctMay,40.0,2.721,1.192,0.094,0.717,0.348,0.439,0.059,2.629,1.774,-56.198
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,Dry_JJAS,20.0,0.365,0.316,0.068,0.154,0.633,0.864,-0.244,0.282,0.208,-13.434
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2018_Explo,12.0,3.611,1.621,0.148,0.941,0.353,0.448,0.234,3.158,2.217,-55.115
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,No2018,48.0,1.516,0.719,0.038,0.543,0.335,0.476,0.073,1.816,1.011,-52.546
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,DryYrs_17_19_20,36.0,1.362,0.694,-0.031,0.397,0.321,0.511,0.022,1.838,0.955,-49.038
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2016,12.0,1.978,0.796,0.135,0.891,0.383,0.403,0.151,1.748,1.176,-59.774
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2017,12.0,0.685,0.842,0.676,0.8,1.104,1.233,0.496,0.503,0.369,23.019
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2018,12.0,3.611,1.621,0.148,0.941,0.353,0.448,0.234,3.158,2.217,-55.115
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2019,12.0,2.562,0.744,-0.163,0.567,0.187,0.291,-0.314,2.993,1.917,-70.945
+HYMAP3FP1,BATS,dar_el_hamra,Dar El Hamra,monthly,core,2020,12.0,0.839,0.495,-0.026,0.26,0.418,0.591,-0.096,0.962,0.58,-40.971
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,ALL,44.0,3.97,4.169,0.48,0.485,0.954,1.053,0.011,3.209,2.279,5.034
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,Wet_OctMay,29.0,4.155,5.411,0.449,0.557,0.883,1.306,0.073,3.377,2.408,30.228
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,Dry_JJAS,15.0,3.613,1.781,0.041,0.63,0.275,0.493,-0.243,2.854,2.029,-50.703
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2018_Explo,12.0,7.378,5.244,0.53,0.681,0.809,0.713,0.117,3.453,2.743,-28.919
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,No2018,32.0,2.692,3.767,-0.004,0.358,1.659,1.401,-1.919,3.112,2.105,39.902
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,DryYrs_17_19_20,20.0,2.582,3.865,-0.213,0.172,1.732,1.5,-2.937,3.533,2.43,49.731
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2016,12.0,2.876,3.602,0.318,0.685,1.549,1.253,-0.427,2.241,1.563,25.248
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2017,12.0,2.456,4.359,-0.541,0.04,1.917,1.783,-4.553,4.492,3.541,77.496
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2018,12.0,7.378,5.244,0.53,0.681,0.809,0.713,0.117,3.453,2.743,-28.919
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2019,8.0,2.771,3.124,0.789,0.845,1.072,1.123,0.613,0.966,0.765,12.761
+HYMAP3FP1,BATS,pont_de_mdez,Pont de Mdez,monthly,core,2020,,,,,,,,,,,
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,ALL,60.0,0.377,0.234,0.181,0.289,0.851,0.622,-0.53,0.324,0.226,-38.084
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,Wet_OctMay,40.0,0.407,0.299,0.226,0.28,0.889,0.737,-0.442,0.333,0.232,-26.593
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,Dry_JJAS,20.0,0.319,0.104,-0.381,0.074,0.227,0.328,-0.984,0.307,0.214,-67.314
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018_Explo,12.0,0.6,0.311,0.137,0.46,0.526,0.523,-0.664,0.395,0.313,-48.13
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,No2018,48.0,0.322,0.214,0.13,0.199,1.069,0.668,-0.961,0.304,0.204,-33.403
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,DryYrs_17_19_20,36.0,0.292,0.233,-0.127,0.471,1.975,0.798,-2.243,0.236,0.18,-20.362
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2016,12.0,0.41,0.159,-0.405,-0.038,0.277,0.388,-0.596,0.449,0.279,-61.227
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2017,12.0,0.275,0.413,-1.249,0.9,3.189,1.507,-5.957,0.3,0.198,49.87
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2018,12.0,0.6,0.311,0.137,0.46,0.526,0.523,-0.664,0.395,0.313,-48.13
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2019,12.0,0.383,0.154,0.274,0.79,0.65,0.4,-1.679,0.25,0.231,-59.897
+HYMAP3FP1,BATS,pont_ait_aissa,Pont Ait Aissa,monthly,core,2020,12.0,0.218,0.132,-1.079,0.497,2.978,0.602,-13.31,0.121,0.11,-39.518
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,ALL,20.0,1.696,1.466,0.789,0.916,0.858,0.868,0.807,0.575,0.437,-13.521
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,Wet_OctMay,13.0,2.144,1.948,0.772,0.919,0.806,0.911,0.813,0.601,0.472,-9.126
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,Dry_JJAS,7.0,0.869,0.578,-0.068,0.317,0.249,0.667,-0.299,0.524,0.373,-33.526
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,No2018,20.0,1.696,1.466,0.789,0.916,0.858,0.868,0.807,0.575,0.437,-13.521
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,DryYrs_17_19_20,8.0,2.195,1.949,0.867,0.967,0.93,0.891,0.907,0.455,0.349,-11.201
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,2016,12.0,1.364,1.146,0.621,0.817,0.708,0.842,0.613,0.644,0.496,-16.0
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,2017,8.0,2.195,1.949,0.867,0.967,0.93,0.891,0.907,0.455,0.349,-11.201
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP3FP1,BATS,el_mers,El Mers,monthly,sec_16_17,2020,,,,,,,,,,,
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,ALL,20.0,0.654,1.879,-1.67,0.255,2.733,2.89,-11.018,1.929,1.274,187.343
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,Wet_OctMay,13.0,0.88,2.479,-1.814,-0.048,2.861,2.832,-17.041,2.342,1.666,181.639
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,Dry_JJAS,7.0,0.236,0.77,-1.802,-0.606,1.061,3.295,-8.459,0.671,0.547,226.637
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,2018_Explo,,,,,,,,,,,
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,No2018,20.0,0.654,1.879,-1.67,0.255,2.733,2.89,-11.018,1.929,1.274,187.343
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,DryYrs_17_19_20,8.0,0.51,2.332,-3.262,0.309,3.131,4.626,-21.169,2.395,1.855,356.967
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,2016,12.0,0.749,1.578,-0.929,0.343,2.443,2.1,-6.413,1.542,0.887,110.622
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,2017,8.0,0.51,2.332,-3.262,0.309,3.131,4.626,-21.169,2.395,1.855,356.967
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,2018,,,,,,,,,,,
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,2019,,,,,,,,,,,
+HYMAP3FP1,BATS,adamna,Adamna,monthly,sec_16_17,2020,,,,,,,,,,,
