@@ -1,64 +1,94 @@
-# Plan détaillé d'article scientifique — Hydrologie Noah-MP–HyMAP au Maroc
+# Plan détaillé d'article scientifique — Évaluation orientée processus Noah-MP–HyMAP au Maroc
 
-**Statut :** Proposition structurée prête à rédiger (aucune référence bibliographique ni DOI inventés ; les citations exactes devront être vérifiées dans Zotero/BibTeX lors de la rédaction finale).
-
----
-
-## 1. Titre provisoire
-
-**Disentangling forcing, land-surface runoff parameterization, and river–floodplain hydraulics in semi-arid Moroccan basins with Noah-MP and HyMAP (2016–2020)**  
-*(Titre alternatif orienté assimilation : Building a physically consistent Noah-MP–HyMAP hydrological baseline in semi-arid North Morocco prior to SMAP soil moisture assimilation)*
-
-**Revues cibles :** *Hydrology and Earth System Sciences (HESS)* ou *Journal of Hydrology* (alternative : *Water Resources Research* ou *Journal of Hydrometeorology*).
+**Date :** 5 décembre 2026 *(actualisé intégralement à partir des résultats pluriannuels 4 schémas 2016–2020)*  
+**Note de rigueur bibliographique :** *Aucune référence bibliographique ni aucun DOI n'ont été inventés dans ce document. Les marqueurs `[Réf. à insérer]` indiquent les emplacements où les citations vérifiées seront ajoutées depuis Zotero/BibTeX lors de la rédaction finale.*
 
 ---
 
-## 2. Message scientifique central (3 découvertes principales)
+## 1. Titre de travail et revues cibles
 
-1. **Hiérarchie des sources d'erreur en milieu semi-aride méditerranéen :** dans les bassins marocains (Bouregreg et Haut-Sebou), les erreurs de débit simulé résultent de l'interaction de trois facteurs distincts : (i) l'incertitude des précipitations en relief montagneux et en années sèches (écart inter-produits IMERG/MSWEP/ERA5 de `146–362 mm/an` dans le Moyen Atlas ; décrochage IMERG `−20 % à −37 %` en 2019–2020), (ii) la paramétrisation du drainage souterrain dans Noah-MP (`SIMGM` vs `SIMTOP` vs `Schaake96` vs `BATS`), et (iii) la géométrie hydraulique globale de HyMAP-3 en contexte semi-aride.
-2. **Diagnostic hydraulique de HyMAP-3 en climat semi-aride (contribution méthodologique majeure) :** les lois allométriques globales appliquées à des débits de référence faibles (`Q_ref`) bloquent `HYMAP_river_height` au plancher `0,50 m` et `HYMAP_river_roughness` au plafond `0,10416` sur `99,94 %` des mailles, tout en rétrécissant la largeur chenal lors de la fusion satellitaire (`rivwth_merged`). Couplé à la géométrie du premier bin de plaine de HyMAP-3 (`FP1`), ce paramétrage provoque un débordement quasi permanent, un sur-stockage en plaine (`~1 200 Mm³`), une atténuation sévère des crues et un ralentissement des récessions (`×3–10`). La désactivation de la plaine (`FP0`) aggrave le piège latéral statique, `local inertia FP1` aggrave le stockage (`fslpmax = 1e-5`), et `local inertia FP2` (chenal–plaine fusionné) présente un blocage numérique sévère. L'ajustement physique isolé de la profondeur à pleins bords (`rivhgt`) ou de la rugosité (`rivman`) réduit drastiquement ce sur-stockage sans calibration aveugle.
-3. **Sélection multicritère Pareto sans score arbitraire (et piège de l'année unique) :** aucun des 4 schémas Noah-MP ne domine partout (`SIMGM` est dominé en raison d'un drainage estival permanent qui explose en années sèches `2019–2020` : `+130 %` à Lalla Chafia malgré `+4 %` sur 5 ans ; `SIMTOP`, `Schaake96` et `BATS` forment le front de Pareto selon le compromis crues/étiages/ET/volumes). La découverte du blocage `SLOPETYP=1` (`SLOPE=0,10` codé en dur) explique physiquement le faible drainage de `Schaake96` malgré un sol profond plus humide.
+**Titre de travail :**  
+> **Process-oriented evaluation of runoff generation and river routing in semi-arid Morocco: A multi-variable assessment of Noah-MP and HyMAP**
 
----
-
-## 3. Structure détaillée de l'article
-
-### Section 1 — Introduction
-- Enjeux de la modélisation hydrologique à méso-échelle en Afrique du Nord semi-aride (crues éclairs, étiages sévères, sécheresses pluriannuelles, préparation à l'assimilation SMAP).
-- Limites des approches qui assimilent SMAP sur une configuration hydrologique Open-Loop non diagnostiquée (risque de masquer des biais structurels de drainage ou de routage).
-- Questions scientifiques (Q1 forçages, Q2 paramétrisations Noah-MP, Q3 hydraulique HyMAP-2 vs HyMAP-3, Q4 robustesse multi-annuelle et compromis multicritères).
-
-### Section 2 — Study Area, Data, and Modeling Framework
-- **Domaine NorthMor (5 km, `121×181` LSM, `120×180` HyMAP) :** gradients climatiques et hydrogéologiques (Bouregreg imperméable/semi-aride vs Haut-Sebou karstique du Moyen Atlas vs plaine du Gharb).
-- **Données d'évaluation :** 10 stations hydrométriques ABH qualifiées (audit transparence incluant détection du doublon `Ain Loudah`/`S.M. Cherif`), précipitations (`IMERG V07B`, `MSWEP`, `ERA5`), ET (`GLEAM v4.3a`, `WaPOR v3`), humidité du sol (`SMAP SPL3SMP_E` sur masque D8 natif EASE-2 9 km), `GRACE/GRACE-FO`.
-- **Modèles et protocole expérimental :** LISF / Noah-MP 4.0.1 (`opt_run = 1, 2, 3, 4` ; tableau exact des équations Fortran et paramètres effectifs) couplé en mode hors-ligne à HyMAP-2 (`linres=0`) et HyMAP-3 (`FP1`, `FP0`, `rivhgt`, `rivman`, `local inertia FP1/FP2`).
-
-### Section 3 — Methodology
-- Évaluation sur supports spatiaux communs stricts (agrégation conservative fine → grossière, aucune interpolation des produits grossiers).
-- Métriques orientées processus : bilan de masse exact, crues isolées (avec contrôle explicite des deux bords de fenêtre), étiages à seuils symétriques, récessions strictement appariées et sous-ensemble commun valide (zéro exclusion silencieuse), dominance de Pareto sans pondération arbitraire.
-
-### Section 4 — Results
-- **4.1. Interannual precipitation variability and product divergence (2016–2020) :** classification objective (`2018` au 92,5e centile vs `2017/2019/2020` secs), déficit orographique du Moyen Atlas.
-- **4.2. Hydraulic anatomy of HyMAP-3 vs HyMAP-2 in semi-arid basins :** provenance des paramètres LDT (`0,50 m`, `0,10416`, `rivwth_merged`), diagnostic 5 mailles, sensibilités isolées (`FP0`, `rivhgt`, `rivman`, `local inertia FP1/FP2`) et stabilité du classement des schémas.
-- **4.3. Process-based evaluation of the four Noah-MP runoff schemes :** bilan hydrique, partitionnement `Qs/Qsb`, contraste biais ET humide vs sec, validation SMAP D8 et GRACE, découverte `SLOPE=0,10` sur `Schaake96`.
-- **4.4. Streamflow skill, multi-year temporal robustness (2016–2020), and Pareto trade-offs :** compensation d'erreurs de `SIMGM` entre `2018` et `2019–2020`, persistance du déficit du Haut-Sebou, front de Pareto multi-routeurs.
-
-### Section 5 — Discussion
-- Processus non représentés hiérarchisés (géométrie hydraulique, karst du Moyen Atlas, forçage orographique, irrigation vue par WaPOR, barrages, pertes par transmission).
-- Implications directes pour l'assimilation de données SMAP : pourquoi une faible différence en `SM1` entre schémas ne garantit nullement une réponse hydrologique identique à l'EnKF, et pourquoi le passage de `SIMGM` (nappe `WA` active) à `SIMTOP`/`Schaake96` (colonne 0–2 m seule) modifie la propagation des incréments.
-
-### Section 6 — Conclusions
-- Configuration Open-Loop de référence recommandée (avec statut explicite provisoire vs validé post-H8.3) et recommandations concrètes pour les applications HyMAP-3 en régions semi-arides.
+**Revues cibles recommandées :**
+- **Cible 1 :** *Hydrology and Earth System Sciences (HESS)* — idéale pour un diagnostic orienté processus, transparent sur les erreurs structurelles, les mécanismes physiques (code source, hydraulique chenal–plaine, bilan hydrique) et la sélection Pareto sans calibration aveugle.
+- **Cible 2 :** *Journal of Hydrology (JoH)* ou *Journal of Hydrometeorology (JHM)* — particulièrement adaptées aux études multi-variables satellitaires (`IMERG`, `GLEAM`, `WaPOR`, `SMAP`, `GRACE`) couplées à l'hydrométrie en milieu semi-aride méditerranéen.
 
 ---
 
-## 4. Liste proposée des figures principales (6–7) et supplémentaires (4–5)
+## 2. Question scientifique centrale et hypothèses testées
 
-- **Fig. 1 :** Domaine NorthMor, stations ABH qualifiées, variabilité pluviométrique 2016–2020 et divergence IMERG/MSWEP/ERA5 (`H9_fig1`).
-- **Fig. 2 :** Cartes LDT et profils longitudinaux Bouregreg & Sebou — provenance du plancher `0,50 m`, du plafond `0,10416` et de `rivwth_merged` (`H8_2_fig1` + `H8_2_fig2`).
-- **Fig. 3 :** Diagnostic 5 mailles chenal–plaine `HyMAP-2 L0` vs `HyMAP-3 FP1` (`H8_2_fig3`).
-- **Fig. 4 :** Impact des variantes hydrauliques HyMAP-3 (`FP1`, `RivHgt`, `RivMan`, `Iner FP1/FP2` vs `H2_L0`) sur hydrogrammes, stocks et scores (`H8_2_fig4` + `H8_2_fig6`).
-- **Fig. 5 :** Validation multivariable 2016–2020 (ET saison humide vs sèche GLEAM, SMAP D8 9 km, GRACE TWSA) et mécanismes `Qs/Qsb` des 4 schémas (`H9_fig2` + `H5/H6`).
-- **Fig. 6 :** Hydrogrammes 2016–2020 et robustesse temporelle 2016–2017 vs 2018 vs 2019–2020 (`H9_fig3` + `H9_fig4`).
-- **Fig. 7 :** Plans de Pareto multicritères des 4 schémas selon le routeur HyMAP (`H10_fig1`).
-- **Supplémentaire (S1–S5) :** Effet piège latéral `FP0` (`H8_1`), séries journalières de stock `H8_2_fig5`, cartes d'anomalies ET/SMAP 2018 (`H5 rev`), détail des segments de récession appariés, table Fortran complète (`H6`).
+**Question centrale :**  
+*Comment les erreurs de forçage pluviométrique, le choix du schéma hydrologique de production de Noah-MP (`SIMGM`, `SIMTOP`, `Schaake96`, `BATS`) et la représentation hydraulique chenal–plaine de HyMAP (`HyMAP-2` vs `HyMAP-3`) interagissent-ils pour contrôler les crues, les étiages, les récessions et le cycle hydrique des bassins semi-arides marocains sur une séquence pluriannuelle contrastée (`2016–2020`) ?*
+
+**Hypothèses explicitement testées :**
+- **H1 (Forçage vs climatologie) :** Une évaluation sur la seule année humide `2018` (`92,5e centile`) masque des régimes critiques de sécheresse (`2017`, `2019`, `2020`), des compensations d'erreurs interannuelles et des divergences inter-produits de précipitations (`IMERG`, `MSWEP`, `ERA5`).
+- **H2 (Schémas Noah-MP) :** Les quatre options de ruissellement/nappe de Noah-MP 4.0.1 (`opt_run = 1..4`) produisent une humidité de surface quasi indiscernable face à SMAP, mais divergent fortement dans la partition `Qs/Qsb`, le drainage profond, les étiages et les récessions, sans qu'un schéma unique ne domine tous les régimes.
+- **H3 (Hydraulique HyMAP en semi-aride) :** Les lois allométriques globales utilisées pour générer les paramètres hydrauliques de HyMAP-3 (`rivhgt`, `rivman`, `rivwth`) induisent, dans les bassins semi-arides à faible débit de référence, un débordement quasi permanent qui lamine les crues et détruit les récessions, sans modifier le front de Pareto des schémas Noah-MP.
+- **H4 (Processus non modélisés) :** Le déficit chronique du Haut-Sebou et l'inversion sèche du biais ET face à WaPOR persistent quel que soit le schéma Noah-MP, prouvant qu'ils relèvent de forçages orographiques et de processus non modélisés (karst du Moyen Atlas, irrigation) plutôt que d'un défaut de paramétrisation du ruissellement.
+
+---
+
+## 3. Contributions scientifiques majeures (original vs littérature classique)
+
+| # | Contribution | Ce qui est **original** dans notre étude | Ce qui confirme la **littérature classique** |
+| :---: | :--- | :--- | :--- |
+| **1** | **Anatomie hydraulique complète de HyMAP-3 en contexte semi-aride (sans calibration)** | Démonstration binaire par binaire et ligne par ligne (code Fortran + LDT global) que les lois globales appliquées aux faibles `Qref` semi-arides bloquent `rivhgt = 0,50 m` et `rivman = 0,10416` sur `99,94 %` des mailles ; démonstration que `FP0` transforme la plaine en piège statique (`×5–8 FloodStor`), que `local inertia FP2` échoue numériquement (`Q = 0`, perte de masse `2,6–7,0 %`), et que `HyMAP-3 FP1` échoue sur les récessions (`< 50 %`) pour les 4 schémas sur 5 ans | Sensibilité générale des modèles hydrauliques 1D/plaine à la géométrie du chenal et au coefficient de Manning `[Réf. à insérer]` |
+| **2** | **Découvertes mécanistes dans le code source Noah-MP 4.0.1 en climat semi-aride** | (i) Explication exacte du résidu de bilan hydrique de `SIMGM` (`−1,9` à `−5,9 mm/an`, culminant en année sèche `2020`) par l'**arrondi IEEE-754 `float32` sur `WA ≈ 4 800 mm`** (`half-ULP = 0,000244 mm/pas`) ; (ii) démonstration que `SLOPETYP = 1 → SLOPE = 0,10` codé en dur explique le drainage réduit de `Schaake96` malgré la couche profonde la plus humide ; (iii) preuve directe des états fantômes `WA`/`WT`/`ZWT` hors `SIMGM`/`SIMTOP` | Sensibilité générale de Noah-MP au choix de `opt_run` et rôle connu du drainage de base de `SIMGM` `[Réf. à insérer]` |
+| **3** | **Piège de l'évaluation sur année unique et surprise hors `2018` (`2016–2020`)** | Démonstration sur 5 ans contrastés (`92,5e` vs `2,5e–17,5e` centiles) que (i) le bilan 5 ans apparemment neutre de `SIMGM` à Lalla Chafia (`+4,3 %`) est une pure compensation d'erreurs (`−18 %` en `2018` vs `+130 %` en `2019–2020`), (ii) **hors `2018`, `BATS` domine strictement `SIMTOP`** (31/32 vs 22/32 non-dominé sur 32 cas), et (iii) `SIMTOP` surestime fortement Lalla Chafia en années sèches (`+84 %`, `+166 %` en `2020`) alors que seul `Schaake96` (32/32) reste stable (`−18 %`, `0,92 m³/s` JJAS) | Risque bien connu de généraliser à partir d'une seule année hydrologique `[Réf. à insérer]` |
+| **4** | **Protocole d'évaluation multi-variable strict et sélection Pareto sans pondération arbitraire** | Cadre strict à supports communs non interpolés (D8 natif SMAP 9 km, `0,10°` GLEAM, `0,05°` WaPOR à facteur lu depuis métadonnées, `0,5°` GRACE sans comblement de lacune), séparation `NA` vs `non_reproduit` sur les récessions appariées, et preuve de l'invariance du front de Pareto `{SIMTOP, Schaake96, BATS}` vis-à-vis du routeur | Utilisation d'observations satellitaires multiples et de critères multi-objectifs en hydrologie `[Réf. à insérer]` |
+| **5** | **Diagnostic préalable à l'assimilation de données SMAP** | Preuve quantitative sur 5 ans que des corrélations `SM1` vs SMAP quasi identiques (`r = 0,880–0,882`) coexistent avec des réponses hydrologiques radicalement opposées, imposant le choix raisonné du schéma Open-Loop et le recalcul de CDF propres au schéma avant tout EnKF | Principe général de correction des biais structurels Open-Loop avant assimilation de données `[Réf. à insérer]` |
+
+---
+
+## 4. Abstract provisoire en anglais (basé strictement sur les résultats `2016–2020`)
+
+> **Abstract (Provisional Draft)**  
+> Land surface models coupled to river routing schemes are increasingly used for large-scale hydrological monitoring and satellite data assimilation in semi-arid regions, yet their structural errors across contrasting hydroclimatic regimes remain difficult to disentangle. Here, we conduct a process-oriented, multi-variable evaluation of the four runoff and groundwater parameterizations of Noah-MP 4.0.1 (`SIMGM`, `SIMTOP`, `Schaake96`, and `BATS`) coupled offline to two river routing frameworks (`HyMAP-2` without linear reservoirs and `HyMAP-3` kinematic with floodplain dynamics) over Northern Morocco (`0.05°`, `2016–2020`, following scheme-specific 11-year spin-ups `2005–2015`). Evaluation combines three precipitation datasets (`IMERG V07B`, `MSWEP`, `ERA5`), independent satellite estimates of evapotranspiration (`GLEAM v4.3a`, `WaPOR v3`), surface soil moisture (`SMAP` on native 9 km EASE-2 catchment masks, `ESA CCI`, `ASCAT`), total water storage anomalies (`GRACE/GRACE-FO`), inter-scheme vegetation and deep-soil diagnostics (`LAI`, `SMC_L4`), and 10 river gauges across the semi-arid Bouregreg (daily) and karst-influenced Upper Sebou (monthly) basins.
+>
+> Over `2016–2020`, the study period spans an exceptionally wet year (`2018`, 92.5th climatological percentile) and three severe drought years (`2017`, `2019`, `2020`; 2.5th–17.5th percentiles). Three main findings emerge. First, global allometric hydraulic parameters in `HyMAP-3` clamp semi-arid river bankfull height to `0.50 m` and Manning roughness to `0.104` on `99.94%` of grid cells, inducing pervasive overbank storage, severe flood attenuation, and recession reproduction rates below `50%` (`27.6%–47.9%`) across all four Noah-MP schemes, whereas `HyMAP-2` preserves daily flood timing and `53.4%–71.2%` recession reproduction without altering the 5-year non-dominated scheme set. Second, although all four Noah-MP schemes achieve nearly identical surface soil moisture skill against SMAP (`r = 0.880–0.882` at Lalla Chafia, `0.829–0.831` at Sidi Jabeur), ESA CCI (`r = 0.947` domain), and ASCAT (`r = 0.849–0.850` at Lalla Chafia), their subsurface drainage mechanisms diverge sharply: `SIMGM` suffers from excessive summer baseflow (`+431%` JJAS bias), dry-year volume blow-up (`+130%` in `2019–2020`), and a `float32` rounding artifact on its active aquifer state (`WA ≈ 4,800 mm`, water-balance residual up to `−5.9 mm/yr` in dry `2020` vs `≤ 0.43 mm/yr` for `R2–R4`); `SIMTOP` provides the lowest 5-year Bouregreg volume bias (`|PBIAS| = 19.2%`, `KGE = +0.345`) and solely dominates `SIMGM` over the full period, but its advantage is concentrated in wet `2018` (`+83.8%` dry-year bias at Lalla Chafia) and it is **strictly dominated by `BATS` when `2018` is excluded**; `Schaake96` achieves the best low-flow accuracy (`JJAS MAE = 0.92 m³/s`), recession fidelity (`71.2%`), and dry-year stability at Lalla Chafia (`−17.8%`), but is constrained by a hard-coded `SLOPE = 0.10` factor causing severe underestimations at Sidi Jabeur (`−53.1%`) and Upper Sebou (`−76.1%`); and `BATS` delivers the highest skill in Sidi Jabeur (5/5 years, `KGE = +0.476`), Upper Sebou (`KGE = +0.291`), aggregated dry-year Bouregreg KGE (`+0.196`), extreme flood quantiles (`P90/P95`), and ET vs GLEAM (`+4.9%`), at the cost of `+66.2%` overestimation at Lalla Chafia. Third, persistent Upper Sebou runoff deficits (`−35%` to `−76%`) and a wet-to-dry ET bias reversal against WaPOR (`+22% to +34%` in `2018` vs `−14% to −21%` in `2019–2020`) occur across all four schemes, highlighting the dominant role of orographic precipitation uncertainty (`−146` to `−198 mm/yr` for IMERG vs ERA5), Middle Atlas karst springs, and unmodeled irrigation. Multi-criteria Pareto analysis across 32 router × period × criterion combinations yields non-dominance frequencies of `32/32` (`Schaake96`), `31/32` (`BATS`), `22/32` (`SIMTOP`), and `13/32` (`SIMGM`), supporting a dual complementary Open-Loop baseline (`BATS` + `Schaake96`, with `SIMTOP` as 5-year volumetric compromise and `SIMGM` as historical DA archive) under `HyMAP-2` prior to SMAP data assimilation.
+
+---
+
+## 5. Plan détaillé IMRaD et correspondance Sections ↔ Figures ↔ Résultats clés
+
+| Section IMRaD | Contenu détaillé | Figures principales / supp. | Résultats clés mobilisés |
+| :--- | :--- | :--- | :--- |
+| **1. Introduction** | Enjeux hydrologiques semi-arides au Maghreb ; nécessité d'un diagnostic Open-Loop multi-variable avant assimilation SMAP ; lacunes sur l'interaction forçages × schémas LSM × hydraulique plaine d'inondation ; question centrale et 4 hypothèses | — | Motivation et cadre conceptuel |
+| **2. Study Area, Data & Models** | Domaine NorthMor (`0,05°`, Bouregreg vs Haut-Sebou karstique vs Gharb) ; audit transparent des 10 stations ABH (exclusion du doublon `Ain Loudah`/`S.M. Cherif`) ; produits satellitaires/réanalyses (`IMERG`, `MSWEP`, `ERA5`, `GLEAM`, `WaPOR`, `SMAP`, `ESA CCI`, `ASCAT`, `GRACE`, `Copernicus LAI`) ; équations exactes des 4 schémas Noah-MP 4.0.1 et configurations HyMAP-2/HyMAP-3 | **`F01`** (domaine & 10 stations) ; **`F02`** (schémas Noah-MP & matrice) | Spécifications physiques et audit des observations |
+| **3. Methodology** | Spin-ups propres `2005–2015` + 3 portes scientifiques (`stabilité` vs `convergence CI`) ; supports spatiaux communs sans interpolation ; fermeture de masse sur stocks instantanés ; séparation strictement journalier vs mensuel ; signatures hydrologiques (crues isolées, étiages JJAS/Q95/assecs, récessions appariées avec distinction `NA` vs `non_reproduit`) ; analyse Pareto sans score arbitraire | **`F03`** (spin-ups 2005–2015) ; **`FS01`** (SMC L1–L3 & LAI) | Protocole H3 + portes `PASS` + continuité `2015→2016` (`ΔSMC_L4 ~ −3×10⁻⁵`) |
+| **4.1. Hydroclimatic Context & Precipitation Uncertainty** | Classification objective MSWEP `1981–2020` (`2018` au 92,5e centile vs `2017/2019/2020` secs) ; décrochage IMERG `−20 % à −37 %` en années sèches Bouregreg ; déficit orographique permanent `−146` à `−198 mm/an` IMERG vs ERA5 dans le Haut-Sebou | **`F04`** (précipitations 2016–2020) | `H9_1_precip_domain` & `H9_1_precip_basins` |
+| **4.2. Surface Hydrology & Multi-Variable Evaluation (4 schemes)** | Partition `Qs/Qsb`, composantes ET (`T/ET`, `ESoil`, `ECanop`), fermeture de masse vraie & preuve `float32 WA` sous `SIMGM` ; ET vs GLEAM (contraste humide/sec) et WaPOR (inversion `2018` vs `2019–2020` sur les 4 schémas) ; invariance `SM1` vs SMAP/ESA CCI/ASCAT ; GRACE TWSA (`43/60` mois) ; intercomparaison `LAI` & couplage `r(SM1, SM4)` | **`F05`** (ET/SMAP/GRACE) ; **`F06`** (Qs/Qsb & bilans) | `H9F_water_balance`, `H9F_ET_vs_GLEAM`, `H9F_ET_vs_WaPOR`, `H9F_SM1_vs_SMAP/ESACCI/ASCAT`, `H9F_TWSA_vs_GRACE`, `H9F_LAI_and_deep_SM` |
+| **4.3. Multi-Year Streamflow, Signatures & Router Impact (8 routings)** | Hydrogrammes 5 ans (Bouregreg journalier + Haut-Sebou mensuel) ; crues majeures isolées (`20` événements LC+SJ) ; étiages JJAS/Q95/assecs ; récessions appariées (`< 50 %` universel sous `HyMAP-3 FP1` vs `53–71 %` sous `HyMAP-2 L0`) ; FDC ; robustesse interannuelle (`2018` vs `2017/2019/2020` : surprise `BATS` vs `SIMTOP` vs `Schaake96` et compensation `SIMGM`) ; rappel synthétique des mécanismes hydrauliques H8.1–H8.2 (`rivhgt=0,50 m`, `rivman=0,104`, `FP0`, `HGT`/`MAN`, `INER FP2`) | **`F07`** (hydrogrammes 5 ans) ; **`F08`** (crues/étiages/récessions) ; **`F09`** (FDC & H2 vs H3) ; **`F10`** (robustesse interannuelle) ; **`FS02`**, **`FS03`** (H8.2 LDT & 5 mailles) ; **`FS04`** (heatmap 10 stations) | `H9H_hydrometry_metrics_10stations`, `H9H_flood_events`, `H9H_lowflows`, `H9H_recessions`, `H9H_fdc`, tables H8.2 |
+| **4.4. Multi-Criteria Pareto Selection** | Front de Pareto 5 ans `{SIMTOP, Schaake96, BATS}` invariant au routeur (`SIMGM` dominé par `SIMTOP`) ; robustesse sur 32 combinaisons (**`BATS` domine `SIMTOP` hors `2018`** ; fréquences `Schaake96 32/32`, `BATS 31/32`, `SIMTOP 22/32`, `SIMGM 13/32`) ; justification du binôme `BATS` + `Schaake96` | **`F11`** (plans de Pareto) | `H10_final_matrix`, `H10_final_pareto`, `H10_pareto_robustness_full` |
+| **5. Discussion** | Hiérarchisation des processus non modélisés (hydraulique, karst Moyen Atlas, précipitations orographiques, irrigation WaPOR, assecs/évaporation en lit) ; pièges de compensation d'erreurs ; **implications directes pour l'assimilation SMAP** (propagation verticale des incréments & recalcul des CDF) ; limites méthodologiques | **`F12`** (synthèse conceptuelle & DA) | Synthèse intégrée H8–H12 |
+| **6. Conclusions** | Configuration de référence Open-Loop recommandée et feuille de route (sensibilités `P0` ERA5/MSWEP et LDT HyMAP-3 semi-aride, `P1` `Schaake96 SLOPE=0,35`, puis DA SMAP en miroir) | — | Recommandations actionnables |
+
+---
+
+## 6. Limites méthodologiques à assumer explicitement dans l'article
+
+1. **Absence de pluviomètres au sol ABH sur `2016–2020`** (archive locale arrêtée en `2014`) : les références pluviométriques (`IMERG`, `MSWEP`, `ERA5`) sont elles-mêmes incertaines en relief montagneux et traitées comme ensemble de produits divergents, jamais comme « vérité terrain ».
+2. **Statut des produits satellitaires :** `GLEAM`, `WaPOR`, `SMAP`, `ESA CCI`, `ASCAT`, `GRACE` et `Copernicus LAI` sont des estimations indirectes comportant leurs propres biais et erreurs d'échelle (et une couverture incomplète pour `Copernicus LAI` en `2019–2020`, `MODIS LAI` absent localement, `GRACE` sur `43/60` mois).
+3. **Hydrométrie mensuelle dans le Haut-Sebou (`6` stations cœur) et séries partielles (`44` mois à Pont de Mdez/Ait Khabbach, `20` mois `2016–2017` à El Mers/Adamna) :** les signatures journalières (crues isolées, étiages journaliers, récessions) sont établies sur les 2 stations journalières du Bouregreg et ne doivent pas être extrapolées abusivement au Haut-Sebou.
+4. **Absence de validation satellitaire indépendante des surfaces inondées (`Sentinel-1` / `JRC GSW`) :** explique pourquoi `HGT` et `MAN` restent des sensibilités physiques et pourquoi `HyMAP-2 linres=0` est retenu comme référence hydrométrique provisoire.
+5. **Spin-up unique (`2005–2015`) sans test jumeau à conditions initiales contrastées :** garantit la stabilité interannuelle des états actifs (`R2–R4`), mais ne constitue pas une preuve mathématique d'oubli à 100 % des conditions initiales (surtout pour `WA` sous `SIMGM`).
+
+---
+
+## 7. Checklist avant soumission et évaluation d'autonomie publiable
+
+### 7.1. Cet ensemble est-il publiable comme article indépendant avant l'assimilation SMAP ?
+
+**Verdict honnête : OUI — l'étude dispose déjà d'un corpus scientifique solide, cohérent et original pour un article indépendant dans *HESS* ou *Journal of Hydrology*, à condition de combler deux points ciblés avant soumission (ou de les assumer très clairement dans les limites).**
+
+- **Atouts majeurs qui suffisent déjà à porter un article autonome :**
+  1. Jeu complet et harmonisé de **4 schémas Noah-MP × 2 routeurs HyMAP sur 5 années contrastées (`2016–2020`)** après spin-ups spécifiques de 11 ans (`2005–2015`) — aucune lacune d'exécution.
+  2. **Découvertes mécanistes inédites et reproductibles** dans le code source (`float32 WA` sous `SIMGM`, `SLOPETYP=1 → SLOPE=0,10` sous `Schaake96`, anatomie LDT `0,50 m / 0,104` et piège `FP0` / blocage `INER FP2` de `HyMAP-3` en milieu semi-aride).
+  3. **Évaluation multi-variable complète** (précipitations, ET, SM, GRACE, LAI, 10 stations ABH, crues, étiages, récessions, FDC) + **sélection Pareto rigoureuse sans score arbitraire**.
+- **Ce qu'un reviewer *HESS* / *JoH* demandera presque certainement avant acceptation (Checklist pré-soumission) :**
+  - [ ] **Point A (fortement recommandé — `P0` H11) :** Ajouter un run de sensibilité pluviométrique (`ERA5 hourly` ou `MSWEP 3h` sur `SIMTOP` + `Schaake96`, `2017–2020`) pour quantifier *expérimentalement* (et non seulement par ordre de grandeur) la part du déficit du Haut-Sebou attribuable aux précipitations vs au karst.
+  - [ ] **Point B (recommandé — `P1` H11) :** Ajouter le test isolé `Schaake96 SLOPE=0,35` (`GENPARM.TBL`, sans recompilation) si l'on souhaite démontrer expérimentalement l'effet du verrou `SLOPE=0,10` plutôt que seulement par audit du code Fortran.
+  - [ ] **Point C (obligatoire rédaction) :** Compléter toutes les citations bibliographiques vérifiées (Noah-MP Niu et al., HyMAP Getirana et al., GLEAM, WaPOR, SMAP, GRACE, IMERG, MSWEP, ERA5, hydrologie du Bouregreg/Sebou/Moyen Atlas).
+  - [ ] **Point D (obligatoire transparence données) :** Rédiger la section *Data Availability* en respectant les clauses de confidentialité des données hydrométriques ABH (agrégats/métriques publiables, données brutes sur demande auprès des ABH).
+  - [ ] **Point E (optionnel selon co-auteurs) :** Aligner les recommandations finales HyMAP-3 semi-arides si un échange technique ultérieur avec les développeurs de HyMAP-3 aboutit à une paramétrisation LDT révisée validée sur `Sentinel-1`/`JRC GSW`.

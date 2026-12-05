@@ -1,74 +1,99 @@
-# H10 — Sélection multicritère Pareto et fiches de profil scientifique des 4 schémas Noah-MP
+# H10 — Sélection multicritère finale (2016–2020, 4 schémas × 2 routeurs harmonisés)
 
-**Date :** 2 décembre 2026  
-**Branche Git :** `hydro-ref-hymap3`  
-**Script reproductible :** `experiments/NorthMor/h10_multicriteria/scripts/h10_multicriteria_pareto.py` (Job `8478869`)  
-**Règle méthodologique stricte :** **aucun score global arbitrairement pondéré** ; évaluation sur 8 dimensions de processus, dominance de Pareto stricte vérifiée séparément sur les **3 routeurs disposant des 4 schémas complets** (`H2_L0`, `H3_KINE_FP1`, `H3_KINE_HGT`), distinction explicite entre valeur numérique, `NA` et `non_reproduit`.
+**Date :** 5 décembre 2026  
+**Branche Git :** `hydro-ref-hymap3` *(aucune simulation nouvelle ; post-traitement des sorties H8.3)*  
+**Statut :** **`TERMINÉE`** — sélection fondée exclusivement sur `2016–2020`, sans score pondéré.
+
+Sources :
+- `experiments/NorthMor/h10_multicriteria/tables/H10_final_matrix_2016_2020.csv` (Job `8479547`)
+- `experiments/NorthMor/h10_multicriteria/tables/H10_final_pareto_2016_2020.csv` (Job `8479547`)
+- `experiments/NorthMor/h12_final/tables/H10_pareto_robustness_full_2016_2020.csv` (32 combinaisons, post-traitement H12)
+- `experiments/NorthMor/h9_multiyear/tables_4schemes_2016_2020/H9H_hydrometry_metrics_10stations.csv` (scores annuels / par station)
+- Figure : **`F11_multicriteria_pareto_2016_2020`**
 
 ---
 
-## 1. Matrice multicritère multi-routeurs (`H10_1_multicriteria_matrix_multi_router.csv`)
+## 1. Matrice finale 2016–2020 et critères effectivement utilisés
 
-| Routeur | Schéma | `KGE_ann` Bouregreg | `KGE_wet` Bouregreg | Err. pic méd. `|1−ratio|` | Lag méd. (j) | Err. étiage JJAS (m³/s) | `|ΔQ95|` (m³/s) | Récess. LC (statut / `|log10 τ|`) | `|PBIAS|` Bouregreg | `KGE_ann` Sebou cœur | `|Biais ET|` GLEAM (%) | `r` SMAP D8 |
+| Routeur | Schéma | KGE Bouregreg (5 ans) | KGE humide | KGE années sèches 17/19/20 | \|PBIAS\| Bouregreg 5 ans (%) | \|PBIAS\| sec (%) | MAE JJAS (m³/s) | Récess. reproduites (%) | KGE Haut-Sebou (4 st.) | \|Biais ET\| Bouregreg (%) | r SMAP Bouregreg | Part Qsb domaine (%) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`H2_L0`** | **SIMGM** | −0,041 | −0,102 | 0,798 | 0,0 | 4,026 | 1,640 | `non_reproduit` *(41,7 %)* | 40,8 % | −0,275 | 24,6 % | 0,838 |
-| **`H2_L0`** | **SIMTOP** | **+0,392** | **+0,362** | 0,580 | **0,0** | 1,664 | 1,784 | `reproduit` *(**0,318**)* | **21,6 %** | +0,076 | 21,6 % | 0,841 |
-| **`H2_L0`** | **Schaake96** | +0,320 | +0,288 | 0,578 | 1,0 | **0,560** | **0,862** | `reproduit` *(0,356)* | 31,8 % | −0,110 | 26,8 % | 0,837 |
-| **`H2_L0`** | **BATS** | +0,307 | +0,316 | **0,473** | **0,0** | 2,434 | 1,887 | `reproduit` *(0,326)* | 37,8 % | **+0,342** | **16,3 %** | **0,845** |
-| **`H3_KINE_FP1`** | **SIMGM** | −0,396 | −0,490 | 0,910 | 8,5 | 4,254 | 2,809 | `non_reproduit` *(41,7 %)* | 41,3 % | −0,258 | 24,6 % | 0,838 |
-| **`H3_KINE_FP1`** | **SIMTOP** | +0,005 | −0,103 | 0,824 | 7,5 | 2,724 | 1,907 | `reproduit` *(0,455)* | **22,0 %** | +0,067 | 21,6 % | 0,841 |
-| **`H3_KINE_FP1`** | **Schaake96** | +0,031 | −0,050 | 0,840 | **2,5** | **1,058** | **1,211** | `reproduit` *(**0,412**)* | 30,0 % | −0,066 | 26,8 % | 0,837 |
-| **`H3_KINE_FP1`** | **BATS** | **+0,090** | **+0,070** | **0,687** | 3,0 | 3,342 | 2,874 | `reproduit` *(0,487)* | 38,2 % | **+0,342** | **16,3 %** | **0,845** |
-| **`H3_KINE_HGT`** | **SIMGM** | −0,086 | −0,150 | 0,824 | **1,0** | 4,027 | 1,624 | `non_reproduit` *(41,7 %)* | 40,8 % | −0,275 | 24,6 % | 0,838 |
-| **`H3_KINE_HGT`** | **SIMTOP** | +0,142 | +0,052 | 0,745 | 4,5 | 1,661 | 1,772 | `reproduit` *(**0,356**)* | **21,6 %** | +0,074 | 21,6 % | 0,841 |
-| **`H3_KINE_HGT`** | **Schaake96** | +0,132 | +0,073 | 0,736 | 1,5 | **0,558** | **0,864** | `reproduit` *(0,367)* | 31,3 % | −0,108 | 26,8 % | 0,837 |
-| **`H3_KINE_HGT`** | **BATS** | **+0,163** | **+0,150** | **0,593** | 2,0 | 2,432 | 1,858 | `reproduit` *(0,441)* | 37,9 % | **+0,344** | **16,3 %** | **0,845** |
+| H2-L0 | SIMGM | 0,052 | 0,014 | −0,066 | 23,6 | 36,9 | 2,369 | 53,4 | −0,270 | 18,0 | 0,855 | 61,2 |
+| H2-L0 | **SIMTOP** | **0,345** | 0,355 | 0,056 | **19,2** | 51,4 | 1,800 | 68,6 | 0,095 | 17,5 | 0,856 | 66,5 |
+| H2-L0 | **Schaake96** | 0,285 | 0,272 | 0,037 | 34,4 | **36,8** | **0,920** | **71,2** | −0,131 | 18,0 | 0,854 | 43,8 |
+| H2-L0 | **BATS** | 0,339 | **0,362** | **0,196** | 33,5 | 47,9 | 1,600 | 63,2 | **0,291** | 17,5 | 0,857 | 36,5 |
+| H3-FP1 | SIMGM | −0,180 | −0,229 | −0,308 | 23,6 | 36,7 | 2,496 | 27,6 | −0,258 | 18,0 | 0,855 | 61,2 |
+| H3-FP1 | SIMTOP | 0,046 | 0,030 | −0,202 | **19,3** | 57,8 | 2,277 | 39,5 | 0,088 | 17,5 | 0,856 | 66,5 |
+| H3-FP1 | Schaake96 | 0,051 | 0,022 | −0,158 | 34,0 | **38,0** | **1,028** | **47,9** | −0,100 | 18,0 | 0,854 | 43,8 |
+| H3-FP1 | BATS | **0,127** | **0,144** | **−0,090** | 33,6 | 50,8 | 2,023 | 44,2 | **0,294** | 17,5 | 0,857 | 36,5 |
 
----
+**Lecture des critères :**
+- Les critères **ET, SMAP, part Qsb et bilan hydrique** sont **indépendants du routeur** (identiques entre H2-L0 et H3-FP1) et **peu discriminants** : |Biais ET| 17,5–18,0 %, r SMAP 0,854–0,857.
+- **NA ≠ échec de reproduction** : `Rec_log10_tau_err` vaut `NA` sous H3-FP1 parce qu'aucune station n'atteint le seuil de 50 % de récessions reproduites (statut `non_reproduit` pour les 4 schémas × 2 stations). Il s'agit d'un **échec de reproduction**, non d'une métrique non applicable. À l'inverse, Pont de Mdez et Ait Khabbach en 2020 sont réellement `NA` (pas d'observation). Ces stations sont exclues des moyennes de la période concernée, et jamais comptées comme des échecs.
 
-## 2. Dominance de Pareto stricte — Invariance totale selon le routeur (`H10_2_pareto_dominance_by_router.csv`)
+## 2. Front de Pareto officiel (Job `8479547`)
 
-L'évaluation sur les 6 critères indépendants de processus (`KGE_wet Bouregreg`, `|1 − Ratio Pic|`, `|Erreur Q JJAS|`, `|log10(τ_sim/τ_obs)| LC`, `KGE_ann Sebou cœur`, `|Biais ET GLEAM|`) démontre un **résultat totalement invariant quel que soit le routeur (`H2_L0`, `H3_KINE_FP1` ou `H3_KINE_HGT`)** :
+| Routeur | Non dominés | SIMGM dominé par | Avec récessions |
+| :--- | :--- | :--- | :--- |
+| H2-L0 | **SIMTOP, Schaake96, BATS** | **SIMTOP seul** | identique |
+| H3-FP1 | **SIMTOP, Schaake96, BATS** | **SIMTOP seul** | identique |
 
-| Schéma | Optimal de Pareto ? | Dominé par | Domine | Critères gagnés (`H2_L0` / `H3_FP1` / `H3_HGT`) | Statut dans la stratégie de référence |
-| :--- | :---: | :--- | :--- | :---: | :--- |
-| **SIMGM (`opt_run=1`)** | **NON** *(sur les 3 routeurs)* | `SIMTOP`, `BATS` | Aucun | `0 / 0 / 0` | **Référence historique DA SMAP conservée** *(non retenu comme meilleur schéma hydrologique)* |
-| **SIMTOP (`opt_run=2`)** | **OUI** *(3/3 routeurs)* | Aucun | `SIMGM` | `2 / 0 / 1` | **Candidat Open-Loop principal provisoire** *(meilleur compromis hydrologique global)* |
-| **Schaake96 (`opt_run=3`)** | **OUI** *(3/3 routeurs)* | Aucun | Aucun | `1 / 2 / 1` | **Candidat secondaire / spécialiste étiages & récessions** |
-| **BATS (`opt_run=4`)** | **OUI** *(3/3 routeurs)* | Aucun | `SIMGM` | `3 / 4 / 4` | **Spécialiste crues / Sebou / ET** *(pénalisé par surproduction Bouregreg +66 %)* |
+Contrairement à 2018, **BATS ne domine plus SIMGM** sur 2016–2020 : son \|PBIAS\| 5 ans (33,5 %) est plus élevé que celui de SIMGM (23,6 %). Ce dernier chiffre est toutefois artificiellement bas, par compensation entre la sous-estimation de 2018 et la surestimation de 2019–2020 (voir §4).
 
----
+## 3. Robustesse du classement (32 combinaisons, `H10_pareto_robustness_full_2016_2020.csv`)
 
-## 3. Fiches de profil scientifique des quatre schémas Noah-MP
+Jeux de critères : `Core_Hydro_4crit` (KGE Bouregreg, |PBIAS| Bouregreg, MAE JJAS, KGE Haut-Sebou), `Core_Plus_ET_SMAP` (+ |ET|, r SMAP), `Bouregreg_Only` (3 critères Bouregreg), `With_Recessions` (+ |log10 τ|, critère incomplet sous H3-FP1).
 
-### Fiche R1 — SIMGM (`opt_run = 1`) — *Référence historique DA (dominée en hydrologie)*
-- **Mécanisme actif :** Seul schéma doté d'une nappe libre pronostique active (`WA`, `WT`, `ZWT`, `FFF=6,0`, `RSBMX=5,0`). Nécessite 9–11 ans de spin-up (`SPINUP_OPL` déjà complet).
-- **Forces :** Référence historique complète sur 2016–2020 (`OPL_noirr_2016_2020`, `DA_cdf`, `DA_nocdf`), bonne cohérence SMAP (`r=0,88` LC) et GRACE (`r=0,70`).
-- **Faiblesses structurelles démontrées :** Drainage souterrain estival chronique (`Qsb` > 97 % à LC), récessions `non_reproduit` (`41,7 %` valides), et **explosion du biais en années sèches 2019–2020** (`+130,4 %`, `KGE = −0,499` à Lalla Chafia ; `+431 %` en JJAS sur 5 ans). Strictement dominé par `SIMTOP` et `BATS`.
-- **Rôle retenu :** Conservé impérativement comme **benchmark historique** pour mesurer le gain net du changement de schéma avant/après assimilation SMAP.
+| Période | Routeur | Core 4 crit. | + ET/SMAP | Bouregreg seul | + Récessions |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **2016–2020** | H2-L0 | SIMTOP, SCH, BATS | SIMTOP, SCH, BATS | SIMTOP, SCH, BATS | SIMTOP, SCH, BATS |
+| **2016–2020** | H3-FP1 | SIMTOP, SCH, BATS | SIMTOP, SCH, BATS | SIMTOP, SCH, BATS | SIMTOP, SCH, BATS |
+| **Hors 2018** | H2-L0 | **SIMGM, SCH, BATS** | 4 schémas | **SIMGM, SCH, BATS** | **SIMGM, SCH, BATS** |
+| **Hors 2018** | H3-FP1 | **SIMGM, SCH, BATS** | 4 schémas | **SIMGM, SCH, BATS** | **SIMGM, SCH, BATS** |
+| **Années sèches** | H2-L0 | SIMTOP, SCH, BATS | 4 schémas | **SCH, BATS** | SIMTOP, SCH, BATS |
+| **Années sèches** | H3-FP1 | SIMGM, SCH, BATS | 4 schémas | SIMGM, SCH, BATS | SIMGM, SCH, BATS |
+| **2018 seule** | H2-L0 | SIMTOP, SCH, BATS | SIMTOP, SCH, BATS | SIMTOP, SCH | SIMTOP, SCH, BATS |
+| **2018 seule** | H3-FP1 | SIMTOP, SCH, BATS | SIMTOP, SCH, BATS | SIMTOP, SCH, BATS | SIMTOP, SCH, BATS |
 
-### Fiche R2 — SIMTOP (`opt_run = 2`) — *Candidat Open-Loop principal provisoire*
-- **Mécanisme actif :** Table d'eau diagnostique `ZWTEQ` (100 sous-couches sur 6 m, `FFF=2,0`, `RSBMX=4,0`) extrayant le drainage directement des 4 couches de sol (`0–2 m`) ; `WA`/`WT` sont inactifs (fantômes).
-- **Forces :** **Meilleur compromis global** : `KGE_ann` le plus élevé sur Bouregreg (`+0,392`, dont `+0,593` à Lalla Chafia sous `H2_L0`), **plus faible erreur volumique Bouregreg (`|PBIAS| = 21,6 %`)** sur les 3 routeurs, meilleure fidélité de récession (`|log10 τ| = 0,318–0,356`), compromis ET raisonnable (`+21,6 %`), très forte corrélation SMAP (`0,841`).
-- **Faiblesses / Risques :** Surestime encore les débits estivaux JJAS à Bouregreg (`1,66 m³/s` d'écart absolu vs `0,56` pour Schaake96) ; performance en années sèches (`2017`, `2019–2020`) à confirmer impérativement via H8.3.
-- **Pertinence pour DA SMAP :** Excellente lisibilité physique (tous les incréments EnKF sur `SMC 0–2 m` se propagent directement vers `ZWTEQ`, `Qs` et `Qsb` sans couplage à une nappe profonde `WA` déconnectée).
+**Fréquence de non-dominance sur 32 combinaisons :** **Schaake96 32/32**, **BATS 31/32**, SIMTOP 22/32, SIMGM 13/32.
 
-### Fiche R3 — Schaake96 (`opt_run = 3`) — *Spécialiste étiages, intermittence et récessions*
-- **Mécanisme actif :** Infiltration de Schaake96 (`INFIL`) + drainage gravitaire de fond bridé par **`SLOPETYP=1` → `SLOPE=0,10` codé en dur** (`QDRAIN = 0,10 · WCND(4)`) ; `WA`/`WT`/`ZWT` tous fantômes.
-- **Forces :** **Nettement meilleur sur les étiages JJAS (`|ΔQ| = 0,56 m³/s`, `|ΔQ95| = 0,86 m³/s`) sur les 3 routeurs**, meilleur taux de reproduction des récessions (`83,3 %` LC, `100 %` SJ sous `H3_KINE_HGT`), très bon `KGE` à Lalla Chafia (`+0,569` H2_L0, `+0,370` H3_HGT), pas de surproduction Bouregreg (`PBIAS LC = −8 %`).
-- **Faiblesses / Risques :** Le blocage `SLOPE = 0,10` maintient un sol profond humide tout en sous-estimant le drainage hivernal dans le Haut-Sebou (`−77,5 %`) et en augmentant le biais ET (`+26,8 %`, le plus élevé des 4 schémas).
-- **Pertinence pour DA SMAP :** Très prometteur pour les bassins semi-arides intermittents ; doit absolument être comparé à `SIMTOP` sur les années sèches `2017/2019–2020` (H8.3) et éventuellement testé avec `GENPARM_slope035.TBL` (H11.2).
+**Résultat décisif — hors 2018, BATS domine SIMTOP (H2-L0, 4 critères de base) :**
 
-### Fiche R4 — BATS (`opt_run = 4`) — *Spécialiste crues, bilan ET et Haut-Sebou*
-- **Mécanisme actif :** Saturation en puissance 4 (`FSAT = SMCTOT^4`) + drainage libre direct (`QDRAIN = 1,0 · WCND(4)`, soit 10× Schaake96 à humidité égale) ; `WA`/`WT`/`ZWT` tous fantômes.
-- **Forces :** Gagne le plus grand nombre de critères isolés (`3–4/6`) : plus faible atténuation des pics de crue, meilleur `KGE` sur le Haut-Sebou (`+0,342`, déficit ramené à `−43 %`), plus faible biais ET GLEAM (`+16,3 %`), meilleure corrélation SMAP (`0,845`).
-- **Faiblesses / Risques majeurs :** **Surproduction volumique sévère à Lalla Chafia (`+65,4 %` à `+66,8 %`)** et drainage estival excessif (`2,43–3,34 m³/s` d'erreur JJAS, `+216 %` à Ait Khabbach) — risque élevé de sur-simulation forte en années sèches `2019–2020`.
-- **Rôle retenu :** Maintenu sur le front de Pareto comme borne supérieure de production d'écoulement ; non recommandé comme référence unique tant que son comportement sur `2016–2020` (H8.3) n'est pas vérifié.
+| Hors 2018 (H2-L0) | KGE Bouregreg | \|PBIAS\| Bouregreg | MAE JJAS | KGE Haut-Sebou |
+| :--- | :---: | :---: | :---: | :---: |
+| SIMGM | −0,009 | **26,0 %** | 2,369 | −0,262 |
+| SIMTOP | 0,129 | 43,7 % | 1,800 | 0,123 |
+| Schaake96 | 0,049 | 38,6 % | **0,920** | −0,157 |
+| **BATS** | **0,282** | 42,6 % | 1,600 | **0,147** |
 
----
+Le classement favorable de SIMTOP sur 5 ans tient donc en grande partie à 2018 (KGE Lalla Chafia 0,589 en 2018). SIMGM revient sur le front hors 2018 uniquement grâce à un \|PBIAS\| plus faible, lequel résulte d'une compensation interannuelle d'erreurs ; ses KGE sont les plus faibles dans tous les cas.
 
-## 4. Note de travail — Priorités (`P0` / `P1` / `P2`)
+**Robustesse par bassin et par année (KGE annuel journalier, H2-L0) :**
 
-- **P0 :** Confirmer le choix provisoire **`SIMTOP` (principal) + `Schaake96` (secondaire étiages)** sur les 5 années contrastées `2016–2020` dès la fin des chaînes H8.3 (en particulier sur les sécheresses 2017 et 2019–2020).
-- **P1 :** Ré-évaluer l'assimilation SMAP comparativement sur `SIMGM` (référence historique) vs `SIMTOP` (et idéalement `Schaake96`), sans supposer que la faible différence en `SM1` implique une réponse EnKF identique.
-- **P2 :** Vérifier si l'essai `GENPARM_slope035.TBL` (H11.2) déplace `Schaake96` sur le front de Pareto entre `SIMTOP` et `BATS`.
+| Année | Meilleur KGE à Lalla Chafia | Meilleur KGE à Sidi Jabeur |
+| :--- | :--- | :--- |
+| 2016 (intermédiaire) | BATS (0,443) | BATS (0,347) |
+| 2017 (sec) | SIMTOP (0,193) | BATS (0,321) |
+| 2018 (humide) | SIMTOP (0,589) ≈ Schaake96 (0,574) | BATS (0,466) |
+| 2019 (sec) | Schaake96 (0,317) | BATS (0,110) |
+| 2020 (sec) | Schaake96 (0,403) | BATS (0,199) |
+
+- **Sidi Jabeur : BATS 5 ans sur 5.**
+- **Lalla Chafia : Schaake96 sur les années sèches 2019–2020** (PBIAS −26 % et +0,6 % ; seul schéma à KGE positif en 2020), SIMTOP en 2017–2018.
+- **Haut-Sebou : BATS** (KGE 0,291 ; Azzaba 0,290, Pont de Mdez 0,448, Ain Timedrine 0,295).
+
+**Robustesse par processus :** crues et années sèches agrégées → BATS ; étiages JJAS, récessions et stabilité volumique LC → Schaake96 ; bilan volumique 5 ans → SIMTOP ; amplitude GRACE → SIMGM (0,687), puis SIMTOP (0,670).
+
+**Limites de ce test de robustesse :** dans la période « hors 2018 », la MAE JJAS reste calculée sur les 5 étés et les critères ET, SMAP, GRACE et récessions sont calculés sur 5 ans ; seuls KGE et PBIAS sont recalculés hors 2018. Le Haut-Sebou est évalué au pas mensuel uniquement, sur 4 stations dont une à 44 mois.
+
+## 4. Configuration retenue (issue des données 2016–2020, sans pondération)
+
+| Rôle | Schéma | Justification issue des données | Défaut connu |
+| :--- | :--- | :--- | :--- |
+| **Configuration principale** | **BATS** (`opt_run=4`) | Non dominé 31/32 ; domine SIMTOP hors 2018 ; meilleur KGE Sidi Jabeur (5/5 ans), Haut-Sebou (0,291), années sèches Bouregreg (0,196), ET GLEAM (+4,9 %) | Surestime Lalla Chafia (+66 %) ; plus faible amplitude GRACE (r 0,601, std 0,844) |
+| **Configuration complémentaire** | **Schaake96** (`opt_run=3`) | Non dominé 32/32 ; meilleurs étiages JJAS (0,92 m³/s), récessions (71,2 %), Lalla Chafia sec (−17,8 %) | Sous-estime Sidi Jabeur (−53 %) et Haut-Sebou (−76 %) ; drainage bridé `SLOPE=0,10` |
+| Compromis volumique (5 ans) | SIMTOP (`opt_run=2`) | Meilleur \|PBIAS\| 5 ans (19,2 %), seul à dominer SIMGM sur 2016–2020 | Avantage concentré sur 2018 ; dominé par BATS hors 2018 ; +84 % à LC en années sèches |
+| Référence historique DA | SIMGM (`opt_run=1`) | Continuité avec `DA_cdf_noirr_2016_2020` | Drainage estival excessif, compensation interannuelle, artefact `float32 WA` |
+
+**Niveau de confiance :** **moyen**. Le binôme BATS + Schaake96 est le plus robuste au sens de Pareto, mais BATS et Schaake96 encadrent les volumes de Lalla Chafia par excès et par défaut. Aucun schéma ne satisfait simultanément les volumes de Lalla Chafia, les étiages et le Haut-Sebou. La préférence provisoire antérieure pour SIMTOP n'est **pas** confirmée hors 2018.
+
+**Routeur :** HyMAP-2 linres=0 reste la référence hydrométrique provisoire. Sous HyMAP-3 FP1, le front 2016–2020 est identique, mais toutes les récessions sont non reproduites ; HyMAP-3 FP1 reste la référence technique comparative.

@@ -140,3 +140,28 @@ Toutes les simulations utilisent le même binaire `./src/lisf/lis/LIS`, le même
 - **Évaluation finale H8.2 (17 runs 2D) + H10 Pareto (3 routeurs × 4 schémas) :** Job **`8478869`** (`h8_2_cde_evaluate.py && h10_multicriteria_pareto.py`, **Terminé**, 3m00s, `ExitCode 0:0`).
 - **Infrastructure H8.3 (`2005–2020`) :** `experiments/NorthMor/h8_3_multiyear_ref/scripts/chain_h83_scheme.py` vérifié en dry-run pour `R2_SIMTOP`, `R3_SCHAAKE96`, `R4_BATS` (non lancé en session : ~39 h mur en parallèle).
 - **Archive consolidée finale vérifiée :** `NoahMP_HyMAP_H8_H12_Final_Evaluation.zip`.
+
+---
+
+## 8. Exécution H8.3 (2005–2020), routage harmonisé (2015–2020) et évaluation finale H9/H10 (`61 / 61 COMPLETED`, 4–5 décembre 2026)
+
+### 8.1 Chaînes longues Noah-MP H8.3 (`afterok`, 32 MPI, `h83_job_registry.csv`)
+| Chaîne | `opt_run` | Spin-up `2005–2015` | Porte spin-up | Production `2016–2020` | Statut final (`2026-12-04`) |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **`R2_SIMTOP`** | 2 | `8479251`–`8479261` | `8479262` (**`PASS`**) | `8479263`–`8479267` | **`17/17 COMPLETED`** (`ExitCode 0:0`, `37,4 h`, fin `13:58`) |
+| **`R3_SCHAAKE96`** | 3 | `8479268`–`8479278` | `8479279` (**`PASS`**) | `8479280`–`8479284` | **`17/17 COMPLETED`** (`ExitCode 0:0`, `37,4 h`, fin `13:58`) |
+| **`R4_BATS`** | 4 | `8479285`–`8479295` | `8479296` (**`PASS`**) | `8479297`–`8479301` | **`17/17 COMPLETED`** (`ExitCode 0:0`, `39,3 h`, fin `15:49`) |
+
+*(Première tentative `8479157`/`8479174`/`8479191` échouée en 5 s sur `set -u` + `lmod`, annulée proprement et remplacée après correction `set -eo pipefail`.)*
+
+### 8.2 Chaîne aval harmonisée (4 schémas, `coldstart 2015-01-01`, LDT original, `h83_routing_job_ids.json`)
+- **Remappage 4 schémas (`2015–2020`) :** Job **`8479372`** — **`COMPLETED`** (`3m56s`, `0` flux négatif, ratio `dst/src = 1,005–1,012`).
+- **4 routages `HyMAP-2 linres=0` :** Jobs **`8479373`** (`SIMGM`), **`8479374`** (`SIMTOP`), **`8479375`** (`SCHAAKE96`), **`8479376`** (`BATS`) — **`4/4 COMPLETED`** (`ExitCode 0:0`, fin `17:40`).
+- **4 routages `HyMAP-3 kinematic FP1` :** Jobs **`8479377`** (`SIMGM`), **`8479378`** (`SIMTOP`), **`8479379`** (`SCHAAKE96`), **`8479380`** (`BATS`) — **`4/4 COMPLETED`** (`ExitCode 0:0`, fin `17:40`).
+- **Évaluation finale H9 + H10 (4 schémas 2016–2020) :** Job **`8479547`** — **`COMPLETED`** (`1h15m36s`, `ExitCode 0:0`, fin **`2026-12-04 18:57:20`**).
+
+### 8.3 Jobs de correction, validation et post-traitement final (zéro simulation supplémentaire)
+- **H8.2 fermeture volumique exacte par restarts & classification débits inverses :** Job **`8479322`** (`h8_2_restart_balance.py`, **`COMPLETED`**, `ExitCode 0:0`) → `H8_2_D1b_restart_based_mass_balance_2018.csv`, `H8_2_D1c_negative_flow_classification_2018.csv`.
+- **Smoke-tests 2018 du pipeline 4 schémas H9/H10 :** Jobs **`8479520`** (`COMPLETED`, `11m19s`) et **`8479546`** (`COMPLETED`, `53s`).
+- **Post-traitement complémentaire H9–H12 (`h9_h12_final_exploitation.py`, 5 décembre 2026) :** Job **`8511396`** (a sauvegardé les 5 tables `spin-up`, `continuité`, `composantes ET`, `WaPOR v3`, `ESA CCI / ASCAT`, puis annulé à `33/45 min` sur la décompression des archives globales brutes `Copernicus LAI 300 m` `2,01 Go`/décade) + finalisation locale des 20 crues isolées (`H9H_flood_events_2016_2020_daily.csv`), robustesse Pareto 32 cas (`H10_pareto_robustness_full_2016_2020.csv`) et figures **`F01`–`F12`** / **`FS01`–`FS04`** (PNG 300 dpi + PDF).
+- **Archive finale définitive vérifiée :** `NoahMP_HyMAP_Multiyear_2016_2020_Final.zip`.

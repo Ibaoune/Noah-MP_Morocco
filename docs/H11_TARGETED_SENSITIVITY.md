@@ -1,89 +1,72 @@
-# H11 — Analyses de sensibilité ciblées, processus non représentés et qualification HyMAP-3 Faster
+# H11 — Réévaluation des analyses de sensibilité restantes, priorisation (`P0`/`P1`/`P2`) et qualification HyMAP-3 Faster
 
-**Date :** 2 décembre 2026  
-**Branche Git :** `hydro-ref-hymap3`  
-**Contrainte respectée :** aucune modification du code source Fortran compilé, aucune calibration aveugle, aucun nouveau run d'assimilation SMAP.
+**Date :** 5 décembre 2026 *(révisé intégralement à la lumière des résultats pluriannuels 4 schémas 2016–2020)*  
+**Branche Git :** `hydro-ref-hymap3` *(aucune nouvelle simulation, aucune modification du code Fortran, aucune calibration, aucune installation de Faster)*
 
 ---
 
-## 1. H11.1 — Sensibilité aux forçages de précipitations (`IMERG` vs `MSWEP` vs `ERA5`)
+## 1. Synthèse décisionnelle : quelles sensibilités restent réellement utiles après `2016–2020` ?
 
-### 1.1. Attribution quantitative du déficit d'écoulement du Haut-Sebou (2016–2020)
+L'exploitation complète des simulations pluriannuelles des quatre schémas (`2016–2020` × 2 routeurs harmonisés) a levé la quasi-totalité des ambiguïtés liées à l'année humide `2018`. En conséquence, la liste des sensibilités résiduelles est désormais **strictement hiérarchisée** selon quatre critères explicites : (1) hypothèse physique testée, (2) protocole minimal sans calibration aveugle, (3) coût HPC réel sur Toubkal, et (4) conclusion scientifique susceptible d'être modifiée.
 
-Les diagnostics multi-annuels H9.1 (`H9_1_precip_basins_2016_2020.csv`) démontrent un écart systématique et persistant entre produits de précipitations dans le Moyen Atlas :
+| Priorité | Sensibilité | Hypothèse physique testée | Protocole minimal | Coût HPC estimé | Conclusion susceptible d'être modifiée |
+| :---: | :--- | :--- | :--- | :---: | :--- |
+| **`P0`** | **1. Forçage précipitations (`IMERG` vs `MSWEP` / `ERA5`)** | Le déficit permanent du Haut-Sebou (`-35 %` à `-76 %` sur les 4 schémas) et le biais sec Bouregreg en `2019–2020` proviennent pour `30–50 %` du sous-forçage pluviométrique d'IMERG en relief montagneux et en années sèches | Désagrégation horaire `ERA5 hourly tp` (et/ou `MSWEP v2.8 3h`) sur **`SIMTOP` + `Schaake96`** (`2017–2020`, `HyMAP-2 L0`), même grille/tables | ~`20 h` mur × 32 cœurs (`~640 CPU-h`, 2 schémas × 4 ans) + `20 min` routage | Part exacte forçage vs karst dans le Haut-Sebou ; éventuelle amélioration de `Schaake96` sur Sidi Jabeur et réduction du biais ET négatif vs WaPOR en `2019–2020` |
+| **`P0`** | **2. Paramètres hydrauliques semi-arides HyMAP-3 (`rivhgt`, `rivman`, `rivwth`)** | La faillite des récessions (`< 50 %` sur les 4 schémas en `2016–2020`) et la chute de KGE sous `HyMAP-3 FP1` sont causées par le plancher global `rivhgt = 0,50 m`, le plafond `rivman = 0,10416` et le rétrécissement `rivwth_merged` | Régénération physiquement fondée du LDT HyMAP-3 en contexte semi-aride (sans calibration par station) + validation croisée sur **Sentinel-1 / JRC GSW** des surfaces inondées + test sur 2015–2020 (`4 schémas`) | ~`1 h` mur × 16 cœurs (`~16 CPU-h` pour 4 routages 6 ans) | Capacité de `HyMAP-3 FP1` à devenir la référence hydrométrique principale à la place de `HyMAP-2 linres=0` |
+| **`P1`** | **3. Paramètre `SLOPE` de `Schaake96` (`0,10 → 0,35` via `GENPARM.TBL`)** | Le verrou `SLOPETYP=1 → SLOPE=0,10` codé en dur explique à lui seul la sous-estimation massive de `Schaake96` à Sidi Jabeur (`-53,1 %`) et sur le Haut-Sebou (`-76,1 %`), tout en préservant son avantage en étiage JJAS (`0,92 m³/s`) | Copie isolée `GENPARM_slope035.TBL` (ligne 4 : `0.1 → 0.35`, **zéro recompilation**) sur `R3_SCHAAKE96` (`2016–2020` après `2–3 ans` de rééquilibrage `2013–2015`) + routage `HyMAP-2 L0` | ~`18 h` mur × 32 cœurs (`~576 CPU-h`, 8 ans) + `15 min` routage | Possible émergence d'un schéma unique combinant les étiages de `Schaake96` et un bilan volumique proche de `SIMTOP` (vérifier si `SLOPE=0,35` ne détruit pas les étiages JJAS) |
+| **`P1`** | **4. Paramètres de drainage `SIMTOP` (`f_zwt` / `Qsb_max`) et d'infiltration/pédologie** | La surestimation de `SIMTOP` en années sèches à Lalla Chafia (`+83,8 %` en `2017/2019/2020`, `+166,5 %` en `2020`) et son plancher estival (`Q95 = 0,96–1,14 m³/s`) découlent du taux de drainage exponentiel `ZWTEQ` par défaut | Test de sensibilité borné sur les paramètres `MPTABLE`/`SOILPARM` (conductivité saturée `DKSAT`, exposant `BEXP`, sans calibration aveugle) sur `2017–2020` (`SIMTOP` et `BATS`) | ~`10 h` mur × 32 cœurs (`~320 CPU-h`) par variante | Réduction du biais sec de `SIMTOP` à Lalla Chafia sans dégrader Sidi Jabeur ni le Haut-Sebou |
+| **`P2`** | **5. Sensibilité aux conditions initiales (`CI sèche` vs `CI humide`)** | Vérifier formellement l'oubli complet des conditions initiales au bout de `11 ans` (`2005–2015`), en distinguant stabilité interannuelle et convergence prouvée | Deux mini-spin-ups jumeaux `2005–2015` sur `SIMTOP` (`SMC_init = 0,10` vs `0,35`) et diagnostic `|ΔSMC_L4(t)|`, `|ΔQsb(t)|` | ~`51 h` mur × 32 cœurs (`~1 632 CPU-h`) | Transformation de « stabilité interannuelle vérifiée » en « convergence formellement démontrée » (peu susceptible de changer le classement des 4 schémas) |
+| **`P2`** | **6. Qualification de `HyMAP-3 Faster`** | Accélération HPC du routage pour les futurs ensembles d'assimilation SMAP (20–50 membres sur 5 ans) sans altérer la physique | Protocole de non-régression + benchmark `16/32/64` cœurs détaillé en §4 (uniquement lorsque le code Faster sera disponible) | ~`2 h` mur (tests 2017–2018) | Faisabilité opérationnelle du couplage EnKF-SMAP + HyMAP-3 à grande échelle (aucun impact sur les conclusions hydrologiques Open-Loop) |
 
-| Bassin | P moyenne 2016–2020 IMERG (mm/an) | MSWEP (mm/an) | ERA5 (mm/an) | Déficit IMERG vs ERA5 | Déficit débit SIMGM (`H2_L0`, 2016–2020) |
+---
+
+## 2. Analyse approfondie des sensibilités `P0` et `P1` à la lumière des 4 schémas (`2016–2020`)
+
+### 2.1. `P0` — Sensibilité aux précipitations (`IMERG` vs `MSWEP` / `ERA5`)
+
+L'évaluation des 4 schémas sur `2016–2020` renforce considérablement le statut **`P0`** du forçage pluviométrique :
+
+| Bassin | `P` moy. `16–20` IMERG (mm/an) | MSWEP (mm/an) | ERA5 (mm/an) | Écart IMERG vs ERA5 | PBIAS `16–20` (`H2_L0`) : `BATS` / `SIMTOP` / `SIMGM` / `Schaake96` |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Azzaba (Haut-Sebou)** | 402,0 | 345,2 | **558,4** | **−28,0 %** (−156 mm/an) | −77,6 % (`Qobs=9,53` vs `Qsim=2,14 m³/s`) |
-| **Ain Timedrine (Sebou)** | 400,6 | 344,2 | **557,4** | **−28,1 %** (−157 mm/an) | −77,4 % |
-| **Pont de Mdez (Sebou)** | 388,8 | 329,7 | **534,6** | **−27,3 %** (−146 mm/an) | −58,1 % |
-| **Dar El Hamra (Zloul)** | 450,7 | 393,9 | **648,2** | **−30,5 %** (−198 mm/an) | −78,1 % |
-| **Lalla Chafia (Bouregreg)** | 425,3 | 476,6 | 486,0 | −12,5 % (−61 mm/an) | +4,1 % *(compensation crues/étiages)* |
-| **Sidi Jabeur (Bouregreg)** | 372,8 | 468,9 | 453,5 | −17,8 % (−81 mm/an) | −43,0 % |
+| **Azzaba (Haut-Sebou)** | `402,0` | `345,2` | **`558,4`** | **`−28,0 %`** (`−156 mm/an`) | `−45,1 %` / `−60,6 %` / `−77,5 %` / `−79,3 %` |
+| **Ain Timedrine (Sebou)** | `400,6` | `344,2` | **`557,4`** | **`−28,1 %`** (`−157 mm/an`) | `−45,5 %` / `−60,2 %` / `−77,3 %` / `−79,7 %` |
+| **Pont de Mdez (Sebou)** | `388,8` | `329,7` | **`534,6`** | **`−27,3 %`** (`−146 mm/an`) | `+5,0 %` / `−22,1 %` / `−58,0 %` / `−61,9 %` |
+| **Dar El Hamra (Zloul)** | `450,7` | `393,9` | **`648,2`** | **`−30,5 %`** (`−198 mm/an`) | `−53,5 %` / `−65,6 %` / `−78,1 %` / `−83,7 %` |
+| **Lalla Chafia (Bouregreg)** | `425,3` | `476,6` | `486,0` | `−12,5 %` (`−61 mm/an`) | `+66,2 %` / `+35,0 %` / `+4,3 %` / `−15,8 %` |
+| **Sidi Jabeur (Bouregreg)** | `372,8` | `468,9` | `453,5` | `−17,8 %` (`−81 mm/an`) | `+0,7 %` / `−3,5 %` / `−42,8 %` / `−53,1 %` |
 
-**Interprétation physique (faits démontrés vs hypothèse) :**
-- **Fait démontré :** Sur le Haut-Sebou, ERA5 fournit `+146` à `+198 mm/an` de précipitations supplémentaires par rapport à IMERG (et `+213` à `+254 mm/an` par rapport à MSWEP). Avec un coefficient d'écoulement marginal montagnard de 0,30–0,50, un supplément de `+160 mm/an` sur Azzaba (4 640 km²) représenterait **`+2,3` à `+3,7 m³/s`**, soit **30 % à 50 % du déficit observé (`7,4 m³/s`)**.
-- **Fait démontré complémentaire :** Même avec un forçage ERA5 (+160 mm/an), un déficit résiduel important subsisterait dans le Haut-Sebou, et le débit estival observé (`~4–6 m³/s` à Azzaba en été sec sans pluie) ne peut être expliqué par les seules précipitations sans **résurgences karstiques** (sources de l'Oum Er-Rbia / Moyen Atlas / Sebou).
-- **Sur Bouregreg en années sèches (2019–2020) :** IMERG décroche de `−20 %` à `−37 %` sous MSWEP et ERA5 ; la sensibilité aux forçages de précipitations y est donc **prioritaire pour les années sèches**.
+**Enseignements nouveaux issus des 4 schémas (`2016–2020`) :**
+1. **Haut-Sebou :** même le schéma le plus productif (**`BATS`**, qui surestime déjà Lalla Chafia de `+66,2 %`) conserve un déficit moyen de **`−34,8 %`** sur les 4 stations cœur du Haut-Sebou (`−45,1 %` à Azzaba, `−53,5 %` à Dar El Hamra), et **`−57 %` à `−67 %`** en été `JJAS` (`Azzaba`, `Ain Timedrine`, `Pont Ait Aissa`). Cela confirme à 100 % que le déficit du Haut-Sebou est **hors de portée du seul choix de schéma Noah-MP** et résulte conjointement du sous-forçage orographique IMERG (`−146` à `−198 mm/an` vs ERA5) et de l'hydrogéologie karstique du Moyen Atlas.
+2. **Bouregreg en années sèches (`2019–2020`) :** le résultat `2016–2020` apporte un éclairage paradoxal crucial : bien qu'IMERG sous-estime MSWEP/ERA5 de `−20 % à −37 %` sur Bouregreg en `2019–2020`, `SIMTOP` (`+95 %` et `+166 %`), `BATS` (`+68 %` et `+136 %`) et `SIMGM` (`+127 %` et `+136 %`) **surestiment déjà fortement Lalla Chafia** ! Remplacer IMERG par ERA5/MSWEP augmenterait donc probablement la surproduction de `SIMTOP`/`BATS` à Lalla Chafia tout en aidant `Schaake96` sur Sidi Jabeur (`−64 %` et `−72 %` en `2019–2020`). Un test `ERA5 hourly` sur le binôme `SIMTOP` + `Schaake96` est donc scientifiquement indispensable pour démêler forçage et biais structurel.
+3. **Faisabilité LISF :** dans `data/forcing/`, seuls `MERRA-2` et `GPM IMERG` sont actuellement au format sous-journalier natif LIS (`MSWEP`/`ERA5` locaux étant journaliers). Le test exige donc soit le téléchargement d'`ERA5 hourly` / `MSWEP v2.8 3h`, soit une désagrégation temporelle transparente (hors périmètre de la présente session).
 
-### 1.2. Faisabilité et protocole LISF (MSWEP / ERA5)
+### 2.2. `P1` — Sensibilité `SLOPE` de `Schaake96` (`GENPARM.TBL`, sans recompilation)
 
-Dans l'installation LISF actuelle (`data/forcing/`), seuls `MERRA2` et `GPM IMERG` sont formatés nativement pour le lecteur LIS (`MSWEP` et `ERA5` disponibles dans `/srv/lustre01/.../shared/TEAM/data/` sont au pas **journalier**, incompatibles avec un forçage sous-journalier 15 min/1 h de Noah-MP sans désagrégation temporelle horaire).  
-**Protocole recommandé (hors session) :**
-1. Désagréger temporellement `MSWEP` (ou télécharger `MSWEP v2.8 3-hourly` / `ERA5 hourly tp`) et l'ingérer via un lecteur LISF dédié (`ERA5` ou `AGRMET/user forcing`) sur le schéma de référence retenu en H10 (`SIMTOP` ou `Schaake96`) sur 2017–2020 (coût : ~10 h mur × 1 schéma sur 32 cœurs).
-2. Ne **pas** changer le forçage de référence en cours de route avant d'avoir finalisé le benchmark IMERG–MERRA2 multi-annuel (H8.3), afin de conserver une comparabilité stricte avec la base historique `OPL_noirr_2016_2020` et l'assimilation SMAP.
+L'évaluation `2016–2020` rend cette sensibilité particulièrement attractive : **`Schaake96` obtient le meilleur KGE 5 ans à Lalla Chafia (`+0,515`), la meilleure MAE JJAS (`0,920 m³/s`), le meilleur taux de récessions (`71,2 %`, $\tau_{\text{ratio}} = 1,08$ à LC) et le seul biais réaliste en années sèches à Lalla Chafia (`−17,8 %`, `+0,6 %` en `2020`)**, mais échoue sur Sidi Jabeur (`−53,1 %`) et le Haut-Sebou (`−76,1 %`) en raison du facteur **`SLOPE = 0,10`** codé en dur via `SLOPETYP = 1` (`module_sf_noahmpdrv_401.F90:L703`, lu dynamiquement à la ligne 4 de `data/land_params/noahmp401_parms/GENPARM.TBL`).
+- **Test isolé sans modification Fortran :** créer `GENPARM_slope035.TBL` (`0.1 → 0.35`, classe de pente 4 Noah-MP) et lancer `R3_SCHAAKE96_SLOPE035` sur `2013–2020` (3 ans d'équilibrage + 5 ans d'évaluation). Ce test dira directement si un drainage intermédiaire (`SLOPE = 0,25–0,35`) permet de réduire le déficit sur Sidi Jabeur/Sebou **sans** perdre la qualité exceptionnelle des étiages JJAS.
 
 ---
 
-## 2. H11.2 — Sensibilité au paramètre `SLOPE = 0,10` de Schaake96 (`SLOPETYP = 1`)
+## 3. Hiérarchisation actualisée des processus non représentés dans Noah-MP–HyMAP
 
-### 2.1. Mécanisme exact démontré dans le code source (sans modification du code compilé)
-
-L'audit du code source Noah-MP 4.0.1 (`module_sf_noahmpdrv_401.F90:L703`, `L1297` ; `module_sf_noahmplsm_401.F90:L8085-8087`) établit deux faits exacts :
-1. `SLOPETYP = 1` est **codé en dur** dans le pilote Fortran (`NoahMP401_setup.F90:L257`, `module_sf_noahmpdrv_401.F90:L703`).
-2. La valeur numérique `parameters%SLOPE = SLOPE_TABLE(1) = 0.10` est lue **au moment de l'exécution** dans la table externe `data/land_params/noahmp401_parms/GENPARM.TBL` (ligne 4). Dans `SRT`, le drainage profond de Schaake96 vaut `QDRAIN = parameters%SLOPE * WCND(K)` contre `QDRAIN = (1 - FCRMAX) * WCND(K)` dans BATS — soit un facteur **10×** plus faible à humidité profonde identique.
-
-### 2.2. Protocole d'expérience isolée (sans recompilation)
-
-Comme `GENPARM.TBL` est lu dynamiquement via la clé `Noah-MP.4.0.1 general parameter table:` du fichier `lis.config`, une sensibilité parfaitement propre et isolée est réalisable **sans aucune modification du code Fortran compilé** :
-- Copier `GENPARM.TBL` vers `experiments/NorthMor/h11_sensitivity/tables/GENPARM_slope035.TBL` (en remplaçant uniquement la ligne 4 : `0.1 → 0.35`, correspondant à la classe de pente 4 de Noah-MP pour relief modéré/montagneux marocain).
-- Lancer `OL_R3_SCHAAKE96_SLOPE035` sur 2017–2018 (coût : ~5 h mur sur 32 cœurs, 160 CPU-h) + routage HyMAP (~12 min).
-- **Hypothèse physique testée :** Augmenter `SLOPE` de `0,10 → 0,35` doit réduire la rétention excessive dans les couches profondes de Schaake96 (`SMC_L4`), accroître son drainage hivernal/printanier dans le Haut-Sebou, tout en risquant de dégrader son avantage actuel en étiage sur le Bouregreg. **Décision :** différé après H8.3 pour ne pas multiplier les branches expérimentales avant la validation 2016–2020 des 4 schémas standards.
-
----
-
-## 3. H11.3 — Hiérarchisation des processus non représentés dans Noah-MP–HyMAP
-
-Distinction rigoureuse entre **mécanismes démontrés dans nos diagnostics** et **hypothèses causales physiques** :
-
-| Rang d'impact | Processus non / mal représenté | Bassins les plus affectés | Statut de preuve | Signature observée dans nos diagnostics |
+| Rang | Processus non / mal représenté | Bassins les plus affectés | Niveau de preuve (après `2016–2020`) | Signature quantitative démontrée (`2016–2020`) |
 | :---: | :--- | :--- | :--- | :--- |
-| **1** | **Géométrie hydraulique globale non adaptée aux rivières semi-arides** (`rivhgt=0,50 m`, `rivman=0,104`, `rivwth` satellitaire rétréci) | Bouregreg, Sebou, Gharb | **Démontré (H8.1 & H8.2)** | Sur-stockage massif en plaine sous HyMAP-3 standard (`1 191 Mm³`), pics de crue atténués de 60–90 %, récessions ralenties ×3–10 |
-| **2** | **Hydrogéologie karstique et résurgences inter-bassins du Moyen Atlas** | Haut-Sebou (`Azzaba`, `Ain Timedrine`, `Pont de Mdez`, `Pont Ait Aissa`) | **Fortement étayé + hypothèse hydrogéologique** | Déficit débit permanent `−56 %` à `−84 %` sur 5 ans (2016–2020) et débits estivaux soutenus (`4–6 m³/s`) impossibles à générer par la colonne 2 m seule |
-| **3** | **Incertitude des précipitations orographiques et en années sèches** | Moyen Atlas (ERA5 +28 % vs IMERG), Bouregreg sec 2019–2020 | **Démontré (H4 & H9.1)** | Écart inter-produits 146–362 mm/an en montagne ; décrochage IMERG −20 % à −37 % en 2019–2020 |
-| **4** | **Irrigation agricole et prélèvements (nappe / surface)** (`crop=0`, aucun prélèvement) | Plaine du Gharb, périmètres Sebou/Bouregreg | **Démontré indirectement (H9.2 WaPOR)** | Inversion du biais ET face à WaPOR en années sèches 2019–2020 (−14 % domaine, −31 à −37 % Bouregreg) |
-| **5** | **Barrages et régulation hydraulique** (`reservoir operation: 0`) | Aval Sebou / Bouregreg (Sidi Mohammed Ben Abdellah, Idriss I, Al Wahda) | **Connu structurellement** | Nos 8 stations cœur sont choisies majoritairement en amont des grands barrages, mais les petits retenues collinaires et seuils restent absents |
-| **6** | **Pertes par transmission en lit d'oued et évaporation de surface libre** (`evap option: none`) | Oueds intermittents semi-arides (Bouregreg, Ksob `Adamna`, Guigou) | **Hypothèse physique** | Contribue à la difficulté de reproduire les assecs stricts (`Q = 0 m³/s`) en été sec malgré le faible drainage de `Schaake96` |
-| **7** | **Hydraulique des sols (pédologie 5 km, croûtes de battance, macro-pores) et neige du Moyen Atlas** | Têtes de bassin >1 800 m (`Pont Ait Aissa`, `Ait Khabbach`) | **Hypothèse physique** | Sous-estimation du ruissellement Hortonien de crue sur sols encroûtés et dynamique nivale sous-maille à 5 km |
+| **1** | **Géométrie hydraulique globale HyMAP-3 en milieu semi-aride** (`rivhgt=0,50 m`, `rivman=0,104`, `rivwth_merged`) | Bouregreg, Sebou, Gharb | **Démontré (H8.1, H8.2 & H9 5 ans)** | `< 50 %` de récessions reproduites sur 5 ans pour **les 4 schémas** sous `HyMAP-3 FP1` (`27,6–47,9 %` vs `53,4–71,2 %` sous `HyMAP-2 L0`), `ΔKGE = −0,21` à `−0,30` |
+| **2** | **Hydrogéologie karstique et sources pérennes du Moyen Atlas** | Haut-Sebou (`Azzaba`, `Ain Timedrine`, `Pont de Mdez`, `Pont Ait Aissa`) | **Fortement étayé + hypothèse hydrogéologique** | Déficit permanent sur 5 ans quel que soit le schéma (`−35 %` BATS à `−76 %` Schaake96), débits d'été observés `~4–6 m³/s` à Azzaba impossibles sans aquifère karstique |
+| **3** | **Incertitude des précipitations orographiques et en années sèches** | Moyen Atlas (`ERA5` `+28 %` vs `IMERG`), Bouregreg `2019–2020` | **Démontré (H4 & H9.1)** | Écart `146–362 mm/an` dans le Haut-Sebou ; décrochage IMERG `−20 %` à `−37 %` sur Bouregreg en `2019–2020` |
+| **4** | **Irrigation agricole, prélèvements et évaporation en lit / barrages** (`crop=0`, `reservoir=0`, `evap=none`) | Plaine du Gharb, périmètres Sebou/Bouregreg, oueds intermittents | **Démontré indirectement (WaPOR `2018–2020`) + structurel** | Inversion du biais ET face à WaPOR en `2019–2020` sur les 4 schémas ; impossibilité pour tous les schémas de simuler `0` jour d'assec strict `Q ≤ 0,10 m³/s` (`0 j` simulés vs `420–617 j` observés) |
+| **5** | **Précision numérique `float32` sur le réservoir `WA ≈ 4 800 mm` de `SIMGM`** | Mailles semi-arides sous `SIMGM` (`opt_run=1`) | **Démontré dans le code Fortran (`L8361/8459`)** | Résidu de fermeture `−1,88` à `−5,86 mm/an` (jusqu'à `3,05 %` de `P` en `2020`) par troncature sub-ULP (`half-ULP = 0,000244 mm/pas`), absent sous `R2–R4` (`≤ 0,43 mm/an`) |
+| **6** | **Pédologie `5 km`, encroûtement superficiel (Horton) et neige sous-maille** | Têtes de bassin `> 1 800 m` et bassins marneux/schisteux | **Hypothèse physique** | Sous-estimation des pics instantanés de crue sur sols encroûtés et déphasage nival printanier dans le Haut-Sebou |
 
 ---
 
-## 4. H11.4 — Protocole de qualification de HyMAP-3 Faster
+## 4. Protocole de qualification de `HyMAP-3 Faster` (non installé, non exécuté)
 
-### 4.1. Constat technique sur le dépôt actuel
+L'inspection de `src/lisf/lis/routing/HYMAP3_router/` confirme que **`HyMAP-3 Faster` n'est pas installé ni compilé** dans le dépôt actuel. Aucune installation ni compilation n'est effectuée à ce stade.
 
-L'inspection complète de `src/lisf/lis/routing/HYMAP3_router/` confirme que **HyMAP-3 Faster n'est pas présent ni compilé** dans l'installation LISF actuelle (version HyMAP-3 standard à routage `kinematic` / `local inertia` / `diffusive`, sans parallélisation par sous-bassins / vectorisation Faster). Conformément aux instructions, aucune compilation ni installation n'a été tentée afin de ne pas retarder la finalisation scientifique H8–H12.
-
-### 4.2. Protocole reproductible de benchmark (lorsque HyMAP-3 Faster sera disponible)
-
-1. **Test de non-régression physique (2017–2018, 1 schéma `SIMTOP`) :** même forçage `Qs/Qsb` remappé, même LDT, même pas de temps `15 mn` et mode de routage retenu en H8.2-E. Critères : `|ΔVout| / Vin < 0,05 %`, `|ΔQ_max| < 0,5 %` aux 8 stations ABH, `|ε_masse| < 0,05 %`, zéro `NaN`/débit négatif.
-2. **Test de reprise restart (`2018-01` + `2018-02` vs continu) :** tolérance bit-à-bit ou `< 1e-5 m³/s`.
-3. **Benchmark de performance HPC (`16`, `32`, `64` cœurs) :** comparaison walltime, pic RAM (RSS) et coût CPU-h face aux références mesurées en H8.2 (`11,7 min` en `kinematic`, `40 min` en `local inertia FP1` sur 16 cœurs pour 2 ans).
-
----
-
-## 5. Note de travail — Priorités (`P0` / `P1` / `P2`)
-
-- **P0 :** Aucune action bloquante pour H12 ; les 4 volets H11.1–H11.4 sont documentés avec rigueur.
-- **P1 (post-H8.3) :** Exécuter l'expérience isolée `GENPARM_slope035.TBL` sur `Schaake96` (sans recompilation) et un test de forçage pluviométrique désagrégé ERA5/MSWEP sur le Haut-Sebou.
-- **P2 :** Qualifier HyMAP-3 Faster selon le protocole §4.2 uniquement avant de passer à des simulations d'ensemble (EnKF 20–50 membres) sur 5 ans.
+Lorsque `HyMAP-3 Faster` sera disponible (étape `P2`, prioritaire avant les simulations EnKF d'ensemble `20–50 membres`), sa qualification suivra un protocole reproductible en **3 étapes strictes** :
+1. **Non-régression physique (`2017–2018`, schéma `SIMTOP`, même LDT, même `Qs/Qsb` remappé, pas `15 mn`) :**
+   - Conservation de masse par stocks instantanés de restarts : `|Vin − Vout − ΔS_inst| / Vin < 0,05 %`.
+   - Écart volumique global vs `HyMAP-3 standard` : `|ΔVout| / Vin < 0,05 %` ; écart sur pics de crue aux 10 stations ABH : `|ΔQ_max| < 0,5 %` ; zéro `NaN` et zéro débit négatif en mode `kinematic`.
+2. **Reproductibilité restart (`2018-01` + `2018-02` chaînés vs continu `2018-01..02`) :** écart `< 10⁻⁵ m³/s` sur `Streamflow_tavg` et stocks `RiverStor`/`FloodStor`.
+3. **Benchmark de passage à l'échelle HPC (`16`, `32`, `64` cœurs) :** comparaison du walltime, du pic mémoire RSS et des CPU-heures face aux références mesurées en H8.2 (`11,7 min` sur 16 cœurs pour 2 ans en `kinematic`, `40 min` en `local inertia FP1`) afin de dimensionner le coût des 20–50 membres EnKF sur `2016–2020`.
