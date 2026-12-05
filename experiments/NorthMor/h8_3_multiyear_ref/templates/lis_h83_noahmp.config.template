@@ -60,6 +60,8 @@ Halo size along x:                      0
 Halo size along y:                      0
 
 Routing model:                          "none"
+Irrigation scheme:                      "none"
+Irrigation scheme:                      "none"
 
 Number of data assimilation instances:                0
 Data assimilation algorithm:                          "none"
