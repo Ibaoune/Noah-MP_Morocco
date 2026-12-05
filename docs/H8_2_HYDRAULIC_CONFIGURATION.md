@@ -50,17 +50,21 @@ Aucune modification du fichier LDT original (`lis_input_corrigee.d01.nc`) ; copi
   4. `H3_KINE_HGT` étendu à **`SIMGM` & `Schaake96`** (`8478846`, `8478847`) → **les 4 schémas testés sur `H3_KINE_HGT`**.
   5. `H3_KINE_MAN` (`8478848`, `8478849`) : `kinematic`, `FP1`, **uniquement `HYMAP_river_roughness = 0,035`** (LDT isolé `lis_input_h82_rivman.d01.nc`, `rivhgt = 0,50 m` inchangé) sur `SIMTOP` & `BATS`.
 
-### 3.1. Conservation de masse, stabilité numérique et stocks (`H8_2_D1_mass_balance_stability_2018.csv`)
+### 3.1. Conservation de masse exacte (stocks instantanés de restarts), stabilité numérique et stocks (`H8_2_D1b` & `H8_2_D1c`)
 
-| Config | Schéma | Walltime (min) | `n_neg` cell-j | `|ε_masse|` (%) | `RiverStor` moy (Mm³) | `FloodStor` moy (Mm³) | `FloodedFrac` max (%) | Statut technique |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| `H2_L0` | SIMGM | — | 0 | 0,012 % | 302,0 | **249,8** | 1,096 % | Référence comparative H2 |
-| `H3_KINE_FP1` | SIMGM / SIMTOP / Sch / BATS | ~12 | 0 | 0,007–0,025 % | 291–422 | 646–1285 | 1,08–1,21 % | Réf. technique H3 (sur-stockage) |
-| `H3_KINE_FP0` | SIMTOP / BATS | ~12 | 0 | 0,032–0,037 % | 547–656 | **5456–7095** | 1,46–1,53 % | **REJETÉ (H8.1, piège statique)** |
-| **`H3_KINE_HGT`** | **4 schémas** | **11,7** | **0** | **0,010–0,064 %** | 366–553 | **176–514 (−60 à −73 %)** | 1,04–1,17 % | **VALIDE — fort gain physique** |
-| **`H3_KINE_MAN`** | **SIMTOP / BATS** | **12,1** | **0** | **0,004–0,019 %** | **242–270** | **617–688 (−48 %)** | 1,12–1,19 % | **VALIDE — fort gain vitesse/pics** |
-| `H3_INER_FP1` | SIMTOP / BATS | 40,0 | 1 368–1 827 | 0,001–0,007 % | 481–546 | **1775–2013 (+49 à +57 %)** | 1,23–1,32 % | **REJETÉ (`fslpmax=1e-5` bloque)** |
-| `H3_INER_FP2` | SIMTOP / BATS | 85–112 | **23 588–29 408** | **2,62–6,94 %** | 1892–2529 | **20 796–25 122** | 2,05–2,13 % | **ÉCHEC HYDRAULIQUE TOTAL (`Q=0`)** |
+> **Correction méthodologique (Section 3, Job `8479322`, `h8_2_restart_balance.py`) :** Le premier calcul (`H8_2_D1`) utilisait les moyennes journalières `RiverStor_tavg` et `FloodStor_tavg` aux bornes annuelles. La fermeture volumique a été **recalculée sans relancer de simulation** à partir des **stocks instantanés des restarts** (`RIVSTO + FLDSTO + RNFSTO + BSFSTO` à `201712312345` et `201812312345`, sans jamais double-compter `FloodQ` puisque `Streamflow_tavg = Q_chenal + FloodQ`). Pour `Local Inertia`, les débits négatifs ont été distingués entre **débits inverses physiquement admissibles** (critère heuristique `|Q|·86400 ≤ RiverStor + FloodStor` de la maille) et **valeurs numériquement invalides / non physiques** (`NaN`, `Inf` ou vidange excédant le stock de la maille).
+
+| Config | Schéma | Walltime (min) | `|ε_inst|` exact (%) *(vs `*_tavg`)* | `dS_inst` (Mm³) | `n_neg` (admissible / invalide) | `FloodStor` moy (Mm³) | Statut technique |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| `H2_L0` | SIMGM | — | **0,000 %** *(0,012 %)* | +24,74 | 0 (0 / 0) | **249,8** | Référence hydrométrique provisoire |
+| `H3_KINE_FP1` | 4 schémas | ~12 | **0,000–0,001 %** *(0,007–0,025 %)* | −29,7 à +289,1 | 0 (0 / 0) | 646–1285 | Réf. technique H3 (LDT original) |
+| `H3_KINE_FP0` | SIMTOP / BATS | ~12 | **0,001–0,002 %** *(0,032–0,037 %)* | +2644,9 / +4003,8 | 0 (0 / 0) | **5456–7095** | **REJETÉ (H8.1, piège statique)** |
+| `H3_KINE_HGT` | 4 schémas | 11,7 | **0,000–0,001 %** *(0,010–0,064 %)* | −74,2 à +60,7 | 0 (0 / 0) | **176–514 (−60 à −73 %)** | **Sensibilité exploratoire valide** |
+| `H3_KINE_MAN` | SIMTOP / BATS | 12,1 | **0,000 %** *(0,004–0,019 %)* | −33,9 / +84,2 | 0 (0 / 0) | **617–688 (−48 %)** | **Sensibilité exploratoire valide** |
+| `H3_INER_FP1` | SIMTOP / BATS | 40,0 | **0,023–0,036 %** *(5,2–6,7 Mm³)* | +438,7 / +617,5 | 1368 (1360 / **8**) ; 1827 (1814 / **13**) | **1775–2013 (+49 à +57 %)** | **REJETÉ (`fslpmax=1e-5` bloque ; 99,3 % inverses admissibles, 0 NaN)** |
+| `H3_INER_FP2` | SIMTOP / BATS | 85–112 | **2,608–6,948 %** *(477–1598 Mm³)* | +17 236 / +20 844 | 29408 (29405 / **3**) ; 23588 (23588 / 0) | **20 796–25 122** | **ÉCHEC HYDRAULIQUE TOTAL (`Q=0` Bouregreg, non-conservation masse, 37–38 % vol. inverse/Vout)** |
+
+- **Résultat clé :** Sur toutes les configurations `kinematic`, la fermeture volumique avec stocks instantanés de restarts est **exacte à `≤ 0,002 %` (`≤ 0,28 Mm³` sur 11–23 km³)**. Sous `H3_INER_FP1`, 99,3 % des débits négatifs correspondent à des inversions de remous physiquement admissibles (`0` NaN, résidu `0,023–0,036 %`), mais le plafond `fslpmax = 1e-5` dégrade fortement les crues et le stockage. Sous `H3_INER_FP2`, l'échec de conservation de masse (`2,61 %–6,95 %`) et le blocage total des débits (`Q = 0 m³/s` sur Bouregreg) restent intégralement confirmés.
 
 ### 3.2. Performance hydrométrique Bouregreg (crues, deux bords de fenêtre, récessions) (`H8_2_D3`–`D6`)
 
